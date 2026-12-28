@@ -1,0 +1,31 @@
+book_filename: "environmental-calculus"
+rmd_files:
+  - index.Rmd
+  - 03-intro.Rmd
+  - 05-Derivatives.Rmd
+  - 07-Derivative_Rules.Rmd
+  - 08-application.Rmd
+  - 09-optimization.Rmd
+  - 101-index_wB.Rmd
+  - 102-intro-workbook.Rmd
+  - 103-Derivatives_WB.Rmd
+  - 104-DerivativesRules_WB.Rmd
+  - 105-Applications_WB.Rmd
+  - 106-optimization_WB.Rmd
+  - 20-Equation_sheet.Rmd
+  - 21-test_review.Rmd
+  - 22-test_review.Rmd
+  - 23-test_review.Rmd
+  - 24-test_review.Rmd
+  - 25-study_guides.Rmd
+  - Applications.Rmd
+
+output_dir: "docs"
+clean: [packages.bib, bookdown.bbl]
+language:
+  ui:
+    chapter_name: "Chapter "
+    appendix_name: "Appendix "
+
+delete_merged_file: true
+number_sections: true
