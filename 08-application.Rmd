@@ -2,7 +2,7 @@
 
 ## Using Derivatives to Find Extremes
 
-In environmental science, many of the most important questions revolve around finding **extremes** — the highest or lowest points of a system’s behavior. These points often represent **tipping points**, **thresholds**, or **limits** that define how natural systems respond to change.
+When is the river at its highest? When is the lake at its warmest? A lot of the questions we ask are about **extremes**, the highest and lowest points.
 
 For example:
 
@@ -12,18 +12,18 @@ For example:
 - How much rainfall leads to the **maximum runoff** in a watershed?  
 - When does a species’ **growth rate slow down** as competition increases?
 
-Each of these questions asks about **extrema** — the points where something stops increasing and starts decreasing (a **maximum**) or stops decreasing and starts increasing (a **minimum**).
+Each of these questions asks about **extrema**. The points where something stops increasing and starts decreasing (a **maximum**) or stops decreasing and starts increasing (a **minimum**).
 
 ---
 
 ### Why Extremes Matter
 
-In environmental systems, extrema are rarely just mathematical curiosities. They often mark **ecological thresholds** or **critical transitions** where a system shifts from one state to another.  
+The extreme is often what does the damage, or what tells you something is about to change.
 
 - A **maximum** might signal the carrying capacity of a population or the peak of a pollution event.  
 - A **minimum** could correspond to the lowest nutrient level needed to sustain life or the point of greatest drought intensity.
 
-Understanding these points helps scientists **predict**, **manage**, and **mitigate** changes in ecosystems.
+If you know when the peak is coming, you can get ready for it.
 
 
 ![A cartoon split into two contrasting halves under the title “Why Extremes Matter.” The left side shows a lush green landscape with a large leafy tree, a flowing river, and three white rabbits sitting on grass. A wooden sign labeled “Maximum” stands near the tree. The right side depicts a barren, cracked landscape with a dead tree, a wilted plant, and dark storm clouds overhead. A wooden sign labeled “Minimum” stands near the dead tree. The center of the image forms a curved transition between the two environments, illustrating ecological extremes. Text below explains that maxima can indicate carrying capacity or peak pollution, while minima can represent nutrient scarcity or drought intensity, emphasizing the importance of understanding these points in ecosystems](images/extrema.png){fig.alt="A cartoon split into two contrasting halves. The left side shows a lush green landscape with trees, a river, and rabbits, labeled Maximum. The right side shows a barren cracked landscape with a dead tree and storm clouds, labeled Minimum. The image illustrates that maxima can indicate carrying capacity or peak pollution, while minima can represent nutrient scarcity or drought intensity."}
@@ -32,49 +32,49 @@ Understanding these points helps scientists **predict**, **manage**, and **mitig
 
 ### The Mathematical Lens
 
-From a mathematical perspective, these questions are all about the **shape of a function** — how it rises and falls. When a function reaches a peak or valley, its graph changes direction. At that turning point, the slope of the tangent line becomes **zero**.
+Look at the **shape of the function**. At a peak or a valley the graph changes direction. Right at that point, the tangent line is flat, so its slope is **zero**.
 
-That’s where **derivatives** come in.
+And the slope is the **derivative**.
 
-A **derivative** measures how fast something is changing — the *slope* of the function at any given point.  
+Remember:
 
 - When the derivative is **positive**, the function is increasing.  
 - When it is **negative**, the function is decreasing.  
-- When it equals **zero**, the function is neither rising nor falling — it’s *level* — and that’s where we look for potential extrema.
+- When it equals **zero**, the function is neither rising nor falling (it’s *level*) and that’s where we look for potential extrema.
 
 ---
 
 ### The Big Idea
 
-Derivatives act as a **mathematical microscope**: they let us zoom in on how a function behaves locally — whether it’s climbing, falling, or flattening out.  
+So to find a peak or a valley, take the derivative and set it equal to zero.
 
-By finding where the derivative equals zero (or is undefined), we identify **critical points** — the likely spots for maxima or minima.
+The places where the derivative is zero (or undefined) are called **critical points**. They're the likely spots for a maximum or a minimum.
 
-From there, we use the **sign of the derivative** (and sometimes the second derivative) to determine whether each point is a **peak**, **valley**, or **inflection** in the system.
+Then we use the **sign of the derivative** (and sometimes the second derivative) to work out if each one is a **peak**, a **valley** or **neither**.
 
 ---
 
 ### Environmental Interpretation
 
-In practice, this process might mean:
+You could use it to find:
 
-- Identifying the **time** when a glacier’s melt rate switches from accelerating to slowing.  
-- Finding the **nutrient concentration** that maximizes algal growth before it declines due to self-shading.  
-- Determining the **temperature** where enzyme activity in a soil process is optimal.  
+- The **time** when a glacier stops melting faster and faster and starts to slow down.  
+- The **nutrient concentration** where algae grow the fastest.  
+- The **temperature** where the microbes in a soil work best.  
 
-In all these cases, calculus provides the same insight: the moment where **change stops changing direction** — a snapshot of balance in a dynamic world.
+It's the same calculation each time.
 
 ---
 
 ## Understanding Maximums and Minimums
 
-Before we dive deeper into finding extrema, let’s clarify what we actually mean by **maximums** and **minimums** — and the difference between **local** and **global** extremes.
+There are two kinds of **maximum** and **minimum**: **local** and **global**. We need to be clear about which one we mean.
 
 ---
 
 ### What Is a Maximum?
 
-A **maximum** is a point where the function reaches its **highest value** — either within a small region or across its entire domain.
+A **maximum** is a point where the function reaches its **highest value**, either within a small region or across its entire domain.
 
 - **Local (Relative) Maximum:**  
   A point where the function is higher than *nearby* points.  
@@ -102,7 +102,7 @@ A **maximum** is a point where the function reaches its **highest value** — ei
 A **minimum** is a point where the function reaches its **lowest value**.
 
 - **Local (Relative) Minimum:**  
-  A point where the function is lower than nearby points — a small valley in the landscape.  
+  A point where the function is lower than nearby points, a small valley in the landscape.  
   \[
   f(a) \le f(x) \quad \text{for all } x \text{ near } a
   \]
@@ -121,7 +121,7 @@ A **minimum** is a point where the function reaches its **lowest value**.
 
 ### Global Extrema and Finite Domains
 
-When a function is defined only over a **finite interval** — for example, \( a \le x \le b \) —  
+When a function is defined only over a **finite interval** (for example, \( a \le x \le b \)) 
 the **global maximum or minimum** can occur **at the endpoints** as well as at interior critical points.  
 
 That means you must **always check the function’s boundaries** when finding global extrema.  
@@ -129,7 +129,7 @@ Sometimes, the highest or lowest value of a system happens right at the edge of 
 
 > **Example:**  
 > If we model daily solar radiation between sunrise and sunset,  
-> the **minimum** radiation occurs **at sunrise and sunset** — the endpoints of the domain.
+> the **minimum** radiation occurs **at sunrise and sunset**, the endpoints of the domain.
 
 ---
 
@@ -137,28 +137,78 @@ Sometimes, the highest or lowest value of a system happens right at the edge of 
 
 **1. A temperature function over a 24-hour day has a peak at noon and a smaller peak at midnight. Which is the global maximum and which is the local maximum?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-The **noon peak** is the global maximum (highest temperature of the entire day). The **midnight peak** is a local maximum — it's higher than nearby values but not the highest overall. Both are local maxima, but only the noon peak is also the global maximum.
+Which one is higher?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Noon is the global maximum. Midnight is only a local one.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The **noon peak** is the global maximum (highest temperature of the entire day). The **midnight peak** is a local maximum. It's higher than nearby values but not the highest overall. Both are local maxima, but only the noon peak is also the global maximum.
+
+</details>
+
+</details>
 
 </details>
 
 **2. Can a function have a local minimum that is higher than a local maximum at a different point? Sketch an example if yes.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-**Yes.** Consider a function that oscillates with an overall upward trend — like seasonal CO₂ with a rising baseline. A local minimum in 2024 could be higher than a local maximum from 2020. The key is that "local" only compares a point to its *immediate neighbors*, not to the entire domain.
+Think of a wave that's climbing a hill.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Yes
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Yes.** Consider a function that oscillates with an overall upward trend, like seasonal CO₂ with a rising baseline. A local minimum in 2024 could be higher than a local maximum from 2020. The key is that "local" only compares a point to its *immediate neighbors*, not to the entire domain.
+
+```{r local-min-above-max, fig.cap="A local minimum that is higher than an earlier local maximum.", fig.alt="A wave with a rising trend. A local maximum early on is marked in red at about 4.5. A local minimum later on is marked in green at about 9 and is clearly higher.", echo=FALSE}
+f <- function(x) x + 3*sin(2*x)
+curve(f, 0, 12, n = 400, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)")
+a <- optimize(f, c(0.3, 1.6), maximum = TRUE)$maximum; b <- optimize(f, c(8, 10.5))$minimum
+points(a, f(a), pch = 19, cex = 1.4, col = "#9a2820"); text(a, f(a), "Local max", pos = 3, col = "#9a2820")
+points(b, f(b), pch = 19, cex = 1.4, col = "#1a5e3a"); text(b, f(b), "Local min (higher)", pos = 1, col = "#1a5e3a")
+```
 
 </details>
 
-**3. True or false: A function on a closed interval $[a, b]$ must have both a global maximum and a global minimum.**
+</details>
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+</details>
 
-**True.** This is the **Extreme Value Theorem**: a continuous function on a closed, bounded interval is guaranteed to reach both a global max and a global min somewhere on that interval. This is why checking endpoints matters — the global extremum might be at the boundary, not at a critical point.
+**3. True or false: A continuous function on a closed interval $[a, b]$ must have both a global maximum and a global minimum.**
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If the function has no breaks, it has to start somewhere, end somewhere, and turn around in between.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+True, as long as it's continuous
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**True.** This is the **Extreme Value Theorem**: a continuous function on a closed, bounded interval is guaranteed to reach both a global max and a global min somewhere on that interval. This is why checking endpoints matters, the global extremum might be at the boundary, not at a critical point.
+
+</details>
+
+</details>
 
 </details>
 
@@ -172,7 +222,7 @@ Imagine hiking through a mountain range:
 - The **tallest mountain** of all is the **global maximum**.  
 - Each **valley floor** between peaks is a **local minimum**.  
 - The **deepest valley** overall is the **global minimum**.  
-- If your hike starts and ends in a valley, those **endpoints** might also mark global extrema — even if no peak lies between.
+- If your hike starts and ends in a valley, those **endpoints** might also mark global extrema, even if no peak lies between.
 
 ```{r four-extrema-types, fig.cap="Examples of different types of extrema and critical points.", fig.alt="Four-panel figure showing different behaviors of extrema and critical points. Panel A shows a cubic function with one local maximum and one local minimum marked on the curve. Panel B shows a downward-opening parabola on the finite interval from 0 to 6, with a global maximum at the vertex and endpoint minima at both ends of the interval. Panel C shows the function x cubed with a flat point at x equals 0 where the derivative is zero but there is no maximum or minimum. Panel D shows a sine curve over one full cycle from 0 to 2 pi, with a local maximum at pi over 2 and a local minimum at 3 pi over 2. The figure illustrates that derivative zero can indicate different behaviors depending on the shape of the function and the domain.", echo=FALSE, fig.width=10, fig.height=8}
 
@@ -272,7 +322,7 @@ p4 <- ggplot(df4, aes(x, y)) +
 | Panel | Function | Concept Highlighted |
 |--------|-----------|---------------------|
 | **A** | \( f(x) = x^3 - 3x^2 + 2 \) | Typical local **max and min** inside the domain |
-| **B** | \( f(x) = -(x - 3)^2 + 5 \) over \([0,6]\) | **Global extrema at endpoints** |
+| **B** | \( f(x) = -(x - 3)^2 + 5 \) over \([0,6]\) | **Global max inside, global min at both endpoints** |
 | **C** | \( f(x) = x^3 \) | **Flat point** with \( f'(x)=0 \) but no extremum |
 | **D** | \( f(x) = \sin(x) \) | **Repeating local maxima/minima** in periodic behavior |
 
@@ -281,9 +331,7 @@ p4 <- ggplot(df4, aes(x, y)) +
 
 ### Why the Difference Matters
 
-When analyzing environmental data — like temperature, population, or rainfall —  
-it’s often the **local extrema** that show **short-term cycles** or **seasonal variation**,  
-while **global extrema** reveal **long-term limits** or **absolute thresholds**.
+In environmental data, the **local extrema** often show you the seasons, and the **global extrema** show you the records.
 
 For instance:
 
@@ -298,28 +346,26 @@ For instance:
 - **Global extrema** describe the *overall* highest or lowest points in a dataset or model.  
 - On a **finite domain**, global extrema can occur **at the endpoints** as well as where \( f'(x) = 0 \).  
   
-> Both are found using the same calculus tools — derivatives — but interpreted in different ways depending on the system’s context.
+> You find both in the same way. Then you compare them, and check the endpoints.
 
 
 ## The Idea
 
-Every smooth curve tells a story about change. When a function reaches a **peak** (a high point) or a **valley** (a low point), its direction of change reverses — from increasing to decreasing, or vice versa. These turning points mark moments where something important happens: the system pauses before shifting course.
+When a function reaches a **peak** or a **valley**, it changes direction. It was going up and now it's going down, or the other way around.
 
-Mathematically, this change in direction shows up in the **slope** of the function.  
-The **derivative**, \( f'(x) \), measures that slope — how fast the function is increasing or decreasing at any given point.
+You can see that in the **slope**, and the slope is the **derivative**, \( f'(x) \).
 
 - When \( f'(x) > 0 \), the slope is **positive** → the function is **rising**.  
 - When \( f'(x) < 0 \), the slope is **negative** → the function is **falling**.  
 - When \( f'(x) = 0 \), the slope is **flat** → the function is **level**.
 
-At a **peak or valley**, the tangent line to the curve flattens out — it’s neither rising nor falling.  
-That’s why these special points occur when:
+At a **peak or valley** the tangent line is flat. So they happen when:
 
 \[
 f'(x) = 0
 \]
 
-These are called **critical points**, and they are the *candidates* for extreme values — places where a maximum or minimum *might* occur.
+These are **critical points**. A maximum or minimum *might* be there. We still have to check.
 
 ---
 
@@ -327,9 +373,9 @@ These are called **critical points**, and they are the *candidates* for extreme 
 
 Imagine hiking through a mountain landscape:
 
-- When you’re **climbing**, the slope beneath your feet is positive — you’re going up.  
-- When you’re **descending**, the slope is negative — you’re going down.  
-- At the **summit**, for just a moment, the ground feels level — your slope is zero.  
+- When you’re **climbing**, the slope beneath your feet is positive. You’re going up.  
+- When you’re **descending**, the slope is negative. You’re going down.  
+- At the **summit**, for just a moment, the ground feels level. Your slope is zero.  
   That’s the mathematical equivalent of \( f'(x) = 0 \).  
 
 Similarly, in environmental systems:
@@ -337,15 +383,15 @@ Similarly, in environmental systems:
 - The point when a **river’s discharge** stops rising after a storm marks a **maximum**.  
 - The moment when **CO₂ concentration** stops falling in spring marks a **minimum**.  
 
-These transitions — from increasing to decreasing or vice versa — are what we call **extrema**.
+Peaks and valleys together are called **extrema**.
 
 ---
 
 ### Why “Critical Points” Aren’t Always Extremes
 
-Finding where \( f'(x) = 0 \) is an important step, but it doesn’t automatically mean the function has a **maximum** or **minimum** there.  
+Finding \( f'(x) = 0 \) isn't the end of the job. It doesn't have to be a **maximum** or a **minimum**.  
 
-A zero slope simply means the tangent line is flat — the function could be turning around **or** continuing in the same direction.
+A zero slope means the graph is flat there. It could be turning around, **or** it could be pausing before it keeps going the same way.
 
 ---
 
@@ -366,7 +412,7 @@ f'(x) = 3x^2
 
 Here, \( f'(0) = 0 \), so \( x = 0 \) is a **critical point**.  
 But if you graph \( f(x) = x^3 \), you’ll see that the curve flattens briefly at the origin, then continues increasing.  
-There’s **no maximum or minimum** — the function simply changes **concavity** (the direction it bends).
+There’s **no maximum or minimum**. The function simply changes **concavity** (the direction it bends).
 
 
 ```{r x3-derivative-side-by-side, fig.cap="A function and its derivative shown side by side.", fig.alt="Two side-by-side graphs comparing a function and its derivative. The left panel shows f(x) equals x cubed, an S-shaped curve that decreases for negative x, increases for positive x, and has a flat point at x equals 0. The right panel shows its derivative f prime of x equals 3x squared, a U-shaped parabola that is always nonnegative and touches zero only at x equals 0. The figure illustrates that the derivative is zero where the original function has a horizontal tangent and that the function is increasing everywhere except at that flat point.", echo=FALSE, fig.width=8, fig.height=4}
@@ -414,8 +460,7 @@ p1 + p2
 
 #### What This Means
 
-Setting \( f'(x) = 0 \) identifies **potential extrema**, not guaranteed ones.  
-To determine what kind of point it is, we need more information about the function’s behavior near that location.
+So \( f'(x) = 0 \) gives you a list of suspects. To find out what each one is, look at what the function does on either side of it.
 
 We can use:
 
@@ -431,7 +476,7 @@ We can use:
 - Use derivative **sign changes** or **concavity** to tell the difference.
 
 > In short:  
-> Solving \( f'(x) = 0 \) gives us the *candidates* for maxima and minima —  
+> Solving \( f'(x) = 0 \) gives us the *candidates* for maxima and minima,
 > further analysis confirms which ones truly are.
 
 
@@ -441,27 +486,55 @@ We can use:
 
 **1. If $f'(c) = 0$, does that guarantee $c$ is a maximum or minimum?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-**No.** $f'(c) = 0$ means $c$ is a **critical point**, but it could also be an **inflection point** — a place where the function levels off momentarily without changing direction. For example, $f(x) = x^3$ has $f'(0) = 0$, but $x = 0$ is neither a max nor a min.
+What does \(x^3\) do at \(x = 0\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+No
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**No.** $f'(c) = 0$ means $c$ is a **critical point**, but it could also be an **inflection point**, a place where the function levels off momentarily without changing direction. For example, $f(x) = x^3$ has $f'(0) = 0$, but $x = 0$ is neither a max nor a min.
 
 You need additional information (a sign chart or second derivative test) to classify the critical point.
 
 </details>
 
+</details>
+
+</details>
+
 **2. A population model has $P'(t) = 0$ at $t = 5$ years. List three possible ecological interpretations of what might be happening at $t = 5$.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+A zero rate can happen at the top, at the bottom, or on a flat step.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A peak, a low point, or a pause
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 The population growth rate is momentarily zero at $t = 5$. This could mean:
 
 1. The population has reached its **carrying capacity** (a maximum) and is about to decline.
 2. The population hit a **low point** (a minimum) after a decline and is about to recover.
-3. The population is at a **temporary plateau** — growth paused but will resume in the same direction (an inflection point, not an extremum).
+3. The population is at a **temporary plateau**. Growth paused but will resume in the same direction (an inflection point, not an extremum).
 
 The sign chart of $P'(t)$ around $t = 5$ determines which interpretation applies.
+
+</details>
+
+</details>
 
 </details>
 
@@ -472,20 +545,18 @@ The sign chart of $P'(t)$ around $t = 5$ determines which interpretation applies
 In population ecology, imagine a species whose population \( P(t) \) grows rapidly at first but slows down as resources become limited.  
 
 If we graph \( P(t) \) over time, the population might climb to a **maximum** before leveling off or declining.  
-At that turning point, the **rate of growth** — the derivative \( P'(t) \) — equals **zero**.  
+At that turning point, the **rate of growth** (the derivative \( P'(t) \)) equals **zero**.  
 
-Finding that zero slope helps us identify the moment of **ecological balance**, where birth rates equal death rates and the system momentarily stabilizes.
+At that moment, births and deaths are equal.
 
-In short, **extrema mark the balance points of change**, and the derivative is our tool for detecting them.  
-By finding where the slope becomes zero, we uncover where a system pauses, pivots, or peaks —  
-the fingerprints of dynamic processes across environmental systems.
+So find where the slope is zero, and you've found where the population peaks.
 
 
 ## Step-by-Step: Finding Extrema
 
-When we want to find where a function reaches its **highest** or **lowest** point, we follow a logical, repeatable process.
+Here's the recipe for finding the **highest** and **lowest** points.
 
-You can think of this as a “recipe” for finding turning points — it always works, no matter how complicated the function.
+It's the same four steps every time.
 
 ---
 
@@ -508,12 +579,12 @@ You can think of this as a “recipe” for finding turning points — it always
 ## Step 1: Take the Derivative
 
 To begin, take the **derivative** of your function \( f(x) \).  
-This tells you the **rate of change** — how fast \( f(x) \) is rising or falling at each point.
+This tells you the **rate of change**, how fast \( f(x) \) is rising or falling at each point.
 
 If you imagine the graph of your function as a landscape:
 
 - The **slope** of the function tells you whether you’re climbing **uphill** (positive slope) or going **downhill** (negative slope).
-- At a **peak or valley**, the slope **flattens out** — the hill levels before changing direction.
+- At a **peak or valley**, the slope **flattens out**. The hill levels before changing direction.
   
 That’s why extrema occur when the derivative equals **zero**.
 
@@ -531,14 +602,13 @@ Apply the **derivative rules** you already know:
 | Quotient Rule | \( \frac{f(x)}{g(x)} \) | \( \frac{f'(x)g(x) - f(x)g'(x)}{g(x)^2} \) |
 | Chain Rule | \( f(g(x)) \) | \( f'(g(x)) \cdot g'(x) \) |
 
-> **Tip:** Always rewrite the function cleanly before differentiating — simplify fractions, expand products, and identify which rule(s) you’ll need.
+> **Tip:** Always rewrite the function cleanly before differentiating. Simplify fractions, expand products, and identify which rule(s) you’ll need.
 
 ---
 
 ### What You’re Looking For
 
-You’re not differentiating just to practice — you’re looking for **turning points**, where the slope might change sign.  
-These are the potential **peaks** or **valleys** of the system, the places where growth stops and reversal begins.
+We're looking for **turning points**, where the slope changes sign.
 
 Once you have \( f'(x) \), the next task is to find where it equals **zero**.
 
@@ -557,7 +627,7 @@ These are the places where the function might reach a **maximum** or **minimum**
 
 ### Why Set the Derivative to Zero?
 
-At a peak or valley, the tangent line to the curve is **flat** — no uphill or downhill slope — meaning:
+At a peak or valley, the tangent line to the curve is **flat** (no uphill or downhill slope) meaning:
 \[
 f'(x) = 0
 \]
@@ -590,7 +660,7 @@ Depending on your derivative, different algebraic tools work best:
 If \( f(x) = x^3 - 6x^2 + 9x + 1 \), then  
 \( f'(x) = 3x^2 - 12x + 9 \).  
 Setting \( f'(x) = 0 \) gives \( 3(x^2 - 4x + 3) = 0 \)
-Factoring give us \( (x - 1)(x - 3) = 0 \).  
+Factoring gives us \( (x - 1)(x - 3) = 0 \).  
 So \( x = 1, 3 \) are our **critical points**.
 
 Now we need to determine what kind of points they are.
@@ -603,7 +673,7 @@ Once you’ve found the critical points, the next question is:
 
 > “Is this point a peak, a valley, or just a flat spot?”
 
-To answer that, we use a **sign chart** — a simple, visual way to test how the slope behaves around each critical point.
+To answer that, we use a **sign chart**. You test one number on each side of the critical point and see which way the function is going.
 
 ---
 
@@ -640,7 +710,7 @@ You can think of the sign chart as a slope “map”:
 - \( - \) means it falls (↘️)
 - A **change in direction** marks a turning point
 
-This method is powerful because it shows *why* maxima and minima occur.
+Draw the arrows. If they make a hill, it's a maximum. If they make a valley, it's a minimum.
 
 ---
 
@@ -690,7 +760,7 @@ In environmental modeling, this process might look like:
 - Determining the **lowest temperature** in a yearly cycle (minimum).
 - Locating when a **population growth curve** levels off at carrying capacity (slope = 0).
 
-In all cases, derivatives let us move from *observation* (“the graph changes”) to *quantification* (“it changes **where** \( f'(x) = 0 \) and **how much** it changes around that point”).
+You're going from “it goes up and then down” to “it peaks at this time, at this value.”
 
 ---
 
@@ -699,7 +769,7 @@ In all cases, derivatives let us move from *observation* (“the graph changes�
 
 ## 🌱 Environmental Example: A Cubic Population Model
 
-Let’s explore how derivatives help us find **maximum** and **minimum** points using a realistic environmental example — a population that grows, stabilizes, and then declines due to changing conditions.
+Let's do a whole one from start to finish: a population that dips, recovers to a peak, and then declines.
 
 ---
 
@@ -714,8 +784,8 @@ P(t) = -t^3 + 6t^2 - 9t + 20
 Here:
 
 - \( P(t) \) represents population size at time \( t \)
-- The negative cubic term (\(-t^3\)) eventually causes decline — simulating limits like **competition, disease, or limited resources**
-- The middle terms model an initial **growth phase** before the downturn
+- The negative cubic term (\(-t^3\)) wins in the end and drags the population down, like **competition, disease, or limited resources** would
+- The other terms give it a small dip and a recovery before that
 
 ```{r population-cubic-plot, fig.cap="Population modeled as a function of time.", fig.alt="Graph of a cubic population function P(t) equals negative t cubed plus 6t squared minus 9t plus 20 over the interval from 0 to 5. The curve starts at a higher value, initially increases slightly, then decreases, showing a turning point where the population reaches a maximum and later declines. The shape illustrates how population can grow and then decrease over time due to changing conditions.", echo=FALSE}
 
@@ -734,7 +804,7 @@ grid()
 
 ### Step 1: Find the First Derivative
 
-To determine when the population reaches a **high point (maximum)** or **low point (minimum)**, we start by finding how the population is **changing over time** — its **rate of change**.  
+To determine when the population reaches a **high point (maximum)** or **low point (minimum)**, we start by finding how the population is **changing over time**, its **rate of change**.  
 This rate of change is given by the **first derivative** of the function \( P(t) \).
 
 Our model is:
@@ -764,9 +834,9 @@ P'(t) = -3t^2 + 12t - 9
 
 - \( P'(t) > 0 \): the population is **increasing** (growth phase)  
 - \( P'(t) < 0 \): the population is **decreasing** (decline phase)  
-- \( P'(t) = 0 \): the growth rate is **zero** — the population is **neither rising nor falling**  
+- \( P'(t) = 0 \): the growth rate is **zero**. The population is **neither rising nor falling**  
 
-These “flat slope” points are where the population might reach a **maximum** or **minimum** — the key turning points in its behavior.
+These “flat slope” points are where the population might reach a **maximum** or **minimum**, the key turning points in its behavior.
 
 ---
 
@@ -777,12 +847,12 @@ These “flat slope” points are where the population might reach a **maximum**
 
 ### Step 2: Find the Critical Points
 
-Now that we have the derivative, we can find where the population stops increasing or decreasing — these are called **critical points**.
+Now that we have the derivative, we can find where the population stops increasing or decreasing. These are called **critical points**.
 
 Critical points occur where:
 
 - The **slope is zero** (a flat or horizontal tangent line), or  
-- The **derivative is undefined** (sharp corners or cusps — we’ll explore those later)
+- The **derivative is undefined** (sharp corners or cusps. We’ll explore those later)
 
 For this model, we set the derivative equal to zero:
 
@@ -814,7 +884,7 @@ So:
 t = 1 \quad \text{and} \quad t = 3
 \]
 
-These are our **critical points** — times when the slope is zero and the population might reach a **maximum** or **minimum**.
+These are our **critical points**, times when the slope is zero and the population might reach a **maximum** or **minimum**.
 
 ---
 
@@ -852,13 +922,10 @@ t = 1 \quad \text{and} \quad t = 3
 
 The slope of \( P(t) \) becomes zero at **\( t = 1 \)** and **\( t = 3 \)** 
 
-These are the **critical times** when the population stops changing direction.  
-In the next step, we’ll determine **which point is a maximum** (peak population)  
-and **which is a minimum** (lowest population) by examining the **sign of the derivative** around them.
+At these times the population stops for an instant and turns around.  
 
 > **Key Idea:**  
-> Critical points are where “change pauses.”  
-> The derivative equals zero, marking potential peaks or valleys in the system’s behavior.
+> At a critical point the slope is zero, so it's a possible peak or valley.
 
 
 ### Step 3: Construct a Sign Chart
@@ -937,7 +1004,7 @@ ggplot() +
 ### Step 3b: Choose Test Points
 
 Next, pick one **test value** in each interval to check whether the derivative is positive or negative in that region.  
-Remember, we only need one test point per interval — if the derivative’s sign is positive or negative at one point in an interval, it will have the same sign everywhere in that interval.
+Remember, we only need one test point per interval. If the derivative’s sign is positive or negative at one point in an interval, it will have the same sign everywhere in that interval.
 
 | **Interval** | **Test Point** | **\( t - 1 \)** | **\( t - 3 \)** | **× \(-3\)** | **Sign of \( P'(t) \)** | **Behavior of \( P(t) \)** |
 |:-------------:|:--------------:|:---------------:|:---------------:|:-------------:|:-------------------------:|:---------------------------:|
@@ -1036,7 +1103,7 @@ So we can write our extrema as:
 - **At \( t = 1 \):** Population = 16 → local **minimum**  
 - **At \( t = 3 \):** Population = 20 → local **maximum**  
 
-Between these points, the population decreases, then grows to a peak, and finally begins to decline — a pattern that mirrors how populations often respond to shifting environmental conditions.
+So the population falls to 16, climbs back to 20, and then falls for good.
 
 ```{r cubic-extrema-plot, fig.cap="Cubic population model with local extrema highlighted.", fig.alt="Graph of a cubic population function over time from 0 to 5. The curve shows a decrease to a local minimum at time t equals 1 with population 16, followed by an increase to a local maximum at time t equals 3 with population 20, and then a decrease afterward. The minimum point is marked in blue and the maximum point is marked in red. Dashed vertical and horizontal lines indicate the coordinates of these critical points. The figure illustrates how local minima and maxima represent changes in the direction of the population over time.", echo=FALSE, fig.height=4}
 
@@ -1078,30 +1145,78 @@ text(t2, P2 , labels = "Local Max\n(3, 20)", col = "red", pos = 3)
 
 **1. Classify the critical point at $x = 2$.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's going up, then it's going down. What did it pass on the way?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Local maximum
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $x = 2$ is a **local maximum**. The derivative changes from positive (increasing) to negative (decreasing), so the function reaches a peak at $x = 2$.
 
 </details>
 
+</details>
+
+</details>
+
 **2. Classify the critical point at $x = 6$.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Going down, then going up.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Local minimum
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $x = 6$ is a **local minimum**. The derivative changes from negative (decreasing) to positive (increasing), so the function reaches a valley at $x = 6$.
 
 </details>
 
+</details>
+
+</details>
+
 **3. Sketch a rough graph of $f(x)$ on $[0, 10]$ consistent with this sign chart.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Start anywhere. Go up until 2, down until 6, then up again.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Up to a peak at 2, down to a valley at 6, then up
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 The function rises from $x = 0$ to a peak at $x = 2$, then falls to a valley at $x = 6$, then rises again to $x = 10$. The shape looks like a wave with one crest and one trough.
 
 If this modeled streamflow over 10 days, it would describe a flood pulse: rising flow, a peak, receding flow, a low point, then another rise.
+
+```{r sign-chart-sketch-solution, fig.cap="One graph that fits the sign chart.", fig.alt="Curve from 0 to 10 that rises to a marked local maximum at x equals 2, falls to a marked local minimum at x equals 6, then rises steeply.", echo=FALSE}
+f <- function(x) x^3/3 - 4*x^2 + 12*x + 5
+curve(f, 0, 10, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)", ylim = c(0, 60)); points(c(2, 6), f(c(2, 6)), pch = 19, cex = 1.4, col = "#9a2820")
+text(2, f(2), "Max", pos = 3, col = "#9a2820"); text(6, f(6), "Min", pos = 3, col = "#9a2820")
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -1111,19 +1226,43 @@ If this modeled streamflow over 10 days, it would describe a flood pulse: rising
 
 **1. A simplified model for algal biomass in a lake is $A(t) = -t^2 + 8t + 3$, where $t$ is weeks after spring begins. Without doing the full calculation, predict: will this function have a maximum, a minimum, or both?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-Since the leading coefficient is **negative** ($-t^2$), this is a downward-opening parabola. It will have a **maximum** only — no minimum (the function decreases to $-\infty$ in both directions). The maximum occurs at the vertex.
+What's the sign of the \(t^2\) term?
 
-In context: algal biomass peaks at some point during spring and then declines — perhaps due to nutrient depletion or grazing.
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A maximum only
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Since the leading coefficient is **negative** ($-t^2$), this is a downward-opening parabola. It will have a **maximum** only, no minimum (the function decreases to $-\infty$ in both directions). The maximum occurs at the vertex.
+
+In context: algal biomass peaks at some point during spring and then declines, perhaps due to nutrient depletion or grazing.
+
+</details>
+
+</details>
 
 </details>
 
 **2. For the same function $A(t) = -t^2 + 8t + 3$, find the critical point and the maximum biomass.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Take the derivative, set it to zero, then put your \(t\) back into \(A\), not \(A'\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(t = 4\) weeks, with a maximum of 19
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1:** $A'(t) = -2t + 8$
 
@@ -1141,25 +1280,27 @@ The algal biomass peaks at **19 units** during **week 4** of spring.
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Final Takeaways
 
-- **Work with the factored form** of the derivative — it makes sign analysis quicker and more transparent.  
-- **Test just one value per interval** — if the derivative’s sign is positive or negative at one point, it’s the same throughout that entire region.  
-- **Remember the leading coefficient** — it can flip all the signs in your chart if it’s negative.  
+- **Work with the factored form** of the derivative. It makes sign analysis quicker and more transparent.  
+- **Test just one value per interval**: if the derivative’s sign is positive or negative at one point, it’s the same throughout that entire region.  
+- **Remember the leading coefficient**: it can flip all the signs in your chart if it’s negative.  
 - The **sign of \( P'(t) \)** tells you whether the function \( P(t) \) is **increasing** (positive slope) or **decreasing** (negative slope).  
 
-Using a **first derivative sign chart** allows you to clearly determine whether each **critical point** represents a **maximum**, **minimum**, or neither — turning algebraic work into a visual map of how the system behaves.
+Don't skip the sign chart. It's how you know which one is the **maximum** and which is the **minimum**.
 
 
 ---
 
 ## Second Derivative Sign Charts: Understanding Concavity
 
-The **first derivative** tells us whether a function is increasing or decreasing.  
-The **second derivative** goes one level deeper — it tells us how that rate of change itself is changing.  
-In other words, it describes the **curvature** or **shape** of the function’s graph, also known as **concavity**.
+The **first derivative** tells you if the function is going up or down. The **second derivative** tells you if that slope is itself going up or down. On the graph, that's which way the curve bends, and we call it **concavity**. Think of a car. The first derivative is the speedometer, and the second is the pedals.
 
 ```{r concavity-visualization-smooth-2x2, fig.cap="Examples of concavity and inflection behavior across different functions.", fig.alt="Four-panel figure illustrating different types of concavity. Panel A shows the function x cubed, which changes concavity at x equals 0, marked as an inflection point where the curve switches from concave down to concave up. Panel B shows x squared, which is concave up everywhere with no inflection point. Panel C shows negative x squared, which is concave down everywhere with no inflection point. Panel D shows a higher-degree polynomial with multiple inflection points, where the curve alternates between concave up and concave down regions. Background shading highlights concavity, with one color indicating concave up and another indicating concave down. The figure demonstrates that concavity depends on the sign of the second derivative and that inflection points occur where concavity changes.", message=FALSE, echo=FALSE, warning=FALSE, fig.width=9, fig.height=8}
 
@@ -1245,35 +1386,77 @@ p4 <- plot_concavity(f4, f2_4, c(-2, 2), inf_pts,
 
 **1. If $f''(x) > 0$, is the function concave up or concave down? What does this look like on a graph?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-$f''(x) > 0$ means the function is **concave up** — it bends upward like a bowl. On the graph, the curve lies *above* any tangent line drawn to it.
+A cup or a frown?
 
-**Environmental meaning:** If $f(t)$ is CO₂ concentration and $f''(t) > 0$, then the rate of CO₂ increase is itself *increasing* — emissions are accelerating.
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Concave up, like a cup
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+$f''(x) > 0$ means the function is **concave up**. It bends upward like a bowl. On the graph, the curve lies *above* any tangent line drawn to it.
+
+**Environmental meaning:** If $f(t)$ is CO₂ concentration and $f''(t) > 0$, then the rate of CO₂ increase is itself *increasing*. Emissions are accelerating.
+
+</details>
+
+</details>
 
 </details>
 
 **2. Global temperature anomaly has been rising ($f'(t) > 0$) and the rate of rise has been increasing ($f''(t) > 0$). Describe what this means in plain language.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-The planet is warming, and **it's warming faster and faster**. The first derivative being positive means temperatures are going up. The second derivative being positive means the warming is **accelerating** — each decade is warming more than the one before it.
+One tells you which way. The other tells you if it's speeding up.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's getting warmer, and it's getting warmer faster
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The planet is warming, and **it's warming faster and faster**. The first derivative being positive means temperatures are going up. The second derivative being positive means the warming is **accelerating**. Each decade is warming more than the one before it.
 
 If $f''(t)$ were to become negative (while $f'(t)$ stays positive), temperatures would still be rising, but the *rate of warming would be slowing down*.
 
 </details>
 
+</details>
+
+</details>
+
 **3. A population grows according to a logistic model. During the early growth phase, is $P''(t)$ positive or negative? What about after the inflection point?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-- **Early growth (below carrying capacity/2):** $P''(t) > 0$ — the population is growing and *accelerating* (concave up).
-- **After the inflection point:** $P''(t) < 0$ — the population is still growing but *decelerating* (concave down) as it approaches carrying capacity.
+Picture the S-shape. Which half is bending up?
 
-The inflection point is where $P''(t) = 0$ — the moment the population switches from accelerating growth to decelerating growth. This is often the point of maximum growth rate.
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Positive early on, negative after the inflection point
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **Early growth (below carrying capacity/2):** $P''(t) > 0$. The population is growing and *accelerating* (concave up).
+- **After the inflection point:** $P''(t) < 0$. The population is still growing but *decelerating* (concave down) as it approaches carrying capacity.
+
+The inflection point is where $P''(t) = 0$, the moment the population switches from accelerating growth to decelerating growth. This is often the point of maximum growth rate.
+
+</details>
+
+</details>
 
 </details>
 
@@ -1281,16 +1464,14 @@ The inflection point is where $P''(t) = 0$ — the moment the population switche
 
 ### Understanding Concavity Through Visual Examples
 
-This 2×2 panel shows how the **second derivative** helps us interpret the **shape** or **curvature** of a function.  
-While the **first derivative** tells us whether a function is increasing or decreasing,  
-the **second derivative** tells us *how that rate of change itself is changing* — in other words, the function’s **concavity**.
+Each panel is colored by the sign of the **second derivative**: blue is concave up and red is concave down.
 
 ---
 
 **Panel A – Standard Concavity Change (\( f(x) = x^3 \))** 
 
 - The curve bends downward (red) for \( x < 0 \) and upward (blue) for \( x > 0 \).  
-- At \( x = 0 \), the concavity changes sign — this is a **classic inflection point**.  
+- At \( x = 0 \), the concavity changes sign. This is a **classic inflection point**.  
 - The slope passes smoothly through zero, marking a transition from “frowning” to “smiling” curvature.
 
 ---
@@ -1308,7 +1489,7 @@ the **second derivative** tells us *how that rate of change itself is changing* 
 
 - The curve bends downward everywhere, like an inverted bowl.  
 - The second derivative is always negative (\( f''(x) = -2 < 0 \)).  
-- Again, no inflection points — the function is entirely “frowning.”  
+- Again, no inflection points. The function is entirely “frowning.”  
 - This is the opposite of Panel B and appears in models of diminishing returns or peaked processes.
 
 ---
@@ -1317,15 +1498,15 @@ the **second derivative** tells us *how that rate of change itself is changing* 
 
 - The curve alternates between concave down (red) and concave up (blue).  
 - The **three inflection points** mark where the function’s curvature flips direction.  
-- Such patterns often arise in complex systems — e.g., ecosystems or climate variables —  
+- Such patterns often arise in complex systems (e.g., ecosystems or climate variables) 
   where growth, decline, and recovery phases alternate.
 
 ---
 
 **In summary:**  
 
-- **Concave up (blue)** means the slope is increasing — the function curves upward.  
-- **Concave down (red)** means the slope is decreasing — the function curves downward.  
+- **Concave up (blue)** means the slope is increasing. The function curves upward.  
+- **Concave down (red)** means the slope is decreasing. The function curves downward.  
 - **Inflection points** occur where \( f''(x) = 0 \) *and* the sign of \( f''(x) \) changes.  
 - Visualizing concavity helps us understand **how processes accelerate or decelerate**,  
   revealing turning behaviors and transition phases in environmental systems.
@@ -1355,7 +1536,7 @@ the second derivative tracks *how the rate of change itself is changing*.
 The process is almost identical to the one you used for the first derivative:
 
 1. **Take the second derivative** of the function \( f''(x) \).  
-2. **Set \( f''(x) = 0 \)** (or find where it’s undefined) — these are potential **inflection points**.  
+2. **Set \( f''(x) = 0 \)** (or find where it’s undefined). These are potential **inflection points**.  
 3. **Plot those values** on a number line.  
 4. **Pick test points** in each interval and plug them into \( f''(x) \) to determine its sign.  
 5. **Interpret the signs**:
@@ -1370,7 +1551,7 @@ The process is almost identical to the one you used for the first derivative:
 
 ### What Are Inflection Points?
 
-An **inflection point** is where the graph changes concavity — from **concave up** to **concave down**, or vice versa.  
+An **inflection point** is where the graph changes concavity, from **concave up** to **concave down**, or vice versa.  
 It’s a “bend change” in the curve.
 
 These occur where the **second derivative changes sign**.  
@@ -1437,9 +1618,9 @@ p4 <- plot_inflection(f5, f2_5, c(-4,4), 0,
 
 #### Summary: Understanding Different Types of Inflection Points
 
-Inflection points mark where a function’s **concavity changes** — from curving upward to curving downward or vice versa.  
+At an inflection point the curve stops bending one way and starts bending the other.  
 
-They reveal how the **rate of change itself is changing**, and they can take several distinct forms depending on the shape of the function.
+They don't all look the same. Here are four.
 
 ---
 
@@ -1456,11 +1637,11 @@ They reveal how the **rate of change itself is changing**, and they can take sev
 
 #### **B. Flat Inflection — Gentle Transition (\( f(x) = x^5 \))**  {-}
 
-- The graph flattens around the inflection point — almost straight.  
+- The graph flattens around the inflection point, almost straight.  
 - Both \( f'(x) \) and \( f''(x) \) are close to zero for a range of values.  
 - The curvature changes slowly rather than sharply.
 
-**Key idea:** Concavity changes, but very gradually — typical in smoothed or plateauing growth.
+**Key idea:** Concavity changes, but very gradually, typical in smoothed or plateauing growth.
 
 ---
 
@@ -1470,7 +1651,7 @@ They reveal how the **rate of change itself is changing**, and they can take sev
 - The inflection occurs while the function is still increasing or decreasing steadily.  
 - The slope is **not** zero at the inflection.  
 
-**Key idea:** A concavity change can happen even when the function is rising or falling — the slope doesn’t need to flatten.
+**Key idea:** A concavity change can happen even when the function is rising or falling. The slope doesn’t need to flatten.
 
 ---
 
@@ -1478,7 +1659,7 @@ They reveal how the **rate of change itself is changing**, and they can take sev
 
 - The curvature switches direction very quickly.  
 - The slope becomes extremely steep near the inflection.  
-- Found in **sigmoid** or **logistic-type** curves — classic in ecology, chemistry, and systems modeling.
+- Found in **sigmoid** or **logistic-type** curves, classic in ecology, chemistry, and systems modeling.
 
 **Key idea:** The inflection marks a **rapid acceleration–deceleration transition**, where the system shifts behavior quickly.
 
@@ -1486,8 +1667,7 @@ They reveal how the **rate of change itself is changing**, and they can take sev
 
 ### Why This Matters in Environmental Modeling
 
-Inflection points are where **processes change momentum** —  
-they tell us *when growth slows down, acceleration reverses, or a new regime begins.*
+An inflection point tells you *when the growth starts to slow down*, and that's well before the peak.
 
 Examples:
 
@@ -1500,8 +1680,8 @@ Examples:
 ### Key Takeaways
 
 - Inflection points occur where **\( f''(x) = 0 \)** *and* the **sign of \( f''(x) \)** changes.  
-- They describe **how the rate of change itself changes** — not just whether the function increases or decreases.  
-- Not all inflections look the same — they can be **flat, slanted, or steep**, depending on the function’s shape.  
+- They describe **how the rate of change itself changes**, not just whether the function increases or decreases.  
+- Not all inflections look the same. They can be **flat, slanted, or steep**, depending on the function’s shape.  
 - Recognizing these patterns helps interpret **tipping points** and **transitions** in environmental systems.
 
 ---
@@ -1519,31 +1699,29 @@ Examples:
 ### Key Takeaway
 
 - The **first derivative** tells us where a function rises or falls.  
-- The **second derivative** tells us how that rising or falling **bends** — whether it’s speeding up or slowing down.  
+- The **second derivative** tells us how that rising or falling **bends**, whether it’s speeding up or slowing down.  
 - Together, they give a **complete picture** of a system’s behavior: when it’s growing, when it’s stabilizing, and when it’s beginning to turn.
 
 
 ## Checking Asymptotes: Interpreting Limits and Long-Term Behavior
 
-Derivatives tell us how a function **changes** — where it rises, falls, or bends.  
-But to understand the **boundaries** of a system — what happens far into the future, or near values where behavior “blows up” — we turn to **asymptotes** and **limits**.
+Derivatives tell you what a function is doing now. What about in the long run? Or near a value where it blows up? For that we need **limits** and **asymptotes**.
 
-Asymptotes describe how a system behaves at its **edges**: under extreme conditions or near critical thresholds where the function becomes undefined.
+An asymptote is a line the function gets closer and closer to.
 
 ---
 
 ### Why Asymptotes Matter in Environmental Systems
 
-In environmental modeling, asymptotes often represent **natural limits** or **steady states** — the values that processes approach but never quite reach.  
-They can also signal **thresholds** where a process diverges or becomes undefined.
+A horizontal asymptote is often a **natural limit**, like a carrying capacity. The system gets closer to it but never quite arrives. A vertical one is usually a value where the model stops making sense.
 
 Examples:
 
-- **Logistic population models** approach a **horizontal asymptote** at the **carrying capacity** — growth slows but never exceeds it.  
+- **Logistic population models** approach a **horizontal asymptote** at the **carrying capacity**. Growth slows but never exceeds it.  
 - **Pollutant concentration** decays toward zero, forming a horizontal asymptote.  
-- **Runoff models** or rational functions can have **vertical asymptotes** where the model becomes undefined — such as a saturation or overflow threshold.
+- **Runoff models** or rational functions can have **vertical asymptotes** where the model becomes undefined, such as a saturation or overflow threshold.
 
-In short: asymptotes describe the **long-term limits** and **critical boundaries** of change.
+So always ask what happens at the edges.
 
 ---
 
@@ -1578,7 +1756,7 @@ Then check the **limit** from both sides.
 
 #### **2. Horizontal Asymptotes** {-}
 
-These describe the **end behavior** — what happens as \( x \to \infty \) or \( x \to -\infty \).
+These describe the **end behavior**, what happens as \( x \to \infty \) or \( x \to -\infty \).
 
 \[
 \text{If } \lim_{x \to \infty} f(x) = L \text{ or } \lim_{x \to -\infty} f(x) = L,
@@ -1590,7 +1768,7 @@ These describe the **end behavior** — what happens as \( x \to \infty \) or \(
 > As \( x \to \infty \), leading terms dominate → \( \dfrac{3x^2}{x^2} = 3 \).  
 > So \( y = 3 \) is a **horizontal asymptote**.
 
-In environmental terms, this might describe a pollutant concentration that rises and then stabilizes at a long-term equilibrium.
+That could be a pollutant that rises and then levels off.
 
 ---
 
@@ -1654,7 +1832,7 @@ Both → 0. Differentiate:
 \lim_{x \to 0} \frac{\cos x}{1} = 1.
 \]
 
-The ratio stabilizes to 1 — showing smooth near-zero behavior, not a blow-up.
+The ratio heads for 1. There's no blow-up at 0, just a hole.
 
 ---
 
@@ -1664,21 +1842,21 @@ The ratio stabilizes to 1 — showing smooth near-zero behavior, not a blow-up.
 \lim_{t \to \infty} \frac{e^{-0.1t}}{e^{-0.3t}}.
 \]
 
-Both → 0. Apply the rule:
+Both → 0. Try the rule and you get
 
 \[
 \lim_{t \to \infty} \frac{-0.1e^{-0.1t}}{-0.3e^{-0.3t}}
-= \frac{0.1}{0.3} e^{0.2t} \to \infty.
+= \lim_{t \to \infty} \frac{1}{3} \cdot \frac{e^{-0.1t}}{e^{-0.3t}}
 \]
 
-No horizontal asymptote — uptake dominates decay as time grows.
+We're still stuck with 0 over 0. The rule goes around in circles here. So simplify first: \(\dfrac{e^{-0.1t}}{e^{-0.3t}} = e^{0.2t} \to \infty\). There's no horizontal asymptote. Always look for the easy algebra before you reach for L'Hôpital.
 
 ---
 
 ### Key Takeaways
 
-- **Vertical asymptotes** show where functions become undefined or diverge — often thresholds or physical limits.  
-- **Horizontal asymptotes** show long-term limits — steady states or equilibrium conditions.  
+- **Vertical asymptotes** show where functions become undefined or diverge, often thresholds or physical limits.  
+- **Horizontal asymptotes** show long-term limits, steady states or equilibrium conditions.  
 - **L’Hôpital’s Rule** helps confirm these limits when algebra gives indeterminate forms.
 
 ---
@@ -1692,15 +1870,29 @@ Find horizontal and vertical asymptotes (if any):
 3. \( f(x) = \dfrac{x}{e^x} \)  
 4. \( f(x) = \dfrac{e^x - 1}{x} \)
 
-<details>
-<summary><strong>Show Example Answers</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Vertical: what makes the bottom zero? Horizontal: what happens when \(x\) gets huge, *and* when it gets hugely negative?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(y = 2\). 2. \(x = 4\) and \(y = 0\). 3. \(y = 0\) on the right. 4. \(y = 0\) on the left.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 | Function | Asymptote | Type | How Found |
 |-----------|------------|------|-----------|
 | \( \dfrac{2x^2 - 1}{x^2 + 1} \) | \( y = 2 \) | Horizontal | Leading term ratio |
-| \( \dfrac{1}{x - 4} \) | \( x = 4 \) | Vertical | Denominator → 0 |
+| \( \dfrac{1}{x - 4} \) | \( x = 4 \) and \( y = 0 \) | Vertical and horizontal | Denominator → 0 at 4, and \( \frac{1}{\text{huge}} \to 0 \) |
 | \( \dfrac{x}{e^x} \) | \( y = 0 \) | Horizontal | L’Hôpital’s Rule |
-| \( \dfrac{e^x - 1}{x} \) | none | – | Limit \( \to \infty \) as \( x \to \infty \) |
+| \( \dfrac{e^x - 1}{x} \) | \( y = 0 \) | Horizontal, on the left | As \( x \to -\infty \) the top heads for \(-1\) and the bottom gets huge. On the right it goes to \( \infty \) |
+
+</details>
+
+</details>
 
 </details>
 
@@ -1710,25 +1902,51 @@ Find horizontal and vertical asymptotes (if any):
 
 1. How does L’Hôpital’s Rule connect **derivatives** to **asymptotic limits**?  
 2. Why might a **horizontal asymptote** represent equilibrium, while a **vertical asymptote** represents system failure or a boundary?  
-3. How can evaluating these limits guide environmental interpretations — like steady-state pollution, population plateaus, or saturation thresholds?
+3. How can evaluating these limits guide environmental interpretations, like steady-state pollution, population plateaus, or saturation thresholds?
 
 > **Big Idea:**  
 > Derivatives describe **how** systems change.  
 > Asymptotes and limits reveal **where** those systems are headed.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What do you get if you put \(\infty\) into \(\frac{x}{e^x}\)? And what does the rule let you do about it?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It turns a limit you can't read into one you can, using derivatives. Horizontal asymptotes are where a system settles. Vertical ones are where the model breaks.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(\frac{\infty}{\infty}\) doesn't tell you anything. L'Hôpital's Rule compares how *fast* the top and bottom are growing, and those are their derivatives. For \(\frac{x}{e^x}\), the top grows at a rate of 1 and the bottom at \(e^x\). The bottom wins, so the limit is 0.
+
+2. Near a **horizontal** asymptote, nothing much is changing. That's what equilibrium is. Near a **vertical** asymptote, the numbers head for infinity. No real lake has an infinite concentration, so that's the model telling you it no longer works there.
+
+3. The limit gives you the long-term answer. If \(C(t) \to 3\) mg/L and the standard is 2 mg/L, waiting won't fix it. If \(P(t) \to 500\), you know the carrying capacity is 500.
+
+</details>
+
+</details>
+
+</details>
+
+
 
 
 ## Practice: Applying Derivatives to Real-World Change
 
-These exercises will help you reinforce the key ideas from this chapter — how to identify where functions rise and fall, locate local and global extrema, and interpret concavity and inflection points in context.
+Time to practice. Find where functions go up and down, find the highs and lows, and work out the concavity.
 
-Work symbolically where possible, but always connect your mathematical findings back to what they *mean* in an environmental system.
+Do the algebra, then tell me what it *means*.
 
 ---
 
 ### Practice A — Local vs. Global Extrema and Increasing/Decreasing Behavior {-}
 
-Answer each question briefly. These are concept checks — you don’t need full algebraic work unless noted.
+Answer each question briefly. These are concept checks. You don’t need full algebraic work unless noted.
 
 ---
 
@@ -1739,17 +1957,27 @@ c) Can it have more than one global maximum? Explain why or why not.
 d) Where might global extrema occur if the function is only defined over a **finite interval**?  
 e) Give one environmental example where a **local maximum** matters more than the global one.
 
-<details>
-<summary><strong>Show Example Answers</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+"Local" means compared to its neighbors.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A local maximum is the highest point nearby. A global maximum is the highest point anywhere.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **a)**  
-A **local maximum** is the highest point in a small neighborhood — higher than nearby values.  
+A **local maximum** is the highest point in a small neighborhood, higher than nearby values.  
 A **global maximum** is the highest point across the entire function or dataset.
 
 ---
 
 **b)**  
-Yes — a function can have **multiple local maxima** if it rises and falls several times,  
+Yes, a function can have **multiple local maxima** if it rises and falls several times,  
 like temperature peaks over several days.
 
 ---
@@ -1767,9 +1995,13 @@ either at **critical points inside the interval** or at the **endpoints** of the
 ---
 
 **e)**  
-An example is a **daily air temperature cycle** —  
+An example is a **daily air temperature cycle**,
 the **local maximum** (afternoon high) matters more for understanding daily heat stress  
 than the **global maximum** (the hottest day of the year).
+
+</details>
+
+</details>
 
 </details>
 
@@ -1779,7 +2011,7 @@ than the **global maximum** (the hottest day of the year).
 ---
 
 #### 2. Identify Extrema from Description {-}
-For each situation below, decide whether the described value is a **local** or **global** maximum/minimum — and explain why.
+For each situation below, decide whether the described value is a **local** or **global** maximum/minimum, and explain why.
 
 | Scenario | Your Answer | Why? |
 |-----------|--------------|------|
@@ -1789,16 +2021,30 @@ For each situation below, decide whether the described value is a **local** or *
 | A drought reaches its most severe week within a summer. |  |  |
 | The coldest temperature ever recorded in the city’s history. |  |  |
 
-<details>
-<summary><strong>Show Example Answers</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Ask: is there a higher (or lower) one somewhere else in the record?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Local max, global max, local max, local min, global min
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 | Scenario | Your Answer | Why? |
 |-----------|:------------:|------|
 | A lake’s surface temperature is warmest in July but colder in January. | **Local Maximum** | It’s the warmest point within a repeating yearly cycle, not the highest ever recorded. |
 | The single hottest day recorded in 2024. | **Global Maximum** | It’s the highest temperature across the entire year’s data. |
-| A species’ population peaks every spring but overall declines over decades. | **Local Maximum** | Each spring peak is local — it’s high for that season but not the highest overall. |
+| A species’ population peaks every spring but overall declines over decades. | **Local Maximum** | Each spring peak is local. It’s high for that season but not the highest overall. |
 | A drought reaches its most severe week within a summer. | **Local Minimum** | It’s the lowest rainfall (or highest dryness) point within that season. |
-| The coldest temperature ever recorded in the city’s history. | **Global Minimum** | It’s the lowest value across all data collected — the absolute record low. |
+| The coldest temperature ever recorded in the city’s history. | **Global Minimum** | It’s the lowest value across all data collected, the absolute record low. |
+
+</details>
+
+</details>
 
 </details>
 
@@ -1814,12 +2060,23 @@ Without detailed computation, sketch rough graphs showing examples of each:
 
 Label your axes and mark each point as “local” or “global.”
 
-<details>
-<summary><strong>Show Example Sketches and Explanations</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You can use \(x^3 - 3x\), an upside-down parabola with the ends cut off, \(e^x\) and \(\sin x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+There are lots of right answers. Compare yours with the sketches in the solution.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **1. One Local Max and One Local Min**  
-A simple **cubic** shape — rises, peaks, dips, and rises again.  
+A simple **cubic** shape, rises, peaks, dips, and rises again.  
 Example: \( f(x) = x^3 - 3x \)  
+
 - Local max around \( x = -1 \)  
 - Local min around \( x = 1 \)
 
@@ -1828,14 +2085,16 @@ Example: \( f(x) = x^3 - 3x \)
 **2. Global Extrema at Endpoints**  
 A **downward-opening parabola** restricted to a finite domain.  
 Example: \( f(x) = -x^2 + 4x \) on \( [0, 5] \)  
+
 - Global max at \( x = 2 \) (inside domain)  
-- Global min at \( x = 0 \) or \( x = 5 \) (endpoints)
+- Global min at \( x = 5 \) (an endpoint), where \( f(5) = -5 \)
 
 ---
 
-**3. Increasing Everywhere — No Maximum**  
+**3. Increasing Everywhere, No Maximum**  
 An **exponential growth** curve, always rising.  
 Example: \( f(x) = e^x \)  
+
 - No maximum; the function keeps increasing.  
 - Minimum occurs at the smallest \( x \) in the domain.
 
@@ -1844,6 +2103,7 @@ Example: \( f(x) = e^x \)
 **4. Periodic Function with Repeating Maxima and Minima**  
 A **sine wave** pattern.  
 Example: \( f(x) = \sin(x) \)  
+
 - Local max at \( x = \pi/2, \, 5\pi/2, \ldots \)  
 - Local min at \( x = 3\pi/2, \, 7\pi/2, \ldots \)
 
@@ -1852,7 +2112,20 @@ Example: \( f(x) = \sin(x) \)
 **Sketching Notes:**  
 Label your axes clearly.  
 Mark approximate peaks and valleys with small dots and note whether they’re local or global.  
-You don’t need perfect scaling — focus on capturing shape and turning points.
+You don’t need perfect scaling. Focus on capturing shape and turning points.
+
+```{r extrema-sketches-solution, fig.cap="The four sketches.", fig.alt="Four small graphs. A cubic with a local maximum at negative 1 and local minimum at 1. A downward parabola on 0 to 5 with a global maximum at 2 and global minimum at 5. An exponential curve that always rises. A sine wave with repeating peaks and troughs.", echo=FALSE, fig.height=5.5}
+op <- par(mfrow = c(2, 2), mar = c(3, 3, 2.5, 1), mgp = c(1.6, 0.5, 0)); cb <- "#1a4b8c"; cr <- "#9a2820"
+curve(x^3 - 3*x, -2.2, 2.2, lwd = 3, col = cb, ylab = "", main = "1. Local max and local min"); points(c(-1, 1), c(2, -2), pch = 19, col = cr, cex = 1.3)
+curve(-x^2 + 4*x, 0, 5, lwd = 3, col = cb, ylab = "", main = "2. Global min at an endpoint"); points(c(2, 5), c(4, -5), pch = 19, col = cr, cex = 1.3)
+curve(exp(x), -2, 3, lwd = 3, col = cb, ylab = "", main = "3. Always increasing")
+curve(sin(x), 0, 4*pi, n = 300, lwd = 3, col = cb, ylab = "", main = "4. Repeating"); points((1:4)*pi - pi/2, c(1, -1, 1, -1), pch = 19, col = cr, cex = 1.3)
+par(op)
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -1909,7 +2182,7 @@ p4 <- ggplot(df4, aes(x, y)) +
 ```
 
 Use the graphs to answer the questions below.  
-No calculations — just interpret visually.
+No calculations, just interpret visually.
 
 ---
 
@@ -1923,7 +2196,7 @@ Which point is the **global minimum**?
 
 **d)** Does the graph suggest the global extrema occur **within** the domain or **at the endpoints**?
 
-**e)** In words, describe what this pattern could represent in an environmental system —  
+**e)** In words, describe what this pattern could represent in an environmental system,
 for example, a population rising, stabilizing, and then declining.
 
 ---
@@ -1932,10 +2205,21 @@ for example, a population rising, stabilizing, and then declining.
 > When you read a graph like this, what clues tell you where the slope changes from positive to negative (and vice versa)?  
 > How does that connect to the idea of the **derivative being zero** at turning points?
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Trace each one from left to right. Mark every place you change direction, then check the two ends.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+See the summary table in the solution
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Function 1: \( f(x) = x^3 - 3x^2 + 2 \)**  
+
 - **Derivative:** \( f'(x) = 3x^2 - 6x = 3x(x - 2) \)  
 - **Critical Points:** \( x = 0, 2 \)  
 - \( f(0) = 2 \) (local **max**), \( f(2) = -2 \) (local **min**)  
@@ -1944,6 +2228,7 @@ for example, a population rising, stabilizing, and then declining.
 ---
 
 **Function 2: \( f(x) = -x^2 + 4x, \, 0 \le x \le 5 \)**  
+
 - **Derivative:** \( f'(x) = -2x + 4 \) → zero at \( x = 2 \)  
 - \( f(2) = 4 \) (local **and global max**)  
 - Endpoints: \( f(0) = 0, f(5) = -5 \) → global **min** at \( x = 5 \)
@@ -1951,6 +2236,7 @@ for example, a population rising, stabilizing, and then declining.
 ---
 
 **Function 3: \( f(x) = \sin(x), \, 0 \le x \le 2\pi \)**  
+
 - **Derivative:** \( f'(x) = \cos(x) \) → zero at \( x = \pi/2, 3\pi/2 \)  
 - \( f(\pi/2) = 1 \) (local **max**)  
 - \( f(3\pi/2) = -1 \) (local **min**)  
@@ -1959,6 +2245,7 @@ for example, a population rising, stabilizing, and then declining.
 ---
 
 **Function 4: \( f(x) = x^4 - 4x^2 + 2 \)**  
+
 - **Derivative:** \( f'(x) = 4x^3 - 8x = 4x(x^2 - 2) \)  
 - **Critical Points:** \( x = 0, \pm \sqrt{2} \)  
 - \( f(0) = 2 \) (local **max**)  
@@ -1977,6 +2264,10 @@ for example, a population rising, stabilizing, and then declining.
 
 </details>
 
+</details>
+
+</details>
+
 
 #### 5. Environmental Reflection {-}
 
@@ -1992,30 +2283,48 @@ For each model below, explain what a **maximum** and **minimum** represent physi
 How might a **local maximum** signal a short-term event,  
 while a **global maximum** represents a long-term limit?
 
-<details>
-<summary><strong>Show Example Answers</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What would be happening in the real system on that day?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The most and the least: the biggest population, the worst pollution, the hottest day
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Population Growth Curve**  
-- A **maximum** represents the largest population the environment can support — often called the **carrying capacity**.  
+
+- A **maximum** represents the largest population the environment can support, often called the **carrying capacity**.  
 - A **minimum** could represent a population crash or recovery low point after a disturbance.
 
 ---
 
 **Pollutant Concentration Through Time**  
+
 - A **maximum** indicates the **peak pollution level**, possibly following an industrial discharge or storm runoff.  
 - A **minimum** shows when pollutant levels are **lowest**, perhaps after cleanup or dilution events.
 
 ---
 
 **Temperature Cycle Across a Year**  
+
 - The **maximum** represents the **hottest part of the year**, typically midsummer.  
 - The **minimum** represents the **coldest period**, usually midwinter.
 
 ---
 
 **Discussion:**  
-- A **local maximum** reflects a short-term spike or seasonal high — a temporary event such as a heatwave, bloom, or discharge.  
-- A **global maximum** represents the absolute upper limit across the full record — for example, the **warmest year on record** or the **highest CO₂ concentration** in history.
+
+- A **local maximum** reflects a short-term spike or seasonal high, a temporary event such as a heatwave, bloom, or discharge.  
+- A **global maximum** represents the absolute upper limit across the full record, for example, the **warmest year on record** or the **highest CO₂ concentration** in history.
+
+</details>
+
+</details>
 
 </details>
 
@@ -2026,7 +2335,7 @@ Find all \(x\)-values where \(f'(x)=0\). Keep answers exact. If a factor is repe
 
 ---
 
-**1) Polynomials **  
+**1) Polynomials**  
 a) \( f'(x)=4x(x-2)(x+3) \)  
 b) \( f'(x)=-2(x-1)^2(x+4) \)  
 c) \( f'(x)=3x^3-12x^2+9x \)  *(hint: factor out the 3 first)*  
@@ -2034,7 +2343,7 @@ d) \( f'(x)=(x^2-1)(x+2) \)
 
 ---
 
-**2) Trig & Exponential Factors **  
+**2) Trig & Exponential Factors**  
 e) \( f'(x)=e^{x}\big(x^2-9\big) \)  
 f) \( f'(x)=\sin x\,(2\cos x-1) \)  
 g) \( f'(x)=e^{2x}(x-5)^2(3-x) \)  
@@ -2053,7 +2362,7 @@ k) \( f'(x)=\big(3x-1\big)^2\big(x^2-4\big)\big(x+1\big) \)
 
 ---
 
-**4) Quotients — Remember:**  
+**4) Quotients: Remember:**  
 If \( f'(x)=\dfrac{N(x)}{D(x)} \), then \( f'(x)=0 \iff N(x)=0 \) **and** \(D(x)\ne 0\). Also exclude points where \(D(x)=0\) (not in the derivative’s domain).
 
 l) \( f'(x)=\dfrac{(x-3)(x+2)}{(x-1)^2} \)  
@@ -2063,8 +2372,24 @@ o) \( f'(x)=\dfrac{e^{x}(x-1)}{(x+2)^4} \)
 
 ---
 
-<details>
-<summary><strong>Show Solutions </strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If things multiply to zero, one of them is zero. Set each factor to zero on its own.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a) \(0, 2, -3\)  b) \(1, -4\)  c) \(0, 1, 3\)  d) \(-2, -1, 1\)
+
+e) \(\pm 3\)  f) \(k\pi\) and \(\pm\frac{\pi}{3} + 2k\pi\)  g) \(3, 5\)  h) \(\frac{\pi}{2} + k\pi\), \(\frac{\pi}{6} + 2k\pi\) and \(\frac{5\pi}{6} + 2k\pi\)
+
+i) \(0, 1, -\frac{1}{2}\)  j) \(2, -\sqrt{3}\)  k) \(\frac{1}{3}, \pm 2, -1\)
+
+l) \(3, -2\)  m) \(\frac{\pi}{6} + 2k\pi\), \(\frac{5\pi}{6} + 2k\pi\) and \(\pi + 2k\pi\)  n) \(4, -5\)  o) \(1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **1) Polynomials**  
 a) \(x=0,\,2,\,-3\)  
@@ -2081,7 +2406,7 @@ h) \(\cos x=0\Rightarrow x=\tfrac{\pi}{2}+k\pi;\; 1-2\sin x=0\Rightarrow \sin x=
 **3) Mixed Product/Chain**  
 i) \(x=0\), \(x=1\), \(x=-\tfrac12\)  
 j) \(x=2\), \(x=-\sqrt{3}\)  *(note: \(x^2+1\neq 0\))*  
-k) \(x=\tfrac13\)), \(x=\pm 2\), \(x=-1\)
+k) \(x=\tfrac13\), \(x=\pm 2\), \(x=-1\)
 
 **4) Quotients** *(zeros from numerator, exclude denominator zeros)*  
 l) Zeros: \(x=3,-2\); exclude \(x=1\) (denominator)  
@@ -2091,11 +2416,16 @@ o) Zeros: \(x=1\); exclude \(x=-2\) (denominator)
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Practice C — First Derivative Sign Chart Construction {-}
 
 For each derivative,  
+
 1. Factor if possible.  
 2. Mark critical points on a number line.  
 3. Use test points to build a **sign chart** for \( f'(x) \).  
@@ -2112,23 +2442,36 @@ For each derivative,
 > Where are the turning points, and how do you know?
 
 
-<details>
-<summary><strong>Show Solutions</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Factor first. Then pick one easy number in each interval.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1) min at \(x = 1\), max at \(x = 3\). 2) max at \(\frac{2\pi}{3}\), min at \(\frac{4\pi}{3}\), repeating every \(2\pi\). 3) max at \(x = 0\), min at \(x = \pm\sqrt{2}\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 ---
 
-**1) \( f(x) = -x^3 + 6x^2 - 9x + 20 \)  **
+**1) \( f(x) = -x^3 + 6x^2 - 9x + 20 \)**
+
 \( f'(x) = -3x^2 + 12x - 9 = -3(x-1)(x-3) \)
 
 **Critical points:** \(x=1,\,3\).
 
 **Sign chart for \(f'(x)\):**  
 Intervals: \((-\infty,1)\), \((1,3)\), \((3,\infty)\)  
+
 - Test \(x=0\): \(f'(x)<0\) → **decreasing**  
 - Test \(x=2\): \(f'(x)>0\) → **increasing**  
 - Test \(x=4\): \(f'(x)<0\) → **decreasing**
 
 **Conclusions:**  
+
 - Increasing on \((1,3)\)  
 - Decreasing on \((-\infty,1)\) and \((3,\infty)\)  
 - \(x=1\): \(- \to +\) ⇒ **local minimum**  
@@ -2136,7 +2479,8 @@ Intervals: \((-\infty,1)\), \((1,3)\), \((3,\infty)\)
 
 ---
 
-**2) \( f(x) = \sin x + \tfrac{x}{2} \)  **
+**2) \( f(x) = \sin x + \tfrac{x}{2} \)**
+
 \( f'(x) = \cos x + \tfrac{1}{2} \)
 
 **Critical points (general):** solve \(\cos x = -\tfrac{1}{2}\)  
@@ -2148,11 +2492,13 @@ x = \frac{2\pi}{3} + 2k\pi,\quad x = \frac{4\pi}{3} + 2k\pi,\quad k\in\mathbb{Z}
 
 **Sign chart on \([0,2\pi]\):**  
 Intervals: \((0,\tfrac{2\pi}{3})\), \((\tfrac{2\pi}{3},\tfrac{4\pi}{3})\), \((\tfrac{4\pi}{3},2\pi)\)  
+
 - Test \(x=0\): \(f'(0)=1+\tfrac12>0\) → **increasing**  
 - Test \(x=\pi\): \(-1+\tfrac12<0\) → **decreasing**  
 - Test \(x=\tfrac{3\pi}{2}\): \(0+\tfrac12>0\) → **increasing**
 
 **Conclusions (repeat every \(2\pi\))**  
+
 - Increasing on \(\big(2k\pi,\,\tfrac{2\pi}{3}+2k\pi\big)\) and \(\big(\tfrac{4\pi}{3}+2k\pi,\,2\pi+2k\pi\big)\)  
 - Decreasing on \(\big(\tfrac{2\pi}{3}+2k\pi,\,\tfrac{4\pi}{3}+2k\pi\big)\)  
 - \(x=\tfrac{2\pi}{3}+2k\pi\): \(+ \to -\) ⇒ **local maximum**  
@@ -2167,12 +2513,14 @@ Intervals: \((0,\tfrac{2\pi}{3})\), \((\tfrac{2\pi}{3},\tfrac{4\pi}{3})\), \((\t
 
 **Sign chart for \(f'(x)\):**  
 Intervals: \((-\infty,-\sqrt2)\), \((-\sqrt2,0)\), \((0,\sqrt2)\), \((\sqrt2,\infty)\)  
+
 - Test \(x=-2\): \(\,f'(x)<0\) → **decreasing**  
 - Test \(x=-\tfrac12\): \(f'(x)>0\) → **increasing**  
 - Test \(x=\tfrac12\): \(f'(x)<0\) → **decreasing**  
 - Test \(x=2\): \(f'(x)>0\) → **increasing**
 
 **Conclusions:**  
+
 - Increasing on \((-\sqrt2,0)\) and \((\sqrt2,\infty)\)  
 - Decreasing on \((-\infty,-\sqrt2)\) and \((0,\sqrt2)\)  
 - \(x=-\sqrt2\): \(- \to +\) ⇒ **local minimum**  
@@ -2183,10 +2531,23 @@ Intervals: \((-\infty,-\sqrt2)\), \((-\sqrt2,0)\), \((0,\sqrt2)\), \((\sqrt2,\in
 ---
 
 **Challenge (sketching from sign charts):**  
+
 - Mark critical points on the \(x\)-axis.  
 - Use the intervals of “increasing/decreasing” to draw the qualitative shape.  
 - Place peaks where \(f'\) goes \(+\to-\) and valleys where \(f'\) goes \(-\to+\).  
 - You may add concavity hints using \(f''\) if desired, but the sign chart alone is enough to locate turning points.
+
+```{r sign-chart-challenge-solution, fig.cap="The three functions with their turning points.", fig.alt="Three graphs. A cubic with a local minimum at 1 and maximum at 3. Sine plus half x with a maximum near 2.1 and a minimum near 4.2. A W-shaped quartic with minimums at plus and minus root 2 and a maximum at 0.", echo=FALSE, fig.width=9, fig.height=3.6}
+op <- par(mfrow = c(1, 3), mar = c(4, 3, 2, 1)); cb <- "#1a4b8c"; cr <- "#9a2820"
+curve(-x^3 + 6*x^2 - 9*x + 20, -0.3, 4.4, lwd = 3, col = cb, ylab = "", main = "1"); points(c(1, 3), c(16, 20), pch = 19, col = cr, cex = 1.6)
+curve(sin(x) + x/2, 0, 2*pi, lwd = 3, col = cb, ylab = "", main = "2"); z <- c(2, 4)*pi/3; points(z, sin(z) + z/2, pch = 19, col = cr, cex = 1.6)
+curve(x^4 - 4*x^2, -2.2, 2.2, lwd = 3, col = cb, ylab = "", main = "3"); points(c(-sqrt(2), 0, sqrt(2)), c(-4, 0, -4), pch = 19, col = cr, cex = 1.6)
+par(op)
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -2208,12 +2569,22 @@ d) Identify any **inflection points**.
 > How does a concave-up region differ in meaning from a concave-down region in these examples?
 
 
-<details>
-<summary><strong>Show Solutions</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Take the derivative twice. The inflection point is where \(f''\) *changes sign*.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1) \((2, 2)\). 2) \((0, 0)\). 3) \(\left(\pm\frac{1}{\sqrt{3}}, -\frac{5}{9}\right)\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 ---
 
-**1) \( f(x) = x^3 - 6x^2 + 9x \) **  *(Population growth with competition)* 
+**1) \( f(x) = x^3 - 6x^2 + 9x \)**  *(Population growth with competition)* 
 
 **a) \( f''(x) \):**  
 \( f'(x) = 3x^2 - 12x + 9 \) → \( f''(x) = 6x - 12 \)
@@ -2222,6 +2593,7 @@ d) Identify any **inflection points**.
 \( 6x - 12 = 0 \Rightarrow x = 2 \)
 
 **c) Concavity:**  
+
 - \( x < 2 \): \( f''(x) < 0 \) → **concave down**  
 - \( x > 2 \): \( f''(x) > 0 \) → **concave up**
 
@@ -2241,6 +2613,7 @@ At \( x=2 \), \( f(2) = 8 - 24 + 18 = 2 \).
 \(\operatorname{sech}^2(x) > 0\) for all \(x\), so zero occurs when \(\tanh(x)=0 \Rightarrow x=0\).
 
 **c) Concavity:**  
+
 - \( x < 0 \): \(\tanh(x) < 0 \Rightarrow f''(x) > 0\) → **concave up**  
 - \( x > 0 \): \(\tanh(x) > 0 \Rightarrow f''(x) < 0\) → **concave down**
 
@@ -2253,12 +2626,13 @@ At \( x=2 \), \( f(2) = 8 - 24 + 18 = 2 \).
 **3) \( f(x) = x^4 - 2x^2 \)**  
 
 **a) \( f''(x) \):**  
-\( f'(x) = 4x^3 - 8x \) → \( f''(x) = 12x^2 - 4 = 4(3x^2 - 1) \)
+\( f'(x) = 4x^3 - 4x \) → \( f''(x) = 12x^2 - 4 = 4(3x^2 - 1) \)
 
 **b) Solve \( f''(x)=0 \):**  
 \( 3x^2 - 1 = 0 \Rightarrow x = \pm \frac{1}{\sqrt{3}} \)
 
 **c) Concavity:**  
+
 - \( |x| < \frac{1}{\sqrt{3}} \): \( f''(x) < 0 \) → **concave down**  
 - \( |x| > \frac{1}{\sqrt{3}} \): \( f''(x) > 0 \) → **concave up**
 
@@ -2278,11 +2652,16 @@ At \( x=2 \), \( f(2) = 8 - 24 + 18 = 2 \).
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Practice E — Second Derivative Sign Charts and Inflection Behavior{-}
 
 For each function,  
+
 1. Find \( f''(x) \).  
 2. Solve \( f''(x) = 0 \).  
 3. Use test points to fill in a **second derivative sign chart**.  
@@ -2299,22 +2678,18 @@ For each function,
 - Where does each function “switch curvature”?  
 - How might that correspond to a transition or tipping point in an environmental process (e.g., when growth stops accelerating)?
 
----
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-### Reflection
+For each one, take the derivative twice, set it to zero, and test a number on each side.
 
-1. How does analyzing **derivatives** deepen your understanding of how systems *change* rather than simply *behave*?  
-2. What does a “flat slope” or “bend change” mean in a real environmental context?  
-3. Why do scientists care about *when* a rate of change stops increasing — even before it becomes negative?
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-> *Hint:* These are often the earliest signals of approaching thresholds or turning points —  
-> moments when proactive management can still alter the course of change.
+1) and 2): \((0, 0)\). 3): \(x = 0\) and \(x = \pm\sqrt{\frac{3}{2}} \approx \pm 1.22\).
 
-
-<details>
-<summary><strong>Show Solutions</strong></summary>
-
----
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **1) \( f(x) = x^3 - 3x \)**
 
@@ -2372,25 +2747,62 @@ For each function,
 | \((\sqrt{3/2},\infty)\)   | \(2\) | \(+\) | Concave **up**   |
 
 **Inflection points (sign changes at each zero of \(f''\)):**  
+
 - \( x=-\sqrt{\tfrac{3}{2}} \), \( f(x) \approx +1.286 \)  
 - \( x=0 \), \( f(0)=0 \)  
 - \( x=+\sqrt{\tfrac{3}{2}} \), \( f(x) \approx -1.286 \)
 
-**Interpretation:** Multiple curvature flips (down→up→down→up) — a richer transition pattern, typical of systems cycling through phases of acceleration and deceleration.
+**Interpretation:** Multiple curvature flips (down→up→down→up), a richer transition pattern, typical of systems cycling through phases of acceleration and deceleration.
+
+```{r practice-e-graphs, fig.cap="The three functions with their inflection points.", fig.alt="Three graphs with inflection points marked in red. The first two are S-shaped cubics that switch from bending down to bending up at the origin. The third has three inflection points, near negative 1.22, 0 and 1.22.", echo=FALSE, fig.width=9, fig.height=3.6}
+op <- par(mfrow = c(1, 3), mar = c(4, 3, 2, 1)); cb <- "#1a4b8c"; cr <- "#9a2820"
+curve(x^3 - 3*x, -2.2, 2.2, lwd = 3, col = cb, ylab = "", main = "1"); points(0, 0, pch = 19, col = cr, cex = 1.6)
+curve(x^3/3 - x, -2.2, 2.2, lwd = 3, col = cb, ylab = "", main = "2"); points(0, 0, pch = 19, col = cr, cex = 1.6)
+g <- function(x) 0.2*x^5 - x^3; curve(g, -2.3, 2.3, lwd = 3, col = cb, ylab = "", main = "3"); z <- c(-1, 0, 1)*sqrt(1.5); points(z, g(z), pch = 19, col = cr, cex = 1.6)
+par(op)
+```
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
-**Big-Picture Interpretation (all three)**
+### Reflection
 
-- A **curvature switch** (sign change in \( f'' \)) indicates a transition in *how* the system is changing (acceleration ↔ deceleration).  
-- In environmental terms, these are early indicators of **tipping points** (e.g., growth moving from speeding up to slowing down before peaking).
+1. How does analyzing **derivatives** deepen your understanding of how systems *change* rather than simply *behave*?  
+2. What does a “flat slope” or “bend change” mean in a real environmental context?  
+3. Why do scientists care about *when* a rate of change stops increasing, even before it becomes negative?
+
+> *Hint:* These are often the earliest signals of approaching thresholds or turning points,
+> moments when proactive management can still alter the course of change.
 
 
-**Reflection**
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-1. Derivatives let you study **change of change** (acceleration), revealing transitions before peaks or troughs appear.  
-2. A **flat slope** (\( f'(x)=0 \)) marks a turning point; a **bend change** (sign change in \( f'' \)) marks a shift in acceleration — both are diagnostically different.  
-3. Scientists watch for where the rate of change **stops increasing** ( \( f''\) changes sign) because it often precedes critical thresholds — a chance for **early intervention**.
+When a car starts to brake, is it still moving forward?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A flat slope is a turning point. A bend change is an early warning.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. The value tells you where you are. The derivative tells you where you're heading, and the second derivative tells you if that's about to change.
+
+2. A **flat slope** is a turning point, like the crest of a flood. A **bend change** is when things stop speeding up and start slowing down. The river is still rising, but not as fast as an hour ago.
+
+3. It's an early warning. If an algae bloom is still growing but the growth has started to slow, the peak is on its way. If a fish stock is still growing but more slowly each year, you have time to change the catch limit before it starts to fall.
+
+</details>
+
+</details>
 
 </details>
 

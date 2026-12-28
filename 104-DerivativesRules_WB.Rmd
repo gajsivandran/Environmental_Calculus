@@ -5,12 +5,12 @@
 By the end of this chapter, you should be able to:
 
 1. **Read mathematical expressions as instructions** and decompose a function into sums, constants, powers, products, quotients, and compositions.  
-2. **Apply basic rules** — constant, power, constant multiple, sum/difference, \( e^x \), \( \ln x \), \( \sin x \), \( \cos x \) — to differentiate common terms without reverting to limits.  
+2. **Apply the basic rules** (constant, power, constant multiple, sum/difference, \( e^x \), \( \ln x \), \( \sin x \), \( \cos x \)) without going back to limits.  
 3. **Use the product, quotient, and chain rules** to differentiate functions built from multiple changing parts, showing clear intermediate steps and correct notation.  
 4. **Select the right rule(s)** for a given function by identifying its top-level structure and any nested “inside–outside” relationships.  
 5. **Interpret derivatives in context**, explaining what a computed rate of change means for an environmental quantity (e.g., pollutant concentration, biomass, streamflow).  
 6. **Check and simplify results**, factoring, combining like terms, and performing quick reasonableness checks (units, signs, limiting behavior).  
-7. **Communicate with multiple notations** — prime, Leibniz, and operator — and translate between them accurately.  
+7. **Read and write all three notations** (prime, Leibniz and operator) and switch between them.  
 8. **Diagnose common errors**, such as forgetting the inner derivative or misusing product vs. chain rule, and correct them using structured reasoning or unit checks.  
 
 ---
@@ -24,9 +24,9 @@ Given a new environmental model, you can:
 
 ## Activity: Reading Math as Instructions — The Derivative of a Constant
 
-Not all functions *change*. A constant function is perfectly flat — no growth, no decline, no change over time or space.  
+A constant function is perfectly flat. It never goes up and it never goes down.  
 
-The derivative gives us a way to *prove* that this lack of change equals a slope of zero.
+So what's its slope? Zero. Let's prove it.
 
 ---
 
@@ -50,6 +50,32 @@ Read this equation aloud and explain what each part is telling you to do:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\frac{d}{dx}\) is an instruction. \(c\) is just a number.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"The derivative of a constant is zero."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Symbol | What it tells you to do |
+|:--|:--|
+| \( \frac{d}{dx} \) | Take the derivative of what comes next, with respect to \(x\) |
+| \( c \) | A number that never changes |
+| \( = 0 \) | The answer is always zero |
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 2: Translate to a Step-by-Step Recipe
@@ -58,7 +84,7 @@ Read this equation aloud and explain what each part is telling you to do:
 **Activity:**  
 In your own words, describe what the rule for a constant tells you to do.
 
-1. Recognize that the function’s value **never changes** — it’s constant for all \( x \).  
+1. Recognize that the function’s value **never changes**. It’s the same for all \( x \).  
 2. The “rate of change” or “slope” is therefore **zero everywhere**.  
 3. When you apply the derivative operator \( \frac{d}{dx} \), the output is \( 0 \).
 
@@ -73,6 +99,28 @@ Now apply this to three examples:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Is there an \(x\) in any of these?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+0, 0 and 0
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+There's no \(x\) in any of them, so nothing changes when \(x\) changes: \(f'(x) = 0\) for 7, for \(-12\) and for \(3.14\). It doesn't matter how big the number is, or if it's negative.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -90,7 +138,7 @@ If \( f(x) = c \) (a constant), then:
 f'(x) = \lim_{h \to 0} \frac{c - c}{h} = \lim_{h \to 0} \frac{0}{h} = 0
 \]
 
-Because the numerator is always zero, the slope — the rate of change — is zero everywhere.
+The top is always zero, so the slope is zero everywhere.
 
 > In words: “When nothing changes, the rate of change is zero.”
 
@@ -114,6 +162,36 @@ Now write one more *realistic* example where a quantity stays constant in your f
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+"Remains" is the word to look for.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Zero for all three
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Scenario | Zero? | Why? |
+|:--|:-:|:--|
+| Lake area stays at 10 km² | Yes | The area is the same every year |
+| CO₂ stays at 420 ppm for a month | Yes | No change over that month |
+| Soil temperature is constant all day | Yes | Same reading every hour |
+
+**One more:** the elevation of a stream gauge that's bolted to a bridge. It had better not change.
+
+Real data is never perfectly flat. CO₂ would wiggle a bit over a month, so the derivative would be close to zero, not exactly zero.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 5: Reflect — Flatness as Zero Change
@@ -128,12 +206,34 @@ Complete this thought:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What does the graph of a constant look like?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"...**a flat line has no slope**."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+"When I see \(\frac{d}{dx}(c) = 0\), I think of it as a statement that **if something doesn't change, its rate of change is zero**."
+
+</details>
+
+</details>
+
+</details>
+
+
 
 
 ## Activity: Reading Math as Instructions — The Power Rule
 
 Mathematics is a language of instructions.  
-When you see a formula like the **Power Rule**, you’re not just seeing symbols — you’re seeing a *procedure* that tells you *what to do* and *how each step transforms the function*.
+When you see a formula like the **Power Rule**, read it as a list of things to do, in order.
 
 ---
 
@@ -157,6 +257,33 @@ Read this equation aloud and explain what each part is asking you to do:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Which number moves, and where does it move to?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"The derivative of \(x\) to the \(n\) is \(n\) times \(x\) to the \(n\) minus one."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Symbol | What it tells you to do |
+|:--|:--|
+| \( \frac{d}{dx} \) | Take the derivative of what comes next |
+| \( x^n \) | This is what you start with: \(x\) to some power |
+| \( n \) | Bring the power down to the front |
+| \( x^{n-1} \) | Take one off the power |
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -183,6 +310,34 @@ Now apply this recipe to three quick examples:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Be careful with \(x^{-3}\). What is one less than \(-3\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(2x\), \(5x^4\) and \(-3x^{-4}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Function | Steps | Derivative |
+|:--|:--|:--|
+| \( x^2 \) | Bring down the 2, take one off: \(2x^{2-1}\) | \(2x\) |
+| \( x^5 \) | Bring down the 5: \(5x^{5-1}\) | \(5x^4\) |
+| \( x^{-3} \) | Bring down the \(-3\): \(-3x^{-3-1}\) | \(-3x^{-4}\) |
+
+One less than \(-3\) is \(-4\). It gets *more* negative.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 3: Deriving the Power Rule from the Limit Definition
@@ -208,7 +363,7 @@ f'(x) = \lim_{h \to 0}
 \frac{\big(x^n + n x^{n-1}h + \frac{n(n-1)}{2}x^{n-2}h^2 + \cdots + h^n\big) - x^n}{h}
 \]
 
-Simplify the numerator — the \(x^n\) terms cancel:
+Simplify the numerator. The \(x^n\) terms cancel:
 
 \[
 f'(x) = \lim_{h \to 0} 
@@ -228,7 +383,7 @@ As \(h \to 0\), all terms containing \(h\) vanish, leaving only:
 \boxed{f'(x) = n x^{n-1}}
 \]
 
-That’s the **Power Rule** — it’s the simplified result of the limit definition.
+That’s the **Power Rule**. It comes straight out of the limit definition, and it saves you doing all that algebra every time.
 
 ---
 
@@ -247,6 +402,33 @@ Let \( f(x) = x^4 \).
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's \(n\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 4x^3\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. The base is \(x\) and the exponent is 4.
+2. Bring down the 4 and take one off: \(4x^{4-1}\)
+3. \(f'(x) = 4x^3\)
+4. If \(f\) is the biomass *growth rate*, then \(f'\) is how fast that growth rate is changing. It's positive for \(x > 0\), so the growth is speeding up.
+
+Read question 4 again if you said "how fast biomass is growing". That's \(f\) itself.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 5: Reflect — Reading vs. Memorizing
@@ -261,10 +443,32 @@ Complete this thought:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+There are two steps.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"...**bring the power down, then take one off it**."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+"When I see \(\frac{d}{dx}(x^n) = nx^{n-1}\), I now think of it as a set of instructions to **multiply by the power, then take one off the power**."
+
+</details>
+
+</details>
+
+</details>
+
+
 ## Activity: Reading Math as Instructions — The Constant Multiplier Rule
 
 The **Constant Multiplier Rule** tells us how constants behave when we take derivatives.  
-It’s the mathematical version of saying: “Scaling a process doesn’t change *how fast* it changes — only *by how much*.”
+If you make everything three times bigger, it changes three times as fast.
 
 ---
 
@@ -289,6 +493,33 @@ Read this equation aloud and explain what each part is telling you to do:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Which part has an \(x\) in it?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"The derivative of \(c\) times \(f\) is \(c\) times the derivative of \(f\)."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Symbol | What it tells you to do |
+|:--|:--|
+| \( c \) | A number. Leave it alone |
+| \( f(x) \) | The part that changes with \(x\) |
+| \( f'(x) \) | Take the derivative of that part |
+| \( c \cdot f'(x) \) | Put the number back in front |
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 2: Translate to a Step-by-Step Recipe
@@ -299,7 +530,7 @@ Describe the **procedure** this rule gives you in plain English.
 
 1. Identify the constant \( c \).  
 2. Differentiate the variable part \( f(x) \) as usual.  
-3. Keep the constant \( c \) in front — it “comes along for the ride.”  
+3. Keep the constant \( c \) in front. It “comes along for the ride.”  
 4. Multiply \( c \) by the derivative \( f'(x) \).
 
 Now apply this recipe to three examples:
@@ -313,6 +544,32 @@ Now apply this recipe to three examples:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The last one is a trick. Is there anything to differentiate?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(15x^2\), \(-8x^3\) and 0
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Function | \(c\) | Derivative |
+|:--|:-:|:--|
+| \( 5x^3 \) | 5 | \(5 \cdot 3x^2 = 15x^2\) |
+| \( -2x^4 \) | \(-2\) | \(-2 \cdot 4x^3 = -8x^3\) |
+| \( 7 \) | 7 (times 1) | \(7 \cdot 0 = 0\) |
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -342,7 +599,7 @@ Recognize that the remaining limit is just \( f'(x) \):
 \boxed{g'(x) = c \cdot f'(x)}
 \]
 
-That’s the **Constant Multiplier Rule** — the constant stays the same, while the variable part changes according to its own derivative.
+That’s the **Constant Multiplier Rule**. The constant stays put, and you take the derivative of the rest.
 
 ---
 
@@ -360,11 +617,38 @@ Let \( f(x) = x^2 \), and define \( g(x) = 3f(x)\).
 
 
 **Interpretation:**  
-If \( f(x) \) describes tree height over time, multiplying by 3 simply scales the entire process — the *rate of growth* is three times faster, but the shape of the change is identical.
+If \( f(x) \) describes tree height over time, multiplying by 3 gives you a tree that's three times as tall at every age. It has to grow three times as fast to get there.
 
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write out \(g(x)\) first.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(g'(x) = 6x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(g(x) = 3x^2\).
+
+1. \(c = 3\)
+2. \(f'(x) = 2x\)
+3. \(g'(x) = 3 \cdot 2x\)
+4. \(g'(x) = 6x\)
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -380,12 +664,33 @@ Complete this thought:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If a tree grows three times as tall, how much faster did it have to grow?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"...**the constant comes along for the ride**."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+"...I think of it as saying **if you multiply something by a number, you multiply its rate of change by the same number**."
+
+</details>
+
+</details>
+
+</details>
+
+
 
 ## Activity: Reading Math as Instructions — The Sum and Difference Rules
 
 When we add or subtract functions, each one still changes according to its own rule.  
-The **Sum and Difference Rules** tell us that differentiation distributes over addition and subtraction —  
-you can take the derivative of each part *separately* and then combine the results.
+If you have a few things added together, take the derivative of each one *separately*, then put them back together with the same signs.
 
 ---
 
@@ -414,6 +719,33 @@ Read the following equations aloud and describe what they’re instructing you t
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What does the rule do with the plus sign?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"The derivative of a sum is the sum of the derivatives. The same goes for a difference."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Symbol | What it tells you to do |
+|:--|:--|
+| \( f(x) + g(x) \) | Two pieces added together |
+| \( f'(x) + g'(x) \) | Take each derivative on its own, then add |
+| \( f(x) - g(x) \) | One piece taken away from another |
+| \( f'(x) - g'(x) \) | Take each derivative on its own, then subtract |
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 2: Translate to a Step-by-Step Recipe
@@ -438,6 +770,32 @@ Now apply this recipe to three quick examples:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One term at a time. Keep the signs.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(2x + 3\), \(12x^2 - 10x\) and \(8x^3 - 7\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Function | Steps | Derivative |
+|:--|:--|:--|
+| \( x^2 + 3x \) | \(x^2 \to 2x\) and \(3x \to 3\) | \(2x + 3\) |
+| \( 4x^3 - 5x^2 \) | \(4x^3 \to 12x^2\) and \(5x^2 \to 10x\) | \(12x^2 - 10x\) |
+| \( 2x^4 - 7x + 9 \) | \(2x^4 \to 8x^3\), \(7x \to 7\) and \(9 \to 0\) | \(8x^3 - 7\) |
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -471,7 +829,7 @@ The same reasoning works for subtraction:
 \boxed{\frac{d}{dx}[f(x) - g(x)] = f'(x) - g'(x)}
 \]
 
-In short — **differentiation distributes over addition and subtraction.**
+So do it one term at a time.
 
 ---
 
@@ -492,6 +850,30 @@ Let \( f(x) = 3x^3 + 4x^2 - 10x \).
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Three terms, three small derivatives.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 9x^2 + 8x - 10\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. Three terms: \(3x^3\), \(4x^2\) and \(-10x\)
+2. \(3 \cdot 3x^2 = 9x^2\), then \(4 \cdot 2x = 8x\), then \(-10\)
+3. and 4. \(f'(x) = 9x^2 + 8x - 10\)
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 5: Visualize What’s Happening
@@ -499,7 +881,7 @@ Let \( f(x) = 3x^3 + 4x^2 - 10x \).
 ::: promptbox
 **Visualization Prompt:**  
 Examine the graphs of \( f(x) = x^2 \) and \( g(x) = x \).  
-Their sum \( f(x) + g(x) \) combines both shapes —  
+Their sum \( f(x) + g(x) \) combines both shapes, and  
 the derivative \( f'(x) + g'(x) \) describes how *both rates of change* add together at each point.
 
 ```{r sum-rule-components, fig.cap="A function and its derivative shown together with their component parts.", fig.alt="Two stacked graphs compare the function f(x) equals x squared plus x with its component functions and compare its derivative with the derivatives of those components. The top graph shows the combined function x squared plus x as a parabola, along with the parabola x squared and the line x. The bottom graph shows the derivative 2x plus 1 as a line, along with the line 2x and the constant function 1. The figure illustrates the sum rule by showing that the derivative of x squared plus x is the sum of the derivatives of x squared and x.", echo=FALSE, message=FALSE, warning=FALSE, fig.width=7, fig.height=10}
@@ -568,6 +950,30 @@ What do you notice about how the slopes of the two functions interact?
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look at \(x = -0.5\). What are the slopes of the two pieces there?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+At every \(x\), the two slopes add up to the slope of the sum
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The slope of \(x^2\) is \(2x\). The slope of \(x\) is 1 everywhere. Add them and you get \(2x + 1\), so the blue line on the bottom graph is the orange line moved up by 1.
+
+They can also cancel. At \(x = -0.5\), \(x^2\) has a slope of \(-1\) and \(x\) has a slope of \(+1\). They add to zero, and that's exactly where \(x^2 + x\) has its lowest point.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 6: Reflect — Combining Changes
@@ -582,6 +988,28 @@ Complete this thought:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Can you do them one at a time?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"...**I can do each piece separately**."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+"...I think of it as telling me that **I can take the derivative of each term on its own and put the answers back together with the same signs**."
+
+</details>
+
+</details>
+
+</details>
+
 
 
 
@@ -611,11 +1039,34 @@ f(x) = 7
 \]
 
 **Tasks:**  
+
 - Identify which rule applies.  
 - Explain why the derivative is zero.
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Is there an \(x\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 0\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Constant Rule. 7 never changes, whatever \(x\) is. The graph is a flat line, and a flat line has a slope of zero.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Problem 2
@@ -624,12 +1075,37 @@ f(x) = 5x^3
 \]
 
 **Tasks:**  
+
 - Identify which rule(s) apply.  
 - Compute \( f'(x) \).  
 - Interpret what happens to the rate of change when you multiply the function by 5.
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Leave the 5 where it is.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 15x^2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Constant Multiplier Rule and Power Rule: \(f'(x) = 5 \cdot 3x^2 = 15x^2\)
+
+Multiplying the function by 5 makes it change 5 times as fast at every \(x\).
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Problem 3
@@ -638,12 +1114,42 @@ f(x) = -2x^4 + 9x
 \]
 
 **Tasks:**  
+
 - Identify all rules used.  
 - Compute \( f'(x) \).  
 - Check whether the derivative is positive, negative, or zero when \( x = 1 \).
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's the derivative of \(9x\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = -8x^3 + 9\), and \(f'(1) = 1\), which is positive
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Power, Constant Multiplier and Sum Rules:
+\[
+f'(x) = -2 \cdot 4x^3 + 9 = -8x^3 + 9
+\]
+\[
+f'(1) = -8 + 9 = 1
+\]
+Positive, so the function is increasing at \(x = 1\), but only just.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Problem 4
@@ -652,12 +1158,37 @@ f(x) = 6x^2 - 8
 \]
 
 **Tasks:**  
+
 - Identify the constant, power, and constant multiplier rules as they appear.  
 - Compute \( f'(x) \).  
 - Which term disappears? Why?
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One of the two terms is a constant.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 12x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(6x^2\) uses the Constant Multiplier and Power Rules: \(6 \cdot 2x = 12x\). The \(-8\) uses the Constant Rule and becomes 0.
+
+The \(-8\) disappears because it only shifts the graph down. It doesn't change the slope.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Problem 5
@@ -666,12 +1197,39 @@ f(x) = 3x^5 + 2x^2 - 10
 \]
 
 **Tasks:**  
+
 - Identify each rule used.  
 - Write out the derivative term by term.  
 - Simplify the final expression.
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Three terms. One of them disappears.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 15x^4 + 4x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- \(3x^5 \to 3 \cdot 5x^4 = 15x^4\) (Constant Multiplier and Power)
+- \(2x^2 \to 2 \cdot 2x = 4x\) (Constant Multiplier and Power)
+- \(-10 \to 0\) (Constant)
+
+Put them together with the Sum Rule: \(f'(x) = 15x^4 + 4x\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Problem 6
@@ -680,12 +1238,38 @@ f(x) = -7x^{-3}
 \]
 
 **Tasks:**  
+
 - Identify which rule(s) apply.  
 - Compute \( f'(x) \) using the Power Rule for negative exponents.  
 - How does the sign of the derivative compare to the original function?
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(-7\) times \(-3\) is positive. And one less than \(-3\) is \(-4\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 21x^{-4}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = -7 \cdot (-3)x^{-3-1} = 21x^{-4} = \frac{21}{x^4}
+\]
+The derivative is always positive, because \(x^4\) is. The original is negative for \(x > 0\) and positive for \(x < 0\). A function can have a negative value and still be increasing. This one is climbing up toward zero.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Problem 7
@@ -694,12 +1278,39 @@ f(x) = \frac{1}{4}x^4 - 9x^2 + 12
 \]
 
 **Tasks:**  
+
 - Identify the rules used for each term.  
 - Compute the derivative step-by-step.  
 - Simplify and factor the result if possible.
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\frac{1}{4} \cdot 4\) works out nicely.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = x^3 - 18x = x(x^2 - 18)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- \(\frac{1}{4}x^4 \to \frac{1}{4} \cdot 4x^3 = x^3\)
+- \(-9x^2 \to -18x\)
+- \(12 \to 0\)
+
+\(f'(x) = x^3 - 18x\). Both terms have an \(x\), so it factors to \(x(x^2 - 18)\).
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Problem 8
@@ -708,12 +1319,39 @@ f(x) = 2(5x^3 - 4x)
 \]
 
 **Tasks:**  
+
 - Identify which rule applies first (constant multiplier or power?).  
 - Apply the constant multiplier rule correctly.  
 - Expand and simplify \( f'(x) \).
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The 2 is multiplying everything in the brackets.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 30x^2 - 8\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Constant Multiplier first. Leave the 2 outside and take the derivative of the inside:
+\[
+f'(x) = 2(15x^2 - 4) = 30x^2 - 8
+\]
+You could also expand first, to \(10x^3 - 8x\), and you'd get the same thing.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Problem 9
@@ -722,12 +1360,43 @@ f(x) = 4x^2 + 3x^{-1} - 7
 \]
 
 **Tasks:**  
+
 - Identify the power and constant rules used.  
 - Write each differentiation step.  
 - Discuss what happens to the derivative as \( x \to 0 \).
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(3 \cdot (-1) = -3\). What's one less than \(-1\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 8x - 3x^{-2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- \(4x^2 \to 8x\)
+- \(3x^{-1} \to -3x^{-2}\)
+- \(-7 \to 0\)
+
+\[
+f'(x) = 8x - \frac{3}{x^2}
+\]
+
+As \(x \to 0\), \(8x\) goes to 0 and \(\frac{3}{x^2}\) gets huge, so \(f'(x) \to -\infty\) from both sides. The graph gets steeper and steeper, going down.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Problem 10
@@ -736,12 +1405,41 @@ f(x) = -6x^5 + 3x^3 - 2x + 8
 \]
 
 **Tasks:**  
+
 - Identify all rules you’re applying.  
 - Compute \( f'(x) \).  
 - Evaluate \( f'(2) \) and interpret it as a rate of change (in context: imagine \( f(x) \) represents total carbon stored in a forest).
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(2^4 = 16\) and \(2^2 = 4\). Watch the signs.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = -30x^4 + 9x^2 - 2\) and \(f'(2) = -446\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = -6 \cdot 5x^4 + 3 \cdot 3x^2 - 2 = -30x^4 + 9x^2 - 2
+\]
+\[
+f'(2) = -30(16) + 9(4) - 2 = -480 + 36 - 2 = -446
+\]
+If \(x\) is in years and \(f\) is in tonnes of carbon, then at year 2 the forest is losing carbon at 446 tonnes per year. Something has gone badly wrong, like a fire.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Challenge 1
@@ -752,6 +1450,30 @@ f(x) = \sqrt{x}
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write the square root as a power.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{1}{2\sqrt{x}}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f(x) = x^{1/2} \quad\Rightarrow\quad f'(x) = \frac{1}{2}x^{-1/2} = \frac{1}{2\sqrt{x}}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Challenge 2
@@ -761,6 +1483,31 @@ f(x) = \frac{1}{x}
 
 **Notes:**  
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Move the \(x\) to the top. What happens to its power?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = -\frac{1}{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f(x) = x^{-1} \quad\Rightarrow\quad f'(x) = -1x^{-2} = -\frac{1}{x^2}
+\]
+That's the same answer you got with the limit definition, in one line.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Challenge 3
@@ -774,6 +1521,30 @@ f(x) = x^{3/2}
 ---
 
 \newpage
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's \(\frac{3}{2} - 1\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{3}{2}\sqrt{x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = \frac{3}{2}x^{3/2 - 1} = \frac{3}{2}x^{1/2} = \frac{3}{2}\sqrt{x}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 
 ## Workbook: Trigonometric Derivatives
 
@@ -854,6 +1625,39 @@ blank_tan <- ggplot() +
 
 ```
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Put a zero under every peak and trough. For tangent, is the slope ever negative?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Sine gives cosine, cosine gives minus sine, and tangent gives \(\sec^2 x\), which is never below 1
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb4-trig-derivs, fig.cap="The derivatives of sine, cosine and tangent.", fig.alt="Three graphs over negative 2 pi to 2 pi. The derivative of sine is a cosine wave starting at 1. The derivative of cosine is an upside-down sine wave. The derivative of tangent is a row of U shapes that never go below 1, separated by asymptotes.", echo=FALSE, fig.width=9, fig.height=3.4}
+op <- par(mfrow = c(1, 3), mar = c(4, 3, 2, 1)); p <- 2*pi
+curve(cos(x), -p, p, n = 400, lwd = 3, col = "#9a2820", ylim = c(-1.5, 1.5), ylab = "", main = "Derivative of sin(x)"); abline(h = 0, col = "gray70")
+curve(-sin(x), -p, p, n = 400, lwd = 3, col = "#9a2820", ylim = c(-1.5, 1.5), ylab = "", main = "Derivative of cos(x)"); abline(h = 0, col = "gray70")
+z <- seq(-p, p, length.out = 1500); y <- 1/cos(z)^2; y[y > 10] <- NA
+plot(z, y, type = "l", lwd = 3, col = "#9a2820", ylim = c(-1, 8), xlab = "x", ylab = "", main = "Derivative of tan(x)"); abline(h = 0, col = "gray70")
+par(op)
+```
+
+- **Sine:** steepest going up at \(x = 0\), with a slope of 1. Zero at each peak and trough. That's \(\cos x\).
+- **Cosine:** flat at \(x = 0\), then going down. So the derivative starts at 0 and goes negative. That's \(-\sin x\).
+- **Tangent:** always going up, so the derivative is always positive. The smallest slope is 1, where it crosses the axis.
+
+</details>
+
+</details>
+
+</details>
+
+
 :::
 
 ---
@@ -883,7 +1687,7 @@ And a reminder of some of the trig functions
 
 *Notes:*  
 
-- These are **base** identities. The **ONLY** when the trigonometric operator is **x**. In a week we'll learn how to take the derivative of something that takes the form of \(sin(f(x))\)
+- These are the **base** rules. They **ONLY** work when what's inside is plain **x**. In a week we'll learn how to take the derivative of something that takes the form of \(\sin(f(x))\)
 
 ---
 
@@ -901,12 +1705,27 @@ f(x) = 10\sin(x)
 
 **Notes:**  
 <div class="writein"></div>
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\sin(x)\) becomes \(\cos(x)\). Leave the 10 alone.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 10\cos(x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 f'(x) = 10\cos(x)
 \]
+
+</details>
+
+</details>
+
 </details>
 :::
 ---
@@ -922,12 +1741,27 @@ f(x) = -7\cos(x)
 
 **Notes:**  
 <div class="writein"></div>
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The derivative of cosine has a minus sign. You've already got one.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 7\sin(x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 f'(x) = -7[-\sin(x)] = 7\sin(x)
 \]
+
+</details>
+
+</details>
+
 </details>
 
 :::
@@ -945,12 +1779,27 @@ f(x) = 4\tan(x) - 2\csc(x)
 
 **Notes:**  
 <div class="writein"></div>
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look up \(\csc x\) in the table. It comes with a minus sign.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 4\sec^2(x) + 2\csc(x)\cot(x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 f'(x) = 4\sec^2(x) - 2[-\csc(x)\cot(x)] = 4\sec^2(x) + 2\csc(x)\cot(x)
 \]
+
+</details>
+
+</details>
+
 </details>
 
 :::
@@ -1032,6 +1881,38 @@ blank_ln <- ggplot() +
 
 ```
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For \(e^x\), estimate the slope at \(x = 0\) and at \(x = 2\), then compare each one with the height.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(e^x\) is its own derivative. \(2^x\) has the same shape but lower. For \(\ln x\) it's \(\frac{1}{x}\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb4-exp-derivs, fig.cap="Each function (dashed) with its derivative (solid).", fig.alt="Three graphs. For e to the x the dashed function and the solid derivative lie on top of each other. For 2 to the x the derivative has the same shape but sits below the function. For the natural log the function rises and flattens while the derivative falls from very high toward zero.", echo=FALSE, fig.width=9, fig.height=3.4}
+op <- par(mfrow = c(1, 3), mar = c(4, 3, 2, 1)); cb <- "#1a4b8c"; cr <- "#9a2820"
+curve(exp(x), -2, 4, lwd = 3, col = cr, ylab = "", main = "e^x"); curve(exp(x), -2, 4, lwd = 2, lty = 2, col = cb, add = TRUE)
+curve(2^x, -2, 4, lwd = 2, lty = 2, col = cb, ylab = "", main = "2^x"); curve(2^x*log(2), -2, 4, lwd = 3, col = cr, add = TRUE)
+curve(log(x), 0.05, 4, n = 300, lwd = 2, lty = 2, col = cb, ylim = c(-3, 6), ylab = "", main = "ln(x)"); curve(1/x, 0.05, 4, n = 300, lwd = 3, col = cr, add = TRUE); abline(h = 0, col = "gray70")
+par(op)
+```
+
+**Compared to the original:** for \(e^x\) it's identical, which is what makes \(e\) special. For \(2^x\) every slope is about 0.69 of the height, and that 0.69 is \(\ln 2\). For \(\ln x\) it looks nothing like the original.
+
+**Greatest rate of change:** the two exponentials are steepest at the far right. The log is steepest close to zero, then it flattens out.
+
+</details>
+
+</details>
+
+</details>
+
+
 
 **Exponential & Logarithmic Derivatives**
 
@@ -1065,12 +1946,27 @@ f(x) = 6e^x
 
 **Notes:**  
 <div class="writein"></div>
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's the derivative of \(e^x\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 6e^x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 f'(x) = 6e^x
 \]
+
+</details>
+
+</details>
+
 </details>
 :::
 
@@ -1086,12 +1982,27 @@ f(x) = 5 \cdot 3^x
 
 **Notes:**  
 <div class="writein"></div>
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's not the Power Rule. The \(x\) is in the exponent, so use the \(a^x\) rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 5 \cdot 3^x \ln(3)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 f'(x) = 5 \cdot 3^x \ln(3)
 \]
+
+</details>
+
+</details>
+
 </details>
 :::
 
@@ -1107,12 +2018,27 @@ f(x) = 4\ln(x) - 2\log_{10}(x)
 
 **Notes:**  
 <div class="writein"></div>
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One is a natural log and one is base 10.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{4}{x} - \frac{2}{x\ln(10)}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 f'(x) = 4\left(\frac{1}{x}\right) - 2\left(\frac{1}{x \ln(10)}\right)
 \]
+
+</details>
+
+</details>
+
 </details>
 :::
 
@@ -1136,7 +2062,7 @@ Strengthen your ability to *read mathematical notation* and apply derivative rul
 
 ### How to Use This Section
 
-This section is meant to help you check your understanding — **without step-by-step guidance**.  
+Here's where you check your understanding, **without step-by-step guidance**.  
 
 Read each rule carefully, then apply it to the corresponding problem.  
 
@@ -1158,13 +2084,28 @@ f(x) = 3^{2x}
 
 **Notes:**  
 <div class="writein"></div>
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's \(a\)? What's \(g(x)\)? What's \(g'(x)\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 2 \cdot 3^{2x}\ln(3)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Here \(a = 3\) and \(g(x) = 2x\), so \(g'(x) = 2\).  
 \[
 f'(x) = 2 \cdot 3^{2x} \ln(3)
 \]
+
+</details>
+
+</details>
+
 </details>
 :::
 
@@ -1189,13 +2130,30 @@ What happens if you use this rule to find the derivative of
 \[
 f(x) = e^{x}
 \]
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The exponent stays exactly as it is. What goes out the front?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 5e^{5x-1}\). With \(e^x\) you get \(e^x\) again.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Here \(g(x) = 5x - 1\), so \(g'(x) = 5\).  
 \[
 f'(x) = 5e^{5x - 1}
 \]
+
+For the second one, \(g(x) = x\) and \(g'(x) = 1\), so \(f'(x) = 1 \cdot e^x = e^x\). The general rule gives you back the simple one.
+
+</details>
+
+</details>
+
 </details>
 :::
 
@@ -1216,13 +2174,28 @@ f(x) = \log_2(x^3 + 1)
 
 **Notes:**  
 <div class="writein"></div>
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The derivative of the inside goes on top. The inside goes on the bottom, with \(\ln(a)\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{3x^2}{(x^3+1)\ln(2)}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Here \(a = 2\), \(g(x) = x^3 + 1\), and \(g'(x) = 3x^2\).  
 \[
 f'(x) = \frac{3x^2}{(x^3 + 1)\ln(2)}
 \]
+
+</details>
+
+</details>
+
 </details>
 :::
 
@@ -1247,13 +2220,30 @@ What happens if you use this rule to find the derivative of
 \[
 f(x) = \ln(x)
 \]
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Derivative of the inside, over the inside.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{8x}{4x^2+5}\). With \(\ln(x)\) you get \(\frac{1}{x}\) again.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Here \(g(x) = 4x^2 + 5\), so \(g'(x) = 8x\).  
 \[
 f'(x) = \frac{8x}{4x^2 + 5}
 \]
+
+For the second one, \(g(x) = x\) and \(g'(x) = 1\), so \(f'(x) = \frac{1}{x}\). Same rule, simplest case.
+
+</details>
+
+</details>
+
 </details>
 :::
 
@@ -1266,16 +2256,40 @@ f'(x) = \frac{8x}{4x^2 + 5}
 - How does this process differ from using the simpler base forms like \(e^x\) or \(\ln(x)\)?
 
 *Key takeaway:*  
-Being able to “read” and interpret symbolic rules like these is a core mathematical skill — it’s not just about memorization, but about recognizing structure and patterns across different functions.
+Being able to “read” and interpret symbolic rules like these means you can use a rule you've never seen before. You find the pattern and fill in the pieces.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look at the bases first, then the powers.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+In all four rules, the \(g'(x)\) is the part that gets left behind
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **Easy to overlook:** the \(g'(x)\) out the front. If \(g(x) = 5x - 1\), you need that 5.
+- **Finding \(g(x)\):** it's whatever is sitting where a plain \(x\) would be. In \(\ln(4x^2 + 5)\), it's everything in the brackets.
+- **How it's different:** with \(e^x\) or \(\ln(x)\), \(g(x) = x\) and \(g'(x) = 1\). The \(g'(x)\) is still there. You just can't see it, because you're multiplying by 1.
+
+</details>
+
+</details>
+
+</details>
+
 
 
 ## Derivative Rule Practice
 
 There are 4 sets of 5 questions.
 Each question has a function for which you must find the derivative.
-There is also a follow up questions for each questions
+There is also a follow-up for each question.
 
-Solutions for these five are hidden behind a password at the bottom (once you are done - ask one of us)
+Each question has a hint, then the answer, then the worked solution. Have a proper go before you open them.
 
 ## Derivative Applications (Set 1 of 4) {-}
 
@@ -1286,17 +2300,36 @@ Solutions for these five are hidden behind a password at the bottom (once you ar
 **Follow-up:** For \(x>0\), describe how the *sign* of \(f'(x)\) changes as \(x\) increases.  
 (Does the slope stay positive, become negative, or switch direction?)
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Use the Power Rule: \( \frac{d}{dx}x^n = n x^{n-1} \).  
-Each term keeps a positive coefficient, so think about how the powers affect growth.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Power Rule on each term. For the follow-up, factor out \(x^{-1/2}\) and check if what's left can ever be zero.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 20x^{3/2} - 9x^{1/2} + 2x^{-1/2}\), positive for all \(x > 0\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(8 \cdot \frac{5}{2} = 20\), \(6 \cdot \frac{3}{2} = 9\) and \(4 \cdot \frac{1}{2} = 2\), so:
+\[
+f'(x) = 20x^{3/2} - 9x^{1/2} + 2x^{-1/2}
+\]
+**The sign:** factor out \(x^{-1/2}\):
+\[
+f'(x) = x^{-1/2}\left(20x^2 - 9x + 2\right)
+\]
+The bracket is a quadratic with \(b^2 - 4ac = 81 - 160 = -79\). That's negative, so it never crosses zero, and at \(x = 1\) it's 13. The slope is positive for all \(x > 0\) and never switches.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Differentiate each term and notice that as \(x\) grows, the higher-power term \(x^{3/2}\) grows fastest.  
-That means the slope increases for large \(x\) but could be smaller near \(x=0\).
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1304,16 +2337,35 @@ That means the slope increases for large \(x\) but could be smaller near \(x=0\)
 
 **Follow-up:** What is the sign of \(f'(x)\) when \(x=0.5\)? Explain why.
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Power Rule again. Don’t forget the negative signs that appear when differentiating negative exponents.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(5 \cdot (-3) = -15\), and one less than \(-3\) is \(-4\). Does either term come out positive?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = -15x^{-4} - x^{-3/2}\), and it's negative at \(x = 0.5\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 5(-3)x^{-4} + 2\left(-\tfrac{1}{2}\right)x^{-3/2} - 0 = -15x^{-4} - x^{-3/2}
+\]
+**At \(x = 0.5\):**
+\[
+f'(0.5) = -15(16) - 2.83 \approx -243
+\]
+Both terms are negative for any \(x > 0\), so the slope is always negative there. Nearly all of it comes from the \(x^{-4}\) term.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-At small \(x\), terms with higher negative powers dominate because they “blow up.”  
-Ask which derivative term—steeply negative or mildly negative—controls the overall direction of change.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1321,17 +2373,31 @@ Ask which derivative term—steeply negative or mildly negative—controls the o
 
 **Follow-up:** Identify the points where the tangent line is horizontal.
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Apply the Power Rule term-by-term; combine like terms neatly.  
-You’ll get a polynomial you can factor.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Horizontal means the slope is zero. Set \(f'(x) = 0\) and factor.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 4x^3 - 16x\), with horizontal tangents at \(x = -2\), 0 and 2
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 4x^3 - 16x = 4x(x^2 - 4) = 4x(x-2)(x+2)
+\]
+Set it to zero: \(x = 0\), \(x = 2\) and \(x = -2\). The points are \((-2, 0)\), \((0, 16)\) and \((2, 0)\).
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-A “horizontal tangent” means the slope momentarily stops increasing or decreasing.  
-Think of it as the peak or valley of the curve—places where growth pauses before reversing.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1339,17 +2405,31 @@ Think of it as the peak or valley of the curve—places where growth pauses befo
 
 **Follow-up:** How does the derivative behave near \(x=0\)?
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Be meticulous with fractional powers: \(x^{1/3}\), \(x^{2/3}\), \(x^{5/3}\).  
-Subtract 1 from each exponent carefully.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Subtract 1 from each power: \(\frac{1}{3} - 1 = -\frac{2}{3}\). A negative power means dividing by \(x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{2}{3}x^{-2/3} - 2x^{-1/3} + \frac{20}{3}x^{2/3}\), and it blows up to \(+\infty\) near 0
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = \frac{2}{3}x^{-2/3} - 2x^{-1/3} + \frac{20}{3}x^{2/3}
+\]
+**Near \(x = 0\):** two of the terms have \(x\) on the bottom. The one with the most negative power wins, and that's \(\frac{2}{3}x^{-2/3}\). Try \(x = 0.000001\): the first term is about 6667 and the second is \(-200\). So \(f'(x) \to +\infty\), and the graph goes vertical.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Negative exponents create division by small numbers.  
-As \(x\to0\), imagine the graph’s slope stretching vertically — the function’s rate of change explodes rather than settling.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1357,26 +2437,40 @@ As \(x\to0\), imagine the graph’s slope stretching vertically — the function
 
 **Follow-up:** What happens to the slope as \(x\to\infty\)?
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate each term using the Power Rule.  
-Keep coefficients exact; the highest power dictates long-term growth.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+When \(x\) is huge, only the biggest power matters.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 54x^5 - 15x^2\), and the slope goes to \(+\infty\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 9 \cdot 6x^5 - 5 \cdot 3x^2 = 54x^5 - 15x^2
+\]
+**As \(x \to \infty\):** at \(x = 10\) the first term is 5,400,000 and the second is only 1500. The \(54x^5\) runs away with it, so the slope gets steeper without end.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-For very large \(x\), the biggest power term outweighs all others.  
-Picture a rocket—lower-order terms fade as the \(x^6\) term propels the slope steeply upward.
 </details>
+
+</details>
+
+
 
 ---
 
-## 🔒 Answer Key (Questions 1 – 5){-}
+## Answer Key (Questions 1 – 5){-}
 
-<details open>
-<summary><strong>Click to Unlock Solutions</strong></summary>
+<details>
+<summary>All five answers in one place</summary>
 
-<div id="sol_set1" hidden markdown="1" style="margin-top:0.75rem;">
+<div id="sol_set1" markdown="1" style="margin-top:0.75rem;">
 
 **1.**  
 **Derivative:** \(f'(x)=20x^{3/2}-9x^{1/2}+2x^{-1/2}\).  
@@ -1404,37 +2498,8 @@ The function is decreasing there (the higher-order negative power dominates).
 
 </div>
 
-<form onsubmit="unlock_set1(); return false;" id="gate_set1" style="margin-top:0.75rem;">
-  <input type="password" id="pwd_set1" placeholder="Enter password" aria-label="Answer key password">
-  <button type="submit">Unlock</button>
-  <span id="msg_set1" style="margin-left:0.5rem;" aria-live="polite"></span>
-</form>
 
-<script>
-function unlock_set1() {
-  var input = document.getElementById('pwd_set1');
-  var msg   = document.getElementById('msg_set1');
-  var sol   = document.getElementById('sol_set1');
-  var gate  = document.getElementById('gate_set1');
-  var pw    = (input.value || '').trim();
-  var det   = gate.closest('details'); if (det) det.open = true;
 
-  if (pw === 'snakes') {
-    sol.hidden = false;
-    gate.hidden = true;
-    input.value = '';
-    msg.textContent = '';
-  } else {
-    msg.textContent = 'Stop guessing :) ';
-    input.value = '';
-    input.focus();
-  }
-}
-</script>
-
-<noscript>
-<p><em>Note:</em> JavaScript is required to unlock solutions.</p>
-</noscript>
 </details>
 
 
@@ -1448,17 +2513,33 @@ function unlock_set1() {
 
 **Follow-up:** Solve \(f'(x)=0\) and list all \(x>0\) where the tangent is horizontal.
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate term-by-term: \( (x^4)'=4x^3\), \( (x^3)'=3x^2\).  
-You’ll get \(f'(x)=4x^3-3x^2\). Factor out the largest common power of \(x\).
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Take out the biggest power of \(x\) you can.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 4x^3 - 3x^2\). For \(x > 0\), the tangent is horizontal at \(x = \frac{3}{4}\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 4x^3 - 3x^2 = x^2(4x - 3)
+\]
+Set it to zero: \(x = 0\) or \(x = \frac{3}{4}\). Only \(\frac{3}{4}\) is bigger than 0.
+
+It's flat at \(x = 0\) as well, but \(x^2\) doesn't change sign there. The graph is going down, flattens for an instant, and keeps going down.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Horizontal tangents occur where the slope is zero.  
-A repeated factor like \(x^2\) means the graph “flattens” at that \(x\) (multiplicity \(>1\)) and may not change direction there.
 </details>
+
+</details>
+
+
 
 
 ---
@@ -1467,18 +2548,34 @@ A repeated factor like \(x^2\) means the graph “flattens” at that \(x\) (mul
 
 **Follow-up:** Find \(f''(x)\).
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Rewrite as powers: \(\sqrt{x}=x^{1/2}\) and \(3/x^2=3x^{-2}\).  
-Differentiate once to get \(f'(x)=\tfrac{1}{2}x^{-1/2}-6x^{-3}\).  
-Differentiate again—each exponent decreases by 1 each time.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write it as \(x^{1/2} + 3x^{-2}\) before you start.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{1}{2}x^{-1/2} - 6x^{-3}\) and \(f''(x) = -\frac{1}{4}x^{-3/2} + 18x^{-4}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = \frac{1}{2}x^{-1/2} + 3(-2)x^{-3} = \frac{1}{2}x^{-1/2} - 6x^{-3}
+\]
+Do it again:
+\[
+f''(x) = \frac{1}{2}\left(-\frac{1}{2}\right)x^{-3/2} - 6(-3)x^{-4} = -\frac{1}{4}x^{-3/2} + 18x^{-4}
+\]
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-You’re differentiating the derivative again to find how the slope \(f'(x)\) changes.  
-Simplify your final expression to write \(f''(x)\) with clean coefficients and exponents.
 </details>
+
+</details>
+
+
 
 
 ---
@@ -1487,17 +2584,34 @@ Simplify your final expression to write \(f''(x)\) with clean coefficients and e
 
 **Follow-up:** Does \(f'(x)\) change sign as \(x\) increases from \(0.1\) to \(10\)? Briefly justify.
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate carefully: the derivative will have one positive-power term and two with exponents \(1/2\) and \(-3/2\).  
-Evaluate the **sign** of \(f'(x)\) for a small \(x\) (e.g., \(0.1\)) and a large \(x\) (e.g., \(10\)).
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Work out \(f'(0.1)\) and \(f'(10)\) and compare the signs.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 6x^{1/2} - \frac{7}{2}x^{-3/2} - 5\). Yes, it goes from negative to positive.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 4 \cdot \tfrac{3}{2}x^{1/2} + 7\left(-\tfrac{1}{2}\right)x^{-3/2} - 5 = 6x^{1/2} - \tfrac{7}{2}x^{-3/2} - 5
+\]
+\[
+f'(0.1) \approx 1.9 - 110.7 - 5 = -113.8 \qquad f'(10) \approx 19.0 - 0.1 - 5 = 13.9
+\]
+Negative at one end and positive at the other. There are no breaks in between, so it has to cross zero somewhere.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-For tiny \(x\), the \(x^{-3/2}\) term dominates (very negative). For large \(x\), the \(x^{1/2}\) term dominates (positive).  
-If a continuous derivative goes from negative to positive on an interval, it must cross zero somewhere in between.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1505,17 +2619,33 @@ If a continuous derivative goes from negative to positive on an interval, it mus
 
 **Follow-up:** Which term dominates \(f'(x)\) for **large** \(x\)? For **small** \(x>0\)? State the sign in each case.
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate and compare the exponents in \(f'(x)\).  
-As \(x\to\infty\), highest positive power wins; as \(x\to0^+\), the most negative exponent wins.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Large \(x\): look for the biggest power. Small \(x\): look for the most negative one.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 24x^3 - \frac{9}{2}x^{-1/2} - 2x^{-2}\). Large \(x\): \(24x^3\), positive. Small \(x\): \(-2x^{-2}\), negative.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 24x^3 - \tfrac{9}{2}x^{-1/2} - 2x^{-2}
+\]
+**Large, \(x = 10\):** \(24{,}000 - 1.4 - 0.02\). The first term wins, and it's positive.
+
+**Small, \(x = 0.01\):** \(0.000024 - 45 - 20{,}000\). The last term wins, and it's negative.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Dominance is about “who grows fastest.” Big positive powers explode for large \(x\); steep negative powers explode near zero.  
-Use that to predict the sign of the slope in each regime.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1523,27 +2653,44 @@ Use that to predict the sign of the slope in each regime.
 
 **Follow-up:** Compute \(f'(1)\). Then describe what happens to \(f'(x)\) as \(x\to0^+\).
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Apply the fractional Power Rule carefully: \( \dfrac{d}{dx}x^{p} = p\,x^{p-1}\).  
-Substitute \(x=1\) after you simplify \(f'(x)\).
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(1\) to any power is 1, so \(f'(1)\) is quick.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{10}{3}x^{-1/3} - x^{-2/3}\), \(f'(1) = \frac{7}{3}\), and it goes to \(-\infty\) near 0
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 5 \cdot \tfrac{2}{3}x^{-1/3} - 3 \cdot \tfrac{1}{3}x^{-2/3} = \tfrac{10}{3}x^{-1/3} - x^{-2/3}
+\]
+\[
+f'(1) = \tfrac{10}{3} - 1 = \tfrac{7}{3}
+\]
+**Near 0:** \(-\frac{2}{3}\) is the more negative power, so that term wins, and it has a minus sign. Try \(x = 0.000001\): \(333 - 10{,}000 \approx -9667\). So \(f'(x) \to -\infty\).
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Near \(x=0^+\), terms like \(x^{-1/3}\) and \(x^{-2/3}\) can blow up.  
-Decide which negative fractional power drives the behavior and whether it sends the slope toward \(+\infty\) or \(-\infty\).
 </details>
+
+</details>
+
+
 
 ---
 
-## 🔒 Answer Key (Questions 6 – 10){-}
+## Answer Key (Questions 6 – 10){-}
 
-<details open>
-<summary><strong>Click to Unlock Solutions</strong></summary>
+<details>
+<summary>All five answers in one place</summary>
 
 <!-- Solutions container (now parses Markdown & MathJax) -->
-<div id="sol_set2" hidden markdown="1" style="margin-top:0.75rem;">
+<div id="sol_set2" markdown="1" style="margin-top:0.75rem;">
 
 **6.**  
 **Derivative:** \(f'(x)=4x^{3}-3x^{2}=x^{2}(4x-3)\).  
@@ -1574,39 +2721,8 @@ As \(x\to0^+\), the \(-x^{-2/3}\) term dominates, so \(f'(x)\to-\infty\).
 
 </div>
 
-<!-- Password gate -->
-<form onsubmit="unlock_set2(); return false;" id="gate_set2" style="margin-top:0.75rem;">
-  <input type="password" id="pwd_set2" placeholder="Enter password" aria-label="Answer key password">
-  <button type="submit">Unlock</button>
-  <span id="msg_set2" style="margin-left:0.5rem;" aria-live="polite"></span>
-</form>
 
-<script>
-// Self-contained unlocker for Set 2
-function unlock_set2() {
-  var input = document.getElementById('pwd_set2');
-  var msg   = document.getElementById('msg_set2');
-  var sol   = document.getElementById('sol_set2');
-  var gate  = document.getElementById('gate_set2');
-  var pw    = (input.value || '').trim();
-  var det   = gate.closest('details'); if (det) det.open = true;
 
-  if (pw === 'spiders') {
-    sol.hidden = false;
-    gate.hidden = true;
-    input.value = '';
-    msg.textContent = '';
-  } else {
-    msg.textContent = 'Incorrect password. Try again.';
-    input.value = '';
-    input.focus();
-  }
-}
-</script>
-
-<noscript>
-<p><em>Note:</em> JavaScript is required to unlock solutions.</p>
-</noscript>
 </details>
 
 :::
@@ -1620,18 +2736,33 @@ function unlock_set2() {
 
 **Follow-up:** Explain why \(f'(x)=0\) has infinitely many solutions.
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate using \((\sin x)'=\cos x\) and \((\cos x)'=-\sin x\).  
-You’ll get a combination of sine and cosine—both periodic functions.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Divide everything by \(\cos x\) and you'll have an equation for \(\tan x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 6\cos x + 3\sin x\). It repeats, so its zeros repeat too.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 6\cos x - 3(-\sin x) = 6\cos x + 3\sin x
+\]
+Set it to zero and divide by \(\cos x\): \(6 + 3\tan x = 0\), so \(\tan x = -2\).
+
+Tangent repeats every \(\pi\), so there's a solution every \(\pi\) units, forever. The first positive one is \(x \approx 2.03\).
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Because sine and cosine repeat every \(2\pi\), any equation like  
-\(A\cos x + B\sin x = 0\) will also repeat its zeros every period.  
-That’s why the slope \(f'(x)\) equals zero infinitely many times.
 </details>
+
+</details>
+
+
 
 
 ---
@@ -1640,16 +2771,34 @@ That’s why the slope \(f'(x)\) equals zero infinitely many times.
 
 **Follow-up:** At \(x=\tfrac{\pi}{2}\), which term contributes more to \(f'(x)\)?
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate to get a polynomial term and a cosine term.
-Then plug in \(x=\tfrac{\pi}{2}\).
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's \(\cos\left(\frac{\pi}{2}\right)\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 8x + 3\cos x\). The \(8x\) term contributes all of it.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 8x + 3\cos x
+\]
+\[
+f'\left(\tfrac{\pi}{2}\right) = 8 \cdot \tfrac{\pi}{2} + 3(0) = 4\pi \approx 12.6
+\]
+The cosine is zero there, so the sine part isn't adding anything to the slope.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-At \(x=\tfrac{\pi}{2}\), \(\cos x=0\). Compare that with the linear-in-\(x\) term from the polynomial derivative.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1657,35 +2806,64 @@ At \(x=\tfrac{\pi}{2}\), \(\cos x=0\). Compare that with the linear-in-\(x\) ter
 
 **Follow-up:** Find \(f''(x)\), \(f'''(x)\), and \(f^{(4)}(x)\), what will happen if you keep going?
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate term by term.  
-Remember: the derivative of \(e^{x}\) is itself, and powers of \(x\) follow the Power Rule.  
-Keep track of signs—each new derivative reduces the degree of the polynomial part.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Just keep going. One of the terms never changes.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'' = 2e^x - 10\), \(f''' = 2e^x\), \(f^{(4)} = 2e^x\), and so on forever
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 2e^x - 10x \qquad f''(x) = 2e^x - 10 \qquad f'''(x) = 2e^x \qquad f^{(4)}(x) = 2e^x
+\]
+The polynomial loses a power each time until there's nothing left. \(e^x\) doesn't change, so from the third derivative on it's \(2e^x\) every time.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Notice that the exponential term never disappears under differentiation,  
-while the polynomial part eventually becomes constant and then \(0\).  
-This highlights the difference between exponential and algebraic growth.
 </details>
+
+</details>
+
+
 
 
 ### 14. \(f(x)=7x^{3}+e^{x}\){-}
 
 **Follow-up:** Which term dominates \(f'(x)\) as \(x\to -\infty\)? As \(x\to+\infty\)?
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate to a sum of a polynomial and an exponential. Compare sizes in each limit.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What does \(e^x\) do when \(x\) is a big negative number?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 21x^2 + e^x\). As \(x \to -\infty\), \(21x^2\) dominates. As \(x \to +\infty\), \(e^x\) does.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 21x^2 + e^x
+\]
+**\(x = -10\):** \(2100 + 0.00005\). It's all \(21x^2\).
+
+**\(x = +10\):** \(2100 + 22{,}026\). The exponential is already well ahead, and it only gets further ahead from there.
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-As \(x\to -\infty\), exponentials collapse toward \(0\) while even powers of \(x\) grow large (but positive).
-As \(x\to+\infty\), exponentials eventually outgrow any polynomial.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1693,27 +2871,43 @@ As \(x\to+\infty\), exponentials eventually outgrow any polynomial.
 
 **Follow-up:** Find \(f''(x)\).
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate term by term: \((\sin x)'=\cos x\) and \((e^{x})'=e^{x}\).  
-Repeat once more to get the second derivative.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The derivative of \(\cos x\) is \(-\sin x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f''(x) = -3\sin x + e^x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 3\cos x + e^x
+\]
+\[
+f''(x) = -3\sin x + e^x
+\]
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Compare how the exponential and trigonometric parts behave.  
-The exponential term keeps growing, while sine and cosine oscillate between \(-1\) and \(1\).
 </details>
+
+</details>
+
+
 
 ---
 
-## 🔒 Answer Key (Questions 11 – 15){-}
+## Answer Key (Questions 11 – 15){-}
 
-<details open>
-<summary><strong>Click to Unlock Solutions</strong></summary>
+<details>
+<summary>All five answers in one place</summary>
 
 <!-- Solutions container (Markdown + MathJax enabled) -->
-<div id="sol_set3" hidden markdown="1" style="margin-top:0.75rem;">
+<div id="sol_set3" markdown="1" style="margin-top:0.75rem;">
 
 **11.**  
 **Derivative:** \(f'(x)=6\cos x+3\sin x.\)  
@@ -1734,7 +2928,7 @@ The polynomial term dominates; the trig term contributes \(0\).
 
 **Follow-up answer:**  
 The exponential term \(2e^{x}\) remains unchanged with each derivative,  
-while the polynomial part vanishes after two differentiations.
+while the polynomial part vanishes after three differentiations.
 
 
 **14.**  
@@ -1749,39 +2943,8 @@ As \(x\to+\infty\), both terms increase, but \(e^{x}\) eventually dominates any 
 
 </div>
 
-<!-- Password gate -->
-<form onsubmit="unlock_set3(); return false;" id="gate_set3" style="margin-top:0.75rem;">
-  <input type="password" id="pwd_set3" placeholder="Enter password" aria-label="Answer key password">
-  <button type="submit">Unlock</button>
-  <span id="msg_set3" style="margin-left:0.5rem;" aria-live="polite"></span>
-</form>
 
-<script>
-// Self-contained unlocker for Set 3
-function unlock_set3() {
-  var input = document.getElementById('pwd_set3');
-  var msg   = document.getElementById('msg_set3');
-  var sol   = document.getElementById('sol_set3');
-  var gate  = document.getElementById('gate_set3');
-  var pw    = (input.value || '').trim();
-  var det   = gate.closest('details'); if (det) det.open = true;
 
-  if (pw === 'jellyfish') {
-    sol.hidden = false;
-    gate.hidden = true;
-    input.value = '';
-    msg.textContent = '';
-  } else {
-    msg.textContent = 'Incorrect password. Try again.';
-    input.value = '';
-    input.focus();
-  }
-}
-</script>
-
-<noscript>
-<p><em>Note:</em> JavaScript is required to unlock solutions.</p>
-</noscript>
 </details>
 :::
 
@@ -1793,37 +2956,64 @@ function unlock_set3() {
 
 **Follow-up:** Describe what happens to \(f'(x)\) as \(x\) becomes large.
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Use the identity  
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's \(e\) to the power of a function. Find the derivative of the exponent and put it out the front.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \left(15x^2 + 3 - \frac{1}{x}\right)e^{5x^3 + 3x - \ln x}\), and it grows incredibly fast
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The exponent is \(g(x) = 5x^3 + 3x - \ln x\), so \(g'(x) = 15x^2 + 3 - \frac{1}{x}\):
 \[
-\frac{d}{dx}\big(e^{g(x)}\big)=g'(x)e^{g(x)}.
-\]  
-First find \(g'(x)\) for \(g(x)=5x^{3}+3x-\ln x\), then look at the signs of \(g'(x)\) and \(e^{g(x)}\) when \(x\) is large.
+f'(x) = \left(15x^2 + 3 - \tfrac{1}{x}\right)e^{5x^3 + 3x - \ln x}
+\]
+**Large \(x\):** the bracket is positive and growing, and the exponential is growing far faster. Multiply them and the slope shoots up to \(+\infty\).
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Remember that \(e^{g(x)}\) is always positive.  
-If \(g'(x)\) grows quickly and stays positive for large \(x\), then \(f'(x)\) will also grow rapidly.  
-You’re describing how steeply the function rises for big \(x\).
 </details>
+
+</details>
+
+
 
 ### 17. \(f(x)=5\cdot2^{x}+7x^{2}\){-}
 
 **Follow-up:** Find  \(f''(x)\).
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Use the rule \(\dfrac{d}{dx}[a^{x}]=a^{x}\ln a\).  
-Differentiate each term separately; constants stay in front.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For \(2^x\) you get an extra \(\ln 2\) each time you differentiate.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f''(x) = 5 \cdot 2^x(\ln 2)^2 + 14\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 5 \cdot 2^x \ln 2 + 14x
+\]
+\[
+f''(x) = 5 \cdot 2^x (\ln 2)^2 + 14
+\]
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-The exponential term keeps its same shape after each derivative,  
-while the polynomial term’s power drops by 1 each time.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1831,17 +3021,33 @@ while the polynomial term’s power drops by 1 each time.
 
 **Follow-up:** Find  \(f''(x)\).
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Remember: \((e^{x})'=e^{x}\) and constants vanish when differentiated.  
-Apply the Power Rule to \(x^{3}\).
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The 2 goes straight away. How long does the \(x^3\) last?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f''(x) = 4e^x - 36x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 4e^x - 18x^2
+\]
+\[
+f''(x) = 4e^x - 36x
+\]
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Each differentiation reduces the power of the polynomial,  
-but the exponential term never changes form.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1849,20 +3055,33 @@ but the exponential term never changes form.
 
 **Follow-up:** Find  \(f''(x)\).
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Use the base-10 log rule:  
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\ln 10\) is only a number. Write \(\frac{1}{x}\) as \(x^{-1}\) for the second derivative.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 8 + \frac{1}{x\ln 10}\) and \(f''(x) = -\frac{1}{x^2\ln 10}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 \[
-\frac{d}{dx}[\log_{10}x]=\frac{1}{x\ln10}.
+f'(x) = 8 + \frac{1}{x\ln 10} = 8 + \frac{1}{\ln 10}x^{-1}
 \]
-The linear term’s derivative is just its coefficient.
+\[
+f''(x) = \frac{1}{\ln 10}(-1)x^{-2} = -\frac{1}{x^2\ln 10}
+\]
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-The logarithm’s slope decreases as \(x\) grows,  
-while the linear term keeps a constant slope.
 </details>
+
+</details>
+
+
 
 ---
 
@@ -1870,30 +3089,45 @@ while the linear term keeps a constant slope.
 
 **Follow-up:** Find  \(f''(x)\).
 
-<details>
-<summary><strong>Math Hint</strong></summary>
-Differentiate term-by-term:  
-\((e^{x})'=e^{x}\) and \((\ln x)'=\tfrac{1}{x}\).  
-Then repeat to get \(f''(x)\).
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\frac{2}{x} = 2x^{-1}\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 3e^x + \frac{2}{x}\) and \(f''(x) = 3e^x - \frac{2}{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = 3e^x + \frac{2}{x} = 3e^x + 2x^{-1}
+\]
+\[
+f''(x) = 3e^x - 2x^{-2} = 3e^x - \frac{2}{x^2}
+\]
+
 </details>
 
-<details>
-<summary><strong>Conceptual Phone a Friend</strong></summary>
-Notice how the exponential part keeps increasing at the same rate,  
-but the logarithmic part’s second derivative is negative, showing it bends downward.
 </details>
+
+</details>
+
+
 
 
 
 ---
 
-## 🔒 Answer Key (Questions 16 – 20){-}
+## Answer Key (Questions 16 – 20){-}
 
-<details open>
-<summary><strong>Click to Unlock Solutions</strong></summary>
+<details>
+<summary>All five answers in one place</summary>
 
 <!-- Enable Markdown + MathJax inside the hidden block -->
-<div id="sol_set4" hidden markdown="1" style="margin-top:0.75rem;">
+<div id="sol_set4" markdown="1" style="margin-top:0.75rem;">
 
 **16.**  
 Let \(g(x)=5x^{3}+3x-\ln x\).  
@@ -1936,40 +3170,8 @@ Thus \(f'(x)\) increases rapidly, meaning \(f(x)\) becomes very steep for large 
 
 </div>
 
-<!-- Password gate -->
-<form onsubmit="unlock_set4(); return false;" id="gate_set4" style="margin-top:0.75rem;">
-  <input type="password" id="pwd_set4" placeholder="Enter password" aria-label="Answer key password">
-  <button type="submit">Unlock</button>
-  <span id="msg_set4" style="margin-left:0.5rem;" aria-live="polite"></span>
-</form>
 
-<script>
-// Self-contained unlocker for Set 4
-function unlock_set4() {
-  var input = document.getElementById('pwd_set4');
-  var msg   = document.getElementById('msg_set4');
-  var sol   = document.getElementById('sol_set4');
-  var gate  = document.getElementById('gate_set4');
-  var pw    = (input.value || '').trim();
 
-  var det = gate.closest('details'); if (det) det.open = true;
-
-  if (pw === 'dropbears') {
-    sol.hidden = false;
-    gate.hidden = true;
-    input.value = '';
-    msg.textContent = '';
-  } else {
-    msg.textContent = 'Oi! Have you really finished?';
-    input.value = '';
-    input.focus();
-  }
-}
-</script>
-
-<noscript>
-<p><em>Note:</em> JavaScript is required to unlock solutions.</p>
-</noscript>
 </details>
 :::
 
@@ -1977,7 +3179,7 @@ function unlock_set4() {
 ## Activity: Reading Math as Instructions — The Product Rule
 
 The **Product Rule** tells us how to take the derivative of two functions multiplied together.  
-It’s the mathematical version of saying: *“When two things change together, each one’s rate of change contributes to the total change.”*
+If two things are both changing, you have to count the change from each of them.
 
 ---
 
@@ -2003,6 +3205,34 @@ Read this equation aloud and explain what each part is telling you to do:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+How many primes are there in each of the two terms?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"Derivative of the first times the second, plus the first times the derivative of the second."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Symbol | What it tells you to do |
+|:--|:--|
+| \( f(x) \) | The first function |
+| \( g(x) \) | The second function |
+| \( f'(x) \) | Take the derivative of the first |
+| \( g'(x) \) | Take the derivative of the second |
+| \( f'(x)g(x) + f(x)g'(x) \) | Each one takes a turn, then add |
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 2: Translate to a Step-by-Step Recipe
@@ -2011,7 +3241,7 @@ Read this equation aloud and explain what each part is telling you to do:
 **Activity (Think–Pair–Share):**  
 Describe the **procedure** this rule gives you in plain English.
 
-1. Identify the two factors — call them \( f(x) \) and \( g(x) \).  
+1. Identify the two factors and call them \( f(x) \) and \( g(x) \).  
 2. Differentiate the first one (\( f(x) \)) and keep the second one the same.  
 3. Then keep the first one the same and differentiate the second one (\( g(x) \)).  
 4. Add both results together.
@@ -2027,6 +3257,34 @@ Now apply this recipe to a few examples:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write down \(f\), \(f'\), \(g\) and \(g'\) before you put anything together.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(2x\sin(x) + x^2\cos(x)\), then \(e^x\ln(x) + \frac{e^x}{x}\), then \(18x^2 - 4x + 15\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| \(h(x)\) | \(f\) and \(f'\) | \(g\) and \(g'\) | \(h'(x)\) |
+|:--|:--|:--|:--|
+| \( x^2 \sin(x) \) | \(x^2\), \(2x\) | \(\sin x\), \(\cos x\) | \(2x\sin x + x^2\cos x\) |
+| \( e^x \ln(x) \) | \(e^x\), \(e^x\) | \(\ln x\), \(\frac{1}{x}\) | \(e^x \ln x + \frac{e^x}{x}\) |
+| \( (3x-1)(2x^2+5) \) | \(3x - 1\), 3 | \(2x^2 + 5\), \(4x\) | \(3(2x^2+5) + (3x-1)(4x)\) |
+
+The last one simplifies to \(6x^2 + 15 + 12x^2 - 4x = 18x^2 - 4x + 15\).
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -2056,7 +3314,7 @@ As \( h \to 0 \), the limits become:
 \boxed{(fg)' = f'(x)g(x) + f(x)g'(x)}
 \]
 
-That’s the **Product Rule** — both parts “help” with the change.
+That’s the **Product Rule**. Both parts add to the change.
 
 ---
 
@@ -2075,11 +3333,11 @@ Use the Product Rule to find \( \dfrac{d}{dx}\big[f(x)g(x)\big] \).
 **Interpretation (everyday):**  
 Imagine you run a small bakery.  
 
-- \( f(x) \) represents **how many trays of cookies** you bake per hour — your *production speed*.  
-- \( g(x) \) represents **how many cookies** you put on each tray — your *batch size*.  
+- \( f(x) \) is **how many trays of cookies** you bake per hour (your *production speed*).  
+- \( g(x) \) is **how many cookies** you put on each tray (your *batch size*).  
 
 Your total cookie output per hour is \( f(x) \times g(x) \).  
-Both of those quantities can change — maybe you’re baking faster as you get into a rhythm,  
+Both of those can change. Maybe you’re baking faster as you get into a rhythm,  
 or maybe you start adding more cookies per tray as demand increases.
 
 The **Product Rule** tells you how your total production rate changes when *both* factors are changing at once:  
@@ -2093,7 +3351,7 @@ The **Product Rule** tells you how your total production rate changes when *both
 - The second term, \( f(x)g'(x) \), represents the effect of **adding more cookies per tray**  
   while baking speed stays the same.
 
-Together, they show that your total output can rise faster when **both** your speed *and* your batch size grow. That’s what the Product Rule captures: *two changing things, both contributing to the total change*.
+Add them up and you have the change in your total output.
 
 **Notes:**  
 <div class="writein"></div>
@@ -2101,9 +3359,9 @@ Together, they show that your total output can rise faster when **both** your sp
 Now imagine an **ecosystem** instead of a bakery.  
 
 - \( f(x) \) represents **the amount of plant biomass** 
-  — how much living material there is per hectare.  
+  (how much living material there is per hectare).  
 - \( g(x) \) represents **the rate of photosynthesis per unit biomass** 
-  — how productive each unit of plant matter is.
+  (how productive each unit of plant matter is).
 
 The total carbon fixed per hectare is \( f(x) \times g(x) \).  
 Both factors can change over time:  
@@ -2120,13 +3378,38 @@ The **Product Rule** describes how total carbon uptake changes when both of thes
 - \( f'(x)g(x) \): added carbon uptake because **biomass is growing**, even if efficiency stays the same.  
 - \( f(x)g'(x) \): added carbon uptake because **each unit of biomass is working harder**, even if biomass stays fixed.
 
-Together, these terms explain how ecosystems can accelerate or slow their overall productivity —  
-it’s not just *how much* life there is, but also *how efficiently* that life converts sunlight into energy.  
-The Product Rule captures how those two changing processes interact to drive total change.
+So a forest can take up more carbon because there's more of it, or because each leaf is working harder, or both.
 
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You did this one in the recipe table.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(2x\sin(x) + x^2\cos(x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(f(x) = x^2\) and \(g(x) = \sin(x)\)
+2. \(f'(x) = 2x\) and \(g'(x) = \cos(x)\)
+3. \(f'g + fg' = (2x)(\sin x) + (x^2)(\cos x)\)
+4. \(2x\sin x + x^2\cos x\), or \(x(2\sin x + x\cos x)\) if you like to factor
+
+**With the cookies:** you're baking 10 trays an hour with 12 cookies on each. You speed up by 1 tray per hour, each hour, and add 2 cookies per tray, each hour. Output is going up by \(1 \times 12 + 10 \times 2 = 32\) cookies per hour, each hour.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -2141,6 +3424,28 @@ Complete this thought:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Hold one still while the other one changes. Then swap.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"...**each function takes a turn at changing, and I add up the two effects**."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+"...I think of it as saying **the change in the first times the second, plus the first times the change in the second**. If I only did one of them, I'd miss half of what's going on."
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -2159,6 +3464,30 @@ Show your steps clearly and simplify your final answers.
 h'(x) = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(f = x^2\) and \(g = \sin x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = 2x\sin x + x^2\cos x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = (2x)(\sin x) + (x^2)(\cos x)
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 2. \( h(x) = (3x^2 + 1)(2x - 5) \) {-}
@@ -2167,6 +3496,30 @@ h'(x) = \, ?
 h'(x) = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(f' = 6x\) and \(g' = 2\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = 18x^2 - 30x + 2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = (6x)(2x - 5) + (3x^2 + 1)(2) = 12x^2 - 30x + 6x^2 + 2 = 18x^2 - 30x + 2
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 3. \( h(x) = e^x \ln(x) \) {-}
@@ -2175,6 +3528,30 @@ h'(x) = \, ?
 h'(x) = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(e^x\) is its own derivative.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = e^x\left(\ln x + \frac{1}{x}\right)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = (e^x)(\ln x) + (e^x)\left(\frac{1}{x}\right) = e^x\left(\ln x + \frac{1}{x}\right)
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 4. \( h(x) = x \cos(x) \) {-}
@@ -2183,6 +3560,30 @@ h'(x) = \, ?
 h'(x) = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The derivative of \(\cos x\) has a minus sign.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = \cos x - x\sin x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = (1)(\cos x) + (x)(-\sin x) = \cos x - x\sin x
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 5. \( h(x) = \sqrt{x}(x^2 + 4) \) {-}
@@ -2198,11 +3599,36 @@ h'(x) = \, ?
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\sqrt{x} = x^{1/2}\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = \frac{5}{2}x^{3/2} + 2x^{-1/2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = \frac{1}{2}x^{-1/2}(x^2 + 4) + x^{1/2}(2x) = \frac{1}{2}x^{3/2} + 2x^{-1/2} + 2x^{3/2} = \frac{5}{2}x^{3/2} + 2x^{-1/2}
+\]
+You can check it by expanding first: \(x^{5/2} + 4x^{1/2}\), then use the Power Rule.
+
+</details>
+
+</details>
+
+</details>
+
+
 
 ## Activity: Reading Math as Instructions — The Quotient Rule
 
 The **Quotient Rule** tells us how to take the derivative of one function divided by another.  
-It’s the mathematical version of saying: *“When one changing quantity is divided by another, both affect how fast the ratio itself changes.”*
+If the top and the bottom are both changing, they pull the ratio in different directions, so there's a minus sign.
 
 ---
 
@@ -2230,6 +3656,35 @@ Read this equation aloud and explain what each part is telling you to do:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Low d-high, minus high d-low, over low squared.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"Derivative of the top times the bottom, minus the top times the derivative of the bottom, all over the bottom squared."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Symbol | What it tells you to do |
+|:--|:--|
+| \( f(x) \) | The top |
+| \( g(x) \) | The bottom |
+| \( f'(x) \) | Take the derivative of the top |
+| \( g'(x) \) | Take the derivative of the bottom |
+| \( f'(x)g(x) - f(x)g'(x) \) | Subtract, and in this order |
+| \( [g(x)]^2 \) | Square the original bottom and divide by it |
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 2: Translate to a Step-by-Step Recipe
@@ -2238,7 +3693,7 @@ Read this equation aloud and explain what each part is telling you to do:
 **Activity (Think–Pair–Share):**  
 Describe the **procedure** this rule gives you in plain English.
 
-1. Identify the top and bottom functions — call them \( f(x) \) (top) and \( g(x) \) (bottom).  
+1. Identify the top and bottom, and call them \( f(x) \) (top) and \( g(x) \) (bottom).  
 2. Differentiate the top (\( f'(x) \)) and keep the bottom the same.  
 3. Subtract the top times the derivative of the bottom (\( f(x)g'(x) \)).  
 4. Divide the entire numerator by the square of the bottom, \( [g(x)]^2 \).  
@@ -2254,6 +3709,41 @@ Now apply this recipe to a few examples:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write down \(f\), \(f'\), \(g\) and \(g'\) first. Put brackets around everything after the minus sign.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{2x\sin x - x^2\cos x}{\sin^2 x}\), then \(\frac{e^x(x - 2)}{x^3}\), then \(\frac{6x^2 - 30x - 2}{(2x-5)^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.** \(f' = 2x\), \(g' = \cos x\):
+\[
+h'(x) = \frac{(2x)(\sin x) - (x^2)(\cos x)}{\sin^2 x}
+\]
+
+**2.** \(f' = e^x\), \(g' = 2x\):
+\[
+h'(x) = \frac{(e^x)(x^2) - (e^x)(2x)}{x^4} = \frac{xe^x(x - 2)}{x^4} = \frac{e^x(x-2)}{x^3}
+\]
+
+**3.** \(f' = 6x\), \(g' = 2\):
+\[
+h'(x) = \frac{(6x)(2x-5) - (3x^2+1)(2)}{(2x-5)^2} = \frac{12x^2 - 30x - 6x^2 - 2}{(2x-5)^2} = \frac{6x^2 - 30x - 2}{(2x-5)^2}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -2278,7 +3768,7 @@ Simplify:
 \boxed{\frac{f'(x)g(x) - f(x)g'(x)}{[g(x)]^2}}
 \]
 
-That’s the **Quotient Rule** — “low d-high minus high d-low, over low squared.”
+That’s the **Quotient Rule**: “low d-high minus high d-low, over low squared.”
 
 ---
 
@@ -2306,7 +3796,7 @@ Imagine you’re tracking your **miles per gallon** while driving.
 - \( f(x) \) represents **miles traveled**, which increases over time.  
 - \( g(x) \) represents **gallons of fuel used**, which also changes as you drive.
 
-Your fuel efficiency — miles per gallon — is the **ratio** \( f(x)/g(x) \).  
+Your fuel efficiency, in miles per gallon, is the **ratio** \( f(x)/g(x) \).  
 Both the distance and the fuel consumption are changing,  
 so the *rate of change of efficiency* depends on how they change **relative to each other**.
 
@@ -2321,16 +3811,15 @@ The **Quotient Rule** tells us exactly how that balance shifts:
 - The second term, \( f(x)g'(x) \), subtracts the effect of burning fuel faster.  
 - Dividing by \( [g(x)]^2 \) keeps everything scaled to “per gallon.”
 
-If you’re traveling more miles but also burning fuel faster, your efficiency might stay flat or drop —  
-the Quotient Rule captures how **competing changes** in numerator and denominator interact.
+If you’re covering more miles but also burning fuel faster, your efficiency might not change at all.
 
 ---
 
 **Interpretation (environmental):**  
 Now think about a **lake ecosystem** where scientists study **nutrient efficiency**.  
 
-- \( f(x) \) represents **total biomass** (algae and plants) — the numerator.  
-- \( g(x) \) represents **available nutrients** (like nitrogen or phosphorus) — the denominator.
+- \( f(x) \) is the **total biomass** (algae and plants). That's the numerator.  
+- \( g(x) \) is the **available nutrients** (like nitrogen or phosphorus). That's the denominator.
 
 The ratio \( f(x)/g(x) \) measures how efficiently the ecosystem turns nutrients into biomass.  
 Both can change:
@@ -2346,16 +3835,40 @@ The **Quotient Rule** describes how efficiency changes when both processes shift
 \]
 
 - \( f'(x)g(x) \): efficiency rises because biomass is increasing (numerator growing).  
-- \( f(x)g'(x) \): efficiency falls because nutrients are being depleted (denominator shrinking).  
+- \( f(x)g'(x) \): the effect of the nutrients changing. If nutrients go *up*, \( g'(x) \) is positive and the ratio falls. If they're being used up, \( g'(x) \) is negative, and minus a negative pushes the ratio *up*.  
 - Dividing by \( [g(x)]^2 \) reflects that the smaller the resource pool,  
   the more sensitive the ratio becomes to change.
 
-This shows why nutrient-use efficiency can fluctuate even if total biomass is steady —  
-small shifts in either growth or nutrient supply can strongly affect the balance.
+So the efficiency can change even when the biomass is steady.
 
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's the first one in the recipe table.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{2x\sin x - x^2\cos x}{\sin^2 x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. Top: \(f(x) = x^2\). Bottom: \(g(x) = \sin x\).
+2. \(f'(x) = 2x\) and \(g'(x) = \cos x\)
+3. \(\dfrac{(2x)(\sin x) - (x^2)(\cos x)}{(\sin x)^2}\)
+4. You can take out an \(x\): \(\dfrac{x(2\sin x - x\cos x)}{\sin^2 x}\)
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -2371,6 +3884,28 @@ Complete this thought:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What happens to a fraction when its bottom gets bigger?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"...**a growing top pushes the ratio up, and a growing bottom pulls it down**."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+"...I think of it as saying **the top growing makes the ratio go up, the bottom growing makes it go down, and the minus sign is there because they work against each other**."
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -2389,6 +3924,31 @@ h'(x) = \, ?
 \)
 
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(f' = 2x\) and \(g' = 1\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = 1 - \frac{1}{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = \frac{(2x)(x) - (x^2+1)(1)}{x^2} = \frac{x^2 - 1}{x^2} = 1 - \frac{1}{x^2}
+\]
+Quicker way: split it into \(x + x^{-1}\) and use the Power Rule. Always have a look before you reach for the Quotient Rule.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 2. \( h(x) = \dfrac{e^x}{x^2 + 1} \){-}
@@ -2397,6 +3957,30 @@ h'(x) = \, ?
 \)
 
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Both terms on the top will have an \(e^x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = \frac{e^x(x-1)^2}{(x^2+1)^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = \frac{(e^x)(x^2+1) - (e^x)(2x)}{(x^2+1)^2} = \frac{e^x(x^2 - 2x + 1)}{(x^2+1)^2} = \frac{e^x(x-1)^2}{(x^2+1)^2}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 3. \( h(x) = \dfrac{\ln(x)}{x^3} \){-}
@@ -2405,6 +3989,30 @@ h'(x) = \, ?
 \)
 
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\frac{1}{x} \cdot x^3 = x^2\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = \frac{1 - 3\ln x}{x^4}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = \frac{\left(\frac{1}{x}\right)(x^3) - (\ln x)(3x^2)}{(x^3)^2} = \frac{x^2 - 3x^2\ln x}{x^6} = \frac{1 - 3\ln x}{x^4}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 4. \( h(x) = \dfrac{x}{\cos(x)} \){-}
@@ -2413,6 +4021,30 @@ h'(x) = \, ?
 \)
 
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Two minus signs are going to meet.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = \frac{\cos x + x\sin x}{\cos^2 x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = \frac{(1)(\cos x) - (x)(-\sin x)}{\cos^2 x} = \frac{\cos x + x\sin x}{\cos^2 x}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 5. \( h(x) = \dfrac{x^2 + 4x}{3x - 2} \){-}
@@ -2427,15 +4059,43 @@ h'(x) = \, ?
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(f' = 2x + 4\) and \(g' = 3\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = \frac{3x^2 - 4x - 8}{(3x-2)^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = \frac{(2x+4)(3x-2) - (x^2+4x)(3)}{(3x-2)^2}
+\]
+The first part of the top is \(6x^2 + 8x - 8\) and the second is \(3x^2 + 12x\), so:
+\[
+h'(x) = \frac{3x^2 - 4x - 8}{(3x-2)^2}
+\]
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 
 
 ## Activity: Reading Math as Instructions — The Chain Rule
 
-The **Chain Rule** tells us how to take the derivative of a *composition* of functions —  
+The **Chain Rule** tells us how to take the derivative of a *composition* of functions,  
 when one function is inside another.  
-It’s the mathematical version of saying: *“When a change depends on something else that’s also changing, the total rate combines both.”*
+Think of gears. You turn the first one, it turns the second, and you multiply the two rates.
 
 ---
 
@@ -2460,6 +4120,34 @@ Read this equation aloud and explain what each part is telling you to do:
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Start at the outside.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"Derivative of the outside, leaving the inside alone, times the derivative of the inside."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Symbol | What it tells you to do |
+|:--|:--|
+| \( f(g(x)) \) | \(g\) is sitting inside \(f\) |
+| \( f'(g(x)) \) | Take the derivative of the outside, and don't touch what's inside |
+| \( g(x) \) | The inside |
+| \( g'(x) \) | Take the derivative of the inside |
+| \( f'(g(x)) \cdot g'(x) \) | Multiply them |
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -2486,6 +4174,32 @@ Now apply this recipe to a few examples:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If you were working it out on a calculator, what would you do last? That's the outside.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(24x(3x^2+1)^3\), then \(5\cos(5x)\), then \(3x^2e^{x^3}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| \(h(x)\) | Outer | Inner | \(h'(x)\) |
+|:--|:--|:--|:--|
+| \( (3x^2 + 1)^4 \) | \(u^4\) | \(3x^2 + 1\) | \(4(3x^2+1)^3 \cdot 6x = 24x(3x^2+1)^3\) |
+| \( \sin(5x) \) | \(\sin u\) | \(5x\) | \(\cos(5x) \cdot 5\) |
+| \( e^{x^3} \) | \(e^u\) | \(x^3\) | \(e^{x^3} \cdot 3x^2\) |
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 3: Deriving the Rule Conceptually
@@ -2496,7 +4210,7 @@ If \( y = f(u) \) and \( u = g(x) \), then small changes relate as:
 \frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}
 \]
 
-That is — a change in \(x\) causes a change in \(u\),  
+A change in \(x\) causes a change in \(u\),  
 which in turn causes a change in \(y\).  
 The total effect multiplies these two rates.
 
@@ -2506,14 +4220,14 @@ This idea gives us:
 \boxed{\frac{d}{dx}[f(g(x))] = f'(g(x)) \cdot g'(x)}
 \]
 
-The Chain Rule captures how **nested change** works — one rate feeding into another.
+One rate feeds into the next, so you multiply.
 
 ---
 
 ### Step 4: Apply the Instructions to Real Examples
 
 ::: promptbox
-**Practice Example 1 — Everyday Context:**
+**Practice Example 1: Everyday**
 
 Let \( f(u) = u^2 \) and \( g(x) = 3x + 2 \).  
 Then \( h(x) = f(g(x)) = (3x + 2)^2 \).
@@ -2526,16 +4240,14 @@ h'(x) = f'(g(x)) \cdot g'(x)
 **Interpretation (everyday):**  
 Imagine a **conveyor belt** feeding into a **machine**.  
 
-- \( g(x) \): how fast the belt moves — converting time to position.  
-- \( f(u) \): how output depends on belt position — converting position to output.  
+- \( g(x) \): where the belt has got to at time \(x\).  
+- \( f(u) \): how much output you get for that belt position.  
 
-If the belt speeds up, the output changes faster — not just because the machine reacts,  
-but because the input itself is changing more quickly.  
-The Chain Rule captures this *change of a change* — when one process drives another.
+If the belt speeds up, the output changes faster too, because the machine is being fed more quickly.
 
 ---
 
-**Practice Example 2 — Environmental Context:**
+**Practice Example 2: Environmental**
 
 Let \( f(T) \) be the **rate of photosynthesis** depending on **temperature**,  
 and \( T(t) \) be the **temperature** changing over the course of a day.  
@@ -2554,7 +4266,7 @@ Together, they show how rapidly the system’s productivity responds
 to both environmental sensitivity and rate of temperature change.
 
 If temperature rises quickly during midday (\(T'(t)\) large) and plants are temperature-sensitive (\(f'(T(t))\) large),  
-the total rate of change in photosynthesis spikes — a real-world Chain Rule in action.
+then photosynthesis changes quickly as well.
 
 **Notes:**  
 <div class="writein"></div>
@@ -2575,6 +4287,28 @@ Complete this thought:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Gears are a good way to picture it.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"...**outside first, then multiply by the inside**."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+"...I think of it as saying **\(x\) changes the inside, and the inside changes the outside, so I multiply the two rates**. If the temperature goes up 2°C an hour, and a plant grows 3 mm more for each °C, then it's growing 6 mm more each hour."
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 6: Quick Practice — Apply the Chain Rule
@@ -2584,6 +4318,30 @@ Complete this thought:
 h'(x) = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The outside is \(u^5\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = 30x(3x^2+1)^4\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = 5(3x^2+1)^4 \cdot (6x) = 30x(3x^2+1)^4
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 2. \( h(x) = \sin(4x) \){-}
@@ -2591,6 +4349,30 @@ h'(x) = \, ?
 h'(x) = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Leave the \(4x\) inside the cosine.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = 4\cos(4x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = \cos(4x) \cdot 4 = 4\cos(4x)
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 3. \( h(x) = e^{x^3} \){-}
@@ -2598,6 +4380,30 @@ h'(x) = \, ?
 h'(x) = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The derivative of \(e^u\) is \(e^u\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = 3x^2e^{x^3}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = e^{x^3} \cdot 3x^2
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 4. \( h(x) = \sqrt{5x + 2} \){-}
@@ -2605,6 +4411,30 @@ h'(x) = \, ?
 h'(x) = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write it as \((5x+2)^{1/2}\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = \frac{5}{2\sqrt{5x+2}}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = \frac{1}{2}(5x+2)^{-1/2} \cdot 5 = \frac{5}{2\sqrt{5x+2}}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 5. \( h(x) = \ln(7x^2 - 3) \){-}
@@ -2612,6 +4442,30 @@ h'(x) = \, ?
 h'(x) = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For \(\ln\): one over the inside, times the derivative of the inside.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(x) = \frac{14x}{7x^2 - 3}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+h'(x) = \frac{1}{7x^2 - 3} \cdot 14x = \frac{14x}{7x^2-3}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 
@@ -2621,7 +4475,7 @@ h'(x) = \, ?
 
 The **Implicit Differentiation Rule** tells us how to find \(\frac{dy}{dx}\) when \(x\) and \(y\) are **entangled** in the same equation.
 
-It’s the mathematical version of saying: *“When two variables change together to maintain a relationship, we can still find how fast one changes relative to the other.”*
+We can still find the slope. We just can't get \(y\) on its own first.
 
 ---
 
@@ -2634,11 +4488,11 @@ Let’s start with a simple relationship:
 \[
 x^2 + y^2 = 25
 \]
-This equation defines a **circle** — all points \((x, y)\) that are 5 units away from the origin.  
+This equation defines a **circle**: all the points \((x, y)\) that are 5 units away from the origin.  
 Notice something important: you can’t write this as a single function \(y = f(x)\) because for most \(x\)-values, there are **two** possible \(y\)-values (one above, one below the \(x\)-axis).
 
 That’s exactly where **implicit differentiation** comes in.  
-We can still find the **slope** of the curve at any given point — even when \(y\) isn’t isolated.
+We can still find the **slope** of the curve at any point, even if we can't get \(y\) on its own.
 
 :::
 
@@ -2647,7 +4501,7 @@ We can still find the **slope** of the curve at any given point — even when \(
 ### Step 3: Connect to Real-World Systems
 
 ::: promptbox
-**Example — Environmental Relationship**
+**Example: Environmental Relationship**
 
 Suppose a forest’s carbon assimilation rate \(A\) depends on both **temperature** \(T\) and **light intensity** \(L\):
 
@@ -2671,7 +4525,7 @@ Solve for \(\frac{dL}{dT}\):
 
 **Interpretation:**  
 To keep carbon assimilation constant, light must **decrease** as temperature increases.  
-Implicit differentiation captures this interdependence — how one variable’s change must compensate for another’s.
+If one goes up, the other has to come down to make up for it.
 
 **Notes:**  
 <div class="writein"></div>
@@ -2692,6 +4546,28 @@ Complete this thought:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If you move \(x\), what does \(y\) have to do?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"...**if \(x\) changes, \(y\) has to change too, to keep the equation true**."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+"...I think of it as saying **\(x\) and \(y\) are tied together. I can't move one without the other, and \(\frac{dy}{dx}\) tells me how much \(y\) has to move**."
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 6: Quick Practice — Apply Implicit Differentiation
@@ -2706,6 +4582,34 @@ Each problem highlights a slightly different rule (product, chain, exponential, 
 \frac{dy}{dx} = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(x^2y\) is a product. Each time you take the derivative of a \(y\), you get a \(\frac{dy}{dx}\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{dy}{dx} = -\frac{2xy}{x^2 + 6y}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+2xy + x^2\frac{dy}{dx} + 6y\frac{dy}{dx} = 0
+\]
+Put the \(\frac{dy}{dx}\) terms on one side and factor:
+\[
+\frac{dy}{dx}(x^2 + 6y) = -2xy \quad\Rightarrow\quad \frac{dy}{dx} = -\frac{2xy}{x^2+6y}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 2. \( e^{x+y} = xy \){-}  
@@ -2713,6 +4617,34 @@ Each problem highlights a slightly different rule (product, chain, exponential, 
 \frac{dy}{dx} = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Chain Rule on the left, Product Rule on the right.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{dy}{dx} = \frac{y - e^{x+y}}{e^{x+y} - x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+e^{x+y}\left(1 + \frac{dy}{dx}\right) = y + x\frac{dy}{dx}
+\]
+Expand and collect:
+\[
+\frac{dy}{dx}\left(e^{x+y} - x\right) = y - e^{x+y} \quad\Rightarrow\quad \frac{dy}{dx} = \frac{y - e^{x+y}}{e^{x+y} - x}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 3. \( \sin(x + y) = y^2 \){-}  
@@ -2720,6 +4652,33 @@ Each problem highlights a slightly different rule (product, chain, exponential, 
 \frac{dy}{dx} = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The inside is \(x + y\). Its derivative is \(1 + \frac{dy}{dx}\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{dy}{dx} = \frac{\cos(x+y)}{2y - \cos(x+y)}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+\cos(x+y)\left(1 + \frac{dy}{dx}\right) = 2y\frac{dy}{dx}
+\]
+\[
+\cos(x+y) = \frac{dy}{dx}\left(2y - \cos(x+y)\right) \quad\Rightarrow\quad \frac{dy}{dx} = \frac{\cos(x+y)}{2y - \cos(x+y)}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 4. \( x^3 + y^3 + 6xy = 7 \){-}  
@@ -2727,6 +4686,34 @@ Each problem highlights a slightly different rule (product, chain, exponential, 
 \frac{dy}{dx} = \, ?
 \)
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(6xy\) is a product, so it gives you two terms.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{dy}{dx} = -\frac{x^2 + 2y}{y^2 + 2x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+3x^2 + 3y^2\frac{dy}{dx} + 6y + 6x\frac{dy}{dx} = 0
+\]
+\[
+\frac{dy}{dx}(3y^2 + 6x) = -(3x^2 + 6y) \quad\Rightarrow\quad \frac{dy}{dx} = -\frac{x^2 + 2y}{y^2 + 2x}
+\]
+Everything was divisible by 3.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### 5. \( \ln(xy) = x - y \){-}  
@@ -2739,22 +4726,84 @@ Each problem highlights a slightly different rule (product, chain, exponential, 
 > **Challenge question:**  
 > For the curve \( x^2 + xy + y^2 = 7 \), find the slope at the point \((2,1)\).  
 > (Hint: use your \(\frac{dy}{dx}\) expression, then substitute.)
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The \(xy\) in the middle needs the Product Rule. Check that \((2,1)\) is on the curve first.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The slope is \(-\frac{5}{4}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Is the point on the curve?** \(4 + 2 + 1 = 7\). Yes.
+
+**Differentiate:**
+\[
+2x + y + x\frac{dy}{dx} + 2y\frac{dy}{dx} = 0 \quad\Rightarrow\quad \frac{dy}{dx} = -\frac{2x + y}{x + 2y}
+\]
+
+**At \((2, 1)\):**
+\[
+\frac{dy}{dx} = -\frac{4 + 1}{2 + 2} = -\frac{5}{4}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 <div class="writein"></div>
 ---
 
 > **Takeaway:**  
-> These examples combine multiple differentiation rules — power, product, chain, exponential, and logarithmic — all within one equation.  
-> Implicit differentiation is the glue that connects them, letting you find slopes even when \(y\) can’t be isolated.
+> These examples use the power, product, chain, exponential and logarithmic rules, all in one equation.  
+> You can find the slope even when you can’t get \(y\) on its own.
 
 
 \newpage
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Split the log first: \(\ln(xy) = \ln x + \ln y\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{dy}{dx} = \frac{y(x-1)}{x(1+y)}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+\frac{1}{x} + \frac{1}{y}\frac{dy}{dx} = 1 - \frac{dy}{dx}
+\]
+\[
+\frac{dy}{dx}\left(\frac{1}{y} + 1\right) = 1 - \frac{1}{x}
+\]
+Multiply both sides by \(xy\):
+\[
+\frac{dy}{dx}(x + xy) = xy - y \quad\Rightarrow\quad \frac{dy}{dx} = \frac{y(x-1)}{x(1+y)}
+\]
+
+</details>
+
+</details>
+
+</details>
+
 
 ## Mixed Rule Practice
 
 #### How to Approach Mixed-Rule Derivative Problems {-}
 
-When a function combines **multiple differentiation rules** — product, quotient, chain, and even implicit differentiation — the key is *organization*, not speed.  
-Here’s a systematic way to stay in control:
+When a function needs **several rules** (product, quotient, chain, and even implicit differentiation), take your time and stay organized. Here's how I'd do it.
 
 ---
 
@@ -2774,7 +4823,7 @@ Before differentiating anything, ask:
 Treat each layer like peeling an onion:
 
 - Apply the **outer rule** (product, quotient, or chain).  
-- Pause — identify any **new inner functions** that appear.  
+- Stop and look for any **new inner functions**.  
 - Then differentiate *those* carefully before moving deeper.
 
 Example thought process:
@@ -2847,8 +4896,18 @@ Find \(f'(x)\) for
 f(x) = x^2 e^{3x+1}.
 \]
 
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Two pieces multiplied, and one of them has something other than plain \(x\) in the exponent.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = e^{3x+1}(2x + 3x^2)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 We have a **product** of \(x^2\) and \(e^{3x+1}\).  
 Use Product Rule: \((uv)' = u'v + uv'\).
@@ -2862,6 +4921,11 @@ f'(x)
 \end{aligned}
 \]
 No simplification required.
+
+</details>
+
+</details>
+
 </details>
 
 :::
@@ -2877,8 +4941,18 @@ Find \(f'(x)\) for
 f(x) = \frac{\sin(2x)}{x^3 + 1}.
 \]
 
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Quotient on the outside. The \(2x\) inside the sine needs the Chain Rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{2\cos(2x)(x^3+1) - 3x^2\sin(2x)}{(x^3+1)^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Apply the **Quotient Rule**:  
 \[
@@ -2896,6 +4970,11 @@ v(x) &= x^3 + 1 &\Rightarrow&\ v'(x) = 3x^2.
 f'(x) = \frac{(2\cos(2x))(x^3+1) - \sin(2x)(3x^2)}{(x^3+1)^2}.
 \]
 No simplification required.
+
+</details>
+
+</details>
+
 </details>
 
 :::
@@ -2911,8 +4990,18 @@ Find \(f'(x)\) for
 f(x) = \sin\!\left(\frac{2x}{x^3 + 1}\right).
 \]
 
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Sine is on the outside here, so the Chain Rule comes first. The fraction is inside.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \cos\left(\frac{2x}{x^3+1}\right) \cdot \frac{2 - 4x^3}{(x^3+1)^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 We have a **chain rule** (outer sine) whose **inner function** is a quotient.  
 So the **Quotient Rule** appears *inside* the chain.
@@ -2948,6 +5037,11 @@ f'(x)
 \]
 
 No simplification required.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2964,8 +5058,18 @@ Differentiate implicitly:
 \cos(y) = x^2 + 3y.
 \]
 
-<details>
-<summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\cos(y)\) gives you \(-\sin(y)\) times \(y'\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(y' = -\frac{2x}{\sin(y) + 3}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Differentiate both sides with respect to \(x\):
 
@@ -2989,6 +5093,11 @@ y'(-\sin(y) - 3) = 2x,
 \boxed{y' = \frac{2x}{-\sin(y) - 3}}.
 \]
 No simplification required.
+
+</details>
+
+</details>
+
 </details>
 
 :::
@@ -2997,9 +5106,7 @@ No simplification required.
 
 
 **Key takeaway:**  
-Mixed-rule problems aren’t harder because they’re longer —  
-they’re harder because they require **knowing what rule to apply when**.  
-Slowing down and naming each layer keeps everything under control.
+The hard part is **knowing which rule to use, and when**. Slow down and name each layer.
 
 
 ### Environmental Applications Logistic Growth Model {-}
@@ -3019,6 +5126,7 @@ P(t) = \frac{K}{1 + A e^{-rt}},
 \]
 
 where:
+
 - \(K\) = carrying capacity  
 - \(r\) = intrinsic growth rate  
 - \(A = \frac{K - P_0}{P_0}\), determined by the initial population \(P_0\)
@@ -3066,8 +5174,7 @@ This is the **logistic differential equation**, which captures the feedback betw
 
 ##### 5. Key Insight {-}
 
-The logistic model formalizes **self-limiting growth**: as population size increases, available resources per individual decrease, reducing the overall growth rate.  
-It serves as the foundation for many ecological and environmental system models.
+The population slows itself down. The more individuals there are, the less there is for each one. You'll see this model again and again.
 
 ##### 6. Complex Relationships {-}
 
@@ -3117,8 +5224,7 @@ P(t)=
 
 #### 🧟 Frankenstein's Derivative {-}
 
-You’ve learned how the **product**, **quotient**, **chain**, and **implicit** differentiation rules connect —  
-now you’ll bring them all together in one (truly monstrous) expression.
+You know the **product**, **quotient**, **chain** and **implicit** rules. Now you'll use all of them in one (truly monstrous) expression.
 
 ---
 
@@ -3143,9 +5249,37 @@ In a group on the poster paper provided - piece together a solution plan.
 1. **Identify the outermost rule** first (which rule applies to the full expression).  
 2. Clearly label **inner** and **outer** functions before differentiating each.  
 3. What is your solution route? Which rule to which section first?
-4. Show every derivative step — you **do not need to simplify**.  
+4. Show every derivative step. You **do not need to simplify**.  
 
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Cover the top half with your hand, then the bottom half. What are the two pieces joined by?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Quotient first. The top is a product with a chain inside it. The bottom is a chain, three layers deep, with a product in the middle.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. **Outermost:** Quotient Rule. Call the top \(N\) and the bottom \(D\).
+2. **Labels:** in \(N\), \(u = x^2 + y^3\) and \(v = e^{\sin(x^2)}\). In \(D\), going from the outside in: sine, then natural log, then something squared, then \(xe^x + 1\).
+3. **Route:**
+   - \(N'\): Product Rule. \(u'\) needs implicit differentiation for the \(y^3\). \(v'\) needs the Chain Rule twice.
+   - \(D'\): Chain Rule from the outside in, then the Product Rule on \(xe^x\).
+   - Put \(N\), \(N'\), \(D\) and \(D'\) into the Quotient Rule at the very end.
+4. Don't simplify. Really.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -3157,16 +5291,50 @@ After finishing, discuss with your group:
 
 - How many distinct derivative rules were needed?  
 - What was the “deepest” nesting of rules in your work?  
-- Where might errors most easily occur — and how can you organize your work to prevent them?
+- Where are you most likely to make a mistake, and how can you organize your work to avoid it?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Count the *types* of rule, not how many times you used each one.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Quotient, product, chain and implicit, plus the basic rules underneath. The deepest part is in the denominator.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **How many rules?** Quotient, product, chain and implicit do the heavy lifting. Inside those you also use the Power Rule and the basic derivatives of \(e^x\), \(\ln x\) and \(\sin x\).
+- **Deepest nesting:** the denominator. \(xe^x + 1\) is inside a square, which is inside a log, which is inside a sine, and there's a product at the bottom of it all.
+- **Where mistakes hide:** losing an inner derivative, dropping the \(y'\), or swapping the order in the Quotient Rule. Naming the pieces \(N\) and \(D\) and doing them on separate sheets helps a lot.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
-## 🔒 Frankenstein’s Derivative — Full Solution {-}
+## Frankenstein’s Derivative — Full Solution {-}
 
-<details open>
-<summary><strong>Click to Unlock Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_frank" hidden markdown="1" style="margin-top:0.75rem;">
+Quotient Rule first. Work out \(N'\) and \(D'\) on their own, then put them together at the end.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = \frac{D\,N' - N\,D'}{D^2}\), with \(N'\) and \(D'\) worked out in the solution
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_frank" markdown="1" style="margin-top:0.75rem;">
 
 #### Step-by-Step Solution (un-simplified) {-}
 
@@ -3284,37 +5452,10 @@ This is the **un-simplified, fully expanded derivative** showing all application
 
 </div>
 
-<form onsubmit="unlock_frank(); return false;" id="gate_frank" style="margin-top:0.75rem;">
-  <input type="password" id="pwd_frank" placeholder="Enter password" aria-label="Frankenstein solution password">
-  <button type="submit">Unlock</button>
-  <span id="msg_frank" style="margin-left:0.5rem;" aria-live="polite"></span>
-</form>
+</details>
 
-<script>
-function unlock_frank() {
-  var input = document.getElementById('pwd_frank');
-  var msg   = document.getElementById('msg_frank');
-  var sol   = document.getElementById('sol_frank');
-  var gate  = document.getElementById('gate_frank');
-  var pw    = (input.value || '').trim();
-  var det   = gate.closest('details'); if (det) det.open = true;
+</details>
 
-  if (pw === 'victor') {
-    sol.hidden = false;
-    gate.hidden = true;
-    input.value = '';
-    msg.textContent = '';
-  } else {
-    msg.textContent = 'Stop guessing 👻';
-    input.value = '';
-    input.focus();
-  }
-}
-</script>
-
-<noscript>
-<p><em>Note:</em> JavaScript is required to unlock the solution.</p>
-</noscript>
 </details>
 
 :::
@@ -3336,6 +5477,33 @@ For each function below, identify which derivative rule(s) you need and find the
 
 <div class="writein"></div>
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's a straight line. What's the slope?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(T'(h) = -0.0065\ \frac{\text{°C}}{\text{m}}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Rule:** Constant and Power Rules, term by term.
+
+\[
+T'(h) = 0 - 0.0065 = -0.0065\ \frac{\text{°C}}{\text{m}}
+\]
+
+**Interpretation:** it gets 0.0065°C colder for each meter you climb, and that's the same at every elevation.
+
+</details>
+
+</details>
+
+</details>
+
 **2. Exponential population growth:** $P(t) = 200e^{0.05t}$ (fish population over time)
 
 - Rule needed:
@@ -3343,6 +5511,33 @@ For each function below, identify which derivative rule(s) you need and find the
 - Interpretation:
 
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The exponent is \(0.05t\), so you need the Chain Rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(P'(t) = 10e^{0.05t}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Rule:** Exponential with the Chain Rule.
+
+\[
+P'(t) = 200 \cdot 0.05e^{0.05t} = 10e^{0.05t}
+\]
+
+**Interpretation:** at the start the population is growing by 10 fish per unit of time, and it speeds up from there. The rate is always 5% of the population.
+
+</details>
+
+</details>
+
+</details>
 
 **3. Pollution dilution model:** $C(Q) = \frac{500}{Q + 10}$ (contaminant concentration as a function of stream flow)
 
@@ -3352,13 +5547,74 @@ For each function below, identify which derivative rule(s) you need and find the
 
 <div class="writein"></div>
 
-**4. Biomass accumulation:** $B(t) = t^2 \cdot e^{-0.05t}$ (forest biomass — growth times natural decay)
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write it as \(500(Q+10)^{-1}\) and you can skip the Quotient Rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(C'(Q) = -\frac{500}{(Q+10)^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Rule:** Chain Rule (or Quotient Rule).
+
+\[
+C'(Q) = 500(-1)(Q+10)^{-2}(1) = -\frac{500}{(Q+10)^2}
+\]
+
+**Interpretation:** it's always negative, so more flow means a lower concentration. That makes sense, because more water dilutes it. The \((Q+10)^2\) on the bottom means extra flow helps a lot when the river is low and hardly at all when it's high.
+
+</details>
+
+</details>
+
+</details>
+
+**4. Biomass accumulation:** $B(t) = t^2 \cdot e^{-0.05t}$ (forest biomass: growth times natural decay)
 
 - Rule(s) needed:
 - Derivative:
 - At what time does biomass peak? (Set $B'(t) = 0$)
 
 <div class="writein tall"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Product Rule, then factor out \(te^{-0.05t}\). An exponential is never zero.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(B'(t) = te^{-0.05t}(2 - 0.05t)\), and biomass peaks at \(t = 40\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Rules:** Product Rule, with the Chain Rule on the exponential.
+
+\[
+B'(t) = 2te^{-0.05t} + t^2(-0.05)e^{-0.05t} = te^{-0.05t}(2 - 0.05t)
+\]
+
+Set it to zero: \(t = 0\), or \(2 - 0.05t = 0\), which gives \(t = 40\).
+
+Before 40 the bracket is positive, and after 40 it's negative, so \(t = 40\) is the peak: \(B(40) = 1600e^{-2} \approx 217\).
+
+```{r wb4-biomass-peak, fig.cap="Biomass and its peak.", fig.alt="Curve of biomass against time from 0 to 150. It rises from zero to a marked peak of about 217 at t equals 40, then falls slowly toward zero.", echo=FALSE}
+curve(x^2*exp(-0.05*x), 0, 150, lwd = 3, col = "#1a4b8c", xlab = "Time (t)", ylab = "Biomass (B)", ylim = c(0, 240))
+points(40, 1600*exp(-2), pch = 19, cex = 1.4, col = "#9a2820"); text(40, 1600*exp(-2), "Peak at t = 40", pos = 4, col = "#9a2820")
+```
+
+</details>
+
+</details>
+
+</details>
 
 **5. Dissolved oxygen model:** $D(t) = 8 - 3e^{-0.2t^2}$ (DO recovery downstream of a pollution source)
 
@@ -3367,6 +5623,33 @@ For each function below, identify which derivative rule(s) you need and find the
 - Is DO increasing or decreasing over time? How do you know?
 
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The exponent is \(-0.2t^2\). What's its derivative?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(D'(t) = 1.2te^{-0.2t^2}\), so DO is increasing for \(t > 0\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Rule:** Chain Rule.
+
+\[
+D'(t) = -3e^{-0.2t^2} \cdot (-0.4t) = 1.2te^{-0.2t^2}
+\]
+
+For \(t > 0\) everything in there is positive, so DO is **increasing**. It starts at \(8 - 3 = 5\) and climbs toward 8. The rate fades to zero as it gets there.
+
+</details>
+
+</details>
+
+</details>
 
 :::
 
@@ -3379,4 +5662,33 @@ Write down one strategy you'll use when you're not sure which rule to apply.
 
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What do you look for first?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Ask what you'd do *last* if you were putting in a number. That operation tells you the rule.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**A strategy that works:** pick a number for \(x\) and work out what you'd do *last* on a calculator.
+
+- Last step is divide: Quotient Rule.
+- Last step is multiply two things that both have an \(x\): Product Rule.
+- Last step is take the sine, the log, \(e\) to the power, or a power of something: Chain Rule.
+- Last step is add or subtract: do each term on its own.
+
+For \(x^2 e^{3x}\) the last step is multiplying, so it's a product. The \(e^{3x}\) is a chain, but you deal with that when you get to it.
+
+</details>
+
+</details>
+
+</details>
+
 

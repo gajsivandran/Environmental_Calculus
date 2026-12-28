@@ -78,8 +78,34 @@ Class Make Up
 
 What do you see in this graph?
 
-![Figure: Hottest 10 years](images/change3.png){fig.alt="Bar chart titled '10 Hottest U.S. Years on Record' showing increasing temperature anomalies. The bars represent years from 1998 to 2024, with the most recent years generally being the warmest. The tallest bar corresponds to 2024, indicating it is the hottest year on record, with several other recent years such as 2012, 2016, 2020, 2021, and 2023 also among the hottest." style="float:center; width:800px; margin:10px;"}
+![Figure: Hottest 10 years](images/change3.png){fig.alt="Bar chart titled '10 Hottest U.S. Years on Record' with the bars sorted from smallest to largest. From left to right the years are 2006, 2023, 2020, 2015, 2021, 2017, 2025, 2016, 2012 and 2024. The bars run from about 2.2 to 3.5 degrees Fahrenheit above the 20th century average." style="float:center; width:800px; margin:10px;"}
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look at the years along the bottom. Are they in order?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The bars are sorted by temperature, and all ten of the hottest years are 2006 or later.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+It looks like a steady climb, but it isn't a graph of temperature over time. The years go 2006, 2023, 2020, 2015 and so on. They've been sorted from the coolest of the ten to the hottest.
+
+The story is in *which* years made the list. The U.S. record goes back more than a century, and all ten of the hottest years are 2006 or later. The hottest one, 2024, was about 3.5°F above the 20th century average.
+
+If you wanted to know how fast the temperature is *changing*, you'd need the years in order.
+
+</details>
+
+</details>
+
+</details>
+
 :::
 
 ## My Expectations of You
@@ -93,7 +119,7 @@ What do you see in this graph?
 
 **Objective 2**: Effort
 
-- The best definition of I have come across *the struggle to continue against a mounting desire to stop - Alex Hutchinson, Endure*
+- The best definition I have come across: *the struggle to continue against a mounting desire to stop - Alex Hutchinson, Endure*
 
 ## Your Expectations of Me
 
@@ -178,7 +204,7 @@ This is a firm policy to make sure I am being fair to all of you.
 
 **Missed Tests**: If you miss a test, you will need to use one of your 're-takes' during finals weeks to do it. However, if you have a legitimate reason, I will work with you to reschedule the test earlier so you can save your re-take.
 
-**Missed Class Preparation/Participation:** From time to time we miss class for several reasons (studying for another test that day, field work, illness, etc). There will be **no opportunity** to submit preparation and participation activities if they are missed. The purpose of these activities are to reinforce concepts in the moment – and have little value out the context of the material being covered that day.
+**Missed Class Preparation/Participation:** From time to time we miss class for several reasons (studying for another test that day, field work, illness, etc). There will be **no opportunity** to submit preparation and participation activities if they are missed. The purpose of these activities is to reinforce concepts in the moment – and have little value out of the context of the material being covered that day.
 
 To accommodate for this, 5% of the total preparation and participation assessments will be dropped. There will also be additional extra-credit opportunities throughout the term. 
 
@@ -244,7 +270,7 @@ Ask me anything - what's on your mind - need clarification on any of the things 
 **Paper Plane Activity**
 We are going to make paper planes and then see how well they fly.
 
-We are going to break into 4 groups:
+We are going to break into 5 groups:
 
 - Group 1: Instructions not included – I know how to make a paper plane already
 - Group 2: Notes -  Watch the video multiple times, pausing and taking notes – I’m confident I can make a good plane
@@ -296,14 +322,94 @@ While we watch this video I want you to keep in mind the idea of change - what v
 
 1) How fast did he run? Can you calculate it?
 <div class="writein tall"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Speed is distance over time.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+About 10.3 m/s
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+\frac{100 \text{ m}}{9.69 \text{ s}} \approx 10.3 \; \frac{\text{m}}{\text{s}}
+\]
+
+That's his **average** speed over the whole race. He started from zero, so he must have been going faster than that somewhere.
+
+</details>
+
+</details>
+
+</details>
+
 2) What was the fastest he ran? OR what was his top speed (velocity)?
 When do you think this happened?
 <div class="writein tall"></div>
-3)The time it took him to get to 10m markers was measured, and the plot is below. What does this tell us about how fast he ran?
 
-![Figure: Distance vs Time](images/Bolt2.png){fig.alt="Position versus time graph for a 100 meter race, showing distance increasing from 0 to 100 meters over about 10 seconds. The graph is divided into segments with changing slopes, indicating changes in speed. Early segments are steeper at first, with one labeled about 1.83 seconds, while a middle segment is labeled about 0.82 seconds, showing faster movement later in the race." style="width:500px; margin:10px;"}
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+He was standing still at the start, and he averaged 10.3 m/s. What does that tell you about the rest of the race?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A bit over 12 m/s, somewhere past the halfway mark
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+One number for the whole race can't tell us. We need to know where he was at lots of different times. Once you have the 10 m split times (they're in the next graph), you can work out the average speed over each 10 m. One of the splits in the middle of the race took 0.82 s:
+\[
+\frac{10 \text{ m}}{0.82 \text{ s}} \approx 12.2 \; \frac{\text{m}}{\text{s}}
+\]
+
+That's still an average, but it's over a much smaller distance, so it's much closer to his top speed.
+
+</details>
+
+</details>
+
+</details>
+
+3) The time it took him to get to 10m markers was measured, and the plot is below. What does this tell us about how fast he ran?
+
+![Figure: Distance vs Time](images/Bolt2.png){fig.alt="Position versus time graph for a 100 meter race, showing distance increasing from 0 to 100 meters over about 10 seconds. The graph is divided into segments with changing slopes, indicating changes in speed. The first 10 meters is the flattest segment and is labeled 1.83 seconds. A steeper segment in the middle is labeled 0.82 seconds." style="width:500px; margin:10px;"}
 <div class="writein"></div>
-4)If we fit a smooth curve to this path, instead of looking at the slope over every 10m, we can look at the **instantaneous rate of change** or the derivative at any point. 
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What does the slope mean on this graph? Compare the two labelled pieces.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+He was slowest over the first 10 m, then sped up. A steeper line means a faster runner.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The slope is distance over time, which is speed.
+
+- First 10 m: \(\frac{10}{1.83} \approx 5.5\) m/s
+- One of the middle 10 m pieces: \(\frac{10}{0.82} \approx 12.2\) m/s
+
+He was more than twice as fast in the middle of the race. Over the last few pieces the slope hardly changes, so his speed was close to constant.
+
+</details>
+
+</details>
+
+</details>
+
+4) If we fit a smooth curve to this path, instead of looking at the slope over every 10m, we can look at the **instantaneous rate of change** or the derivative at any point. 
 
 Note: The reason the curve needs to be smooth will be covered later - this is all just a preview
 
@@ -311,10 +417,37 @@ Note: The reason the curve needs to be smooth will be covered later - this is al
 <div class="writein"></div>
 5) Now if we calculate the instantaneous rate of change and plot it against time - we get the velocity vs time relationship.
 
-Using this - try to describe how is velocity (speed) varied during the race.
+Using this - try to describe how his velocity (speed) varied during the race.
 
 ![Figure: Velocity vs Time](images/Bolt4.png){fig.alt="Velocity versus time graph for a 100 meter race. The curve shows velocity increasing rapidly at the start, leveling off near a maximum speed, and then decreasing slightly toward the end of the race. An inset image shows runners sprinting on a track." style="width:500px; margin:10px;"}
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Tell it as a story: start, middle, end.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+He speeds up quickly, then more slowly, tops out at about 12 m/s at around 7.5 s, and then slows down before the line.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **0 to 3 s:** the curve is steep. He goes from zero to nearly 11 m/s.
+- **3 to 7.5 s:** he's still speeding up, just not by much.
+- **About 7.5 s:** the top of the curve. This is his fastest moment, a little over 12 m/s.
+- **After that:** he slows down. Look at the photo. He's celebrating.
+
+This is how you read a derivative. The height of this curve is the slope of the distance curve.
+
+</details>
+
+</details>
+
+</details>
+
 6) The world wondered how fast he could actually run the 100m. A year later at the world championships sensors were placed along the track to capture in high resolution his position with time.
 
 - What do you notice this time?
@@ -322,6 +455,30 @@ Using this - try to describe how is velocity (speed) varied during the race.
 
 ![Figure: Velocity vs Time high resolution](images/Bolt5.png){fig.alt="Velocity versus distance graph for a sprint. A smooth black curve shows average speed increasing quickly at the start and then leveling off near 12 meters per second. A red line oscillates around the black curve, representing instantaneous speed that fluctuates slightly above and below the average throughout the race." style="width:500px; margin:10px;"}
 <div class="writein"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Go for a jog and pay attention to your feet. When are you pushing, and when are you braking?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+He gets close to top speed by about 50 m and holds it. The red line wiggles because of his strides.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The black line is the averaged speed. It climbs quickly, gets to about 12 m/s near the middle of the race, and stays there, with only a small drop at the end. This time he didn't celebrate early.
+
+The red line is the instantaneous speed. Every time his foot lands he slows down a little, and every time he pushes off he speeds up again. So each wiggle is a stride.
+
+</details>
+
+</details>
+
+</details>
+
 :::
 
 
@@ -336,7 +493,7 @@ We just looked at how Usain Bolt's speed (rate of change of position) varied dur
 **A salmon swimming upstream** faces a similar analysis:
 
 - Its **position** along the river changes over time
-- Its **speed** (rate of change of position) varies — fast in open water, slow through rapids
+- Its **speed** (rate of change of position) varies: fast in open water, slow through rapids
 - Its **acceleration** (rate of change of speed) tells us when it's surging or struggling
 
 But there are many other rates of change in environmental systems that don't involve motion at all:
@@ -352,7 +509,32 @@ Pick one of the following environmental quantities and discuss how its **rate of
 
 <div class="writein tall"></div>
 
-**Key Takeaway:** Whether it's a sprinter on a track or carbon in the atmosphere, calculus gives us the language to describe *how fast* things change and *when* that rate itself is changing. That's the power of the derivative — and it's what this course is all about.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Pick one and draw the quantity first. Where is your graph steep? Where is it flat?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+None of them change at a constant rate. The rate is zero whenever the quantity is at its highest or lowest.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. **CO₂ over a year:** it falls through the northern summer, when plants are taking it up, and rises through the winter. The rate is zero twice, at the top (around May) and at the bottom (around September or October).
+2. **Snow depth:** the rate is positive when it's snowing and zero or negative between storms. In spring it's negative for weeks. When the snow is gone, the rate is zero again.
+3. **Lake level during snowmelt:** the rate is positive while more water comes in than goes out. When they match, the rate is zero and the lake is at its highest.
+4. **Salmon returning:** if you count the total so far, the rate is fish per day. It starts small, peaks in the middle of the run, and drops back to zero when the run is over.
+
+</details>
+
+</details>
+
+</details>
+
+You can ask how fast something is changing for a sprinter, and you can ask it for the carbon in the atmosphere. The derivative answers it for both, and that's what this course is about.
 
 :::
 

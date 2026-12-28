@@ -35,7 +35,7 @@ I'm a hydrologist by training. I've spent my career using these tools on real wa
 
 ## What Is Calculus?
 
-At its heart, calculus is the mathematics of **change** and **accumulation**. These two ideas appear in every branch of environmental science. Here are a few examples you'll encounter in this course:
+Calculus is the mathematics of **change** and **accumulation**. Both turn up in every branch of environmental science. Here are a few examples you'll see in this course:
 
 | System | The Derivative (Rate of Change) | The Integral (Accumulation) |
 |--------|--------------------------------|----------------------------|
@@ -44,7 +44,7 @@ At its heart, calculus is the mathematics of **change** and **accumulation**. Th
 | **Hydrology** | How quickly streamflow is increasing during a storm | Total volume of water that flowed past a gauge |
 | **Toxicology** | Rate at which a contaminant leaches into groundwater | Total mass of contaminant accumulated in soil |
 
-Notice the pattern: a *derivative* tells you how fast something is changing at a specific moment; an *integral* tells you how much has piled up over time. These two ideas are deeply connected—in fact, the Fundamental Theorem of Calculus says they are two sides of the same coin.
+A *derivative* tells you how fast something is changing at one moment. An *integral* tells you how much has piled up over time. They're two sides of the same coin, and the Fundamental Theorem of Calculus is what connects them. We'll get there.
 
 
 ::: promptbox
@@ -53,9 +53,38 @@ Notice the pattern: a *derivative* tells you how fast something is changing at a
 
 In a small group, discuss: where is *change* happening in this image? Try to identify at least three different processes. For each one, what might be changing, and how fast?
 
-![A river scene with water flowing between vegetated banks. Shrubs line the near bank, large trees stand in the background, and a deer drinks at the water's edge.](images/Nature.png){fig.alt="A photograph of a natural river scene. Water flows through a channel bordered by green shrubs and grasses on the near bank. Tall deciduous and coniferous trees fill the background. A deer stands at the edge of the stream, lowering its head to drink. The scene illustrates multiple environmental processes happening simultaneously—water flow, plant growth, animal behavior, and nutrient cycling."}
+![The Elwha River on the Olympic Peninsula, five years after the Glines Canyon Dam came out. This valley floor used to be the bottom of a lake. Photo: Jeff Duda, USGS (public domain).](images/Elwha_River.jpg){fig.alt="Photograph looking up a wide river valley. A pale green river splits into several channels around gravel bars, then narrows and runs between two steep, crumbling brown banks in the foreground. Bright green young trees cover the flat ground on both sides. Darker conifer forest covers the hills behind them, and a mountain with patches of snow stands in the distance under low clouds."}
 
 <div class="writein tall"></div>
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+This used to be the bottom of a lake. What has moved, what has grown, and what has worn away since then? For each one, how long would you have to stand there before you noticed a change?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+There are plenty. The water flowing past, the channels shifting, the young trees growing and the banks wearing away are a good start.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Here are a few, with units, because a rate always has units:
+
+- **Streamflow:** the volume of water passing you each second (m³/s). It could double in an hour if it rains.
+- **Tree growth:** the height of the young trees (cm per week). It's fast in spring and close to zero in winter.
+- **Water temperature:** degrees per hour. It goes up in the morning and down at night.
+- **Erosion:** the position of the bank (cm per year). You could stand there all day and not see it.
+- **Sediment:** the mass of sand and gravel the river carries (tons per day). When you take a dam out, the river starts moving what settled behind it.
+
+Notice how different the time scales are. Choosing the right one is part of the job.
+
+</details>
+
+</details>
+
+</details>
 :::
 
 ---
@@ -66,28 +95,70 @@ See if you can identify which questions are about a *rate of change* (derivative
 
 **1. A researcher measures that a lake's pH is dropping by 0.03 units per year. Is this a derivative or an integral?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-This is a **derivative** — it describes *how fast* the pH is changing at a given time (a rate of change per year).
+Look at the units. Is there a "per" in there?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A derivative
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The units are pH units *per year*. That tells you how fast the pH is changing, so it's a **derivative**.
+
+</details>
+
+</details>
 
 </details>
 
 **2. Over the past 50 years, atmospheric CO₂ has increased by about 100 ppm. Is this a derivative or an integral?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-This is an **integral** — it describes *how much total change* has accumulated over a period of time. To get this number, you would need to add up all the small year-by-year increases.
+Is it a speed, or a total?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+An integral
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+100 ppm is the *total* change over 50 years, so it's an **integral**. To get it, you'd add up all the small changes, one year at a time. If you divided by 50 you'd be back to a rate: about 2 ppm per year.
+
+</details>
+
+</details>
 
 </details>
 
 **3. A stream gauge shows that 2.4 million cubic meters of water passed a monitoring station during March. Is this a derivative or an integral?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-This is an **integral** — it describes the *total volume accumulated* over the month. The streamflow rate (cubic meters per second) at any given instant would be the derivative.
+Look at the units. Is there a "per" in there?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+An integral
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+It's a volume in cubic meters, with no "per" anywhere. It's the *total* that went past during the month, so it's an **integral**. The streamflow at any moment, in cubic meters per second, would be the derivative.
+
+</details>
+
+</details>
 
 </details>
 
@@ -95,9 +166,9 @@ This is an **integral** — it describes the *total volume accumulated* over the
 
 ## How This Book Works
 
-Each chapter is designed to support you as an active learner. Here's what you'll encounter:
+Here's what you'll find in each chapter:
 
-**Explanations with environmental context.** Key concepts are introduced with clear language, supported by graphs and real data from ecological and earth science systems. We define terms carefully and build ideas step by step.
+**Explanations with environmental context.** Each idea comes with graphs and examples from ecology and earth science. We define terms as we go and build one step at a time.
 
 **Prompt boxes** are places to pause and think. Some ask you to discuss with a partner, some ask you to sketch or write, and some pose a question to ponder before reading on. They look like this:
 
@@ -109,9 +180,9 @@ This is where you'll find a question or activity. The write-in space below is fo
 <div class="writein"></div>
 :::
 
-**Concept checks** appear throughout each chapter. These are low-stakes questions with click-to-reveal answers so you can immediately test whether a concept has clicked. If you get one wrong, that's useful feedback for you — go back and re-read the section, or bring the question to class or office hours.
+**Hints, answers and worked solutions.** Every question in this book opens in three steps. The first click gives you a hint. The next one gives you the answer, so you can check yourself. The last one shows the full working. Use them in that order! If you go straight to the solution it will all look obvious, and then the test won't. If you get one wrong, go back and re-read the section, or bring the question to class or office hours.
 
-**Worked examples** walk through environmental problems step by step, showing not just the math but the reasoning: *what* we're doing, *why*, and *what the answer means in context*. This is how you will encounter these ideas outside of this class in the environmental science fields you have chosen to study.
+**Worked examples** go through environmental problems step by step: what we're doing, why we're doing it, and what the answer means. The numbers will always be about something. That's how you'll meet these ideas once you leave this class.
 
 **Workbook chapters** are at the back of the book and follow the content of each chapter. These give you space for guided practice, with prompts, write-in areas, and additional problems to work through at your own pace.
 
@@ -119,17 +190,15 @@ This is where you'll find a question or activity. The write-in space below is fo
 
 ## Success in This Class
 
-![Conceptual illustration of interconnected natural and cognitive systems.](images/Growth Mindset.png){fig.alt="Artistic illustration of a human head in profile with a glowing brain at the center. Branching connections extend outward from the brain to various environmental elements including trees, clouds, water, and landscapes, symbolizing connections between human thinking and natural systems. Additional icons such as graphs, waves, and molecules are faintly visible in the background, suggesting links between cognition, data, and environmental processes."}
+First, **we believe in your ability to learn and grow.** Your effort matters here.
 
-First and foremost, know this: **we believe in your ability to learn and grow.** You bring unique strengths and perspectives, and your effort matters here.
+You're going to make mistakes, and that's a good thing. When you get something wrong, you find out exactly where your thinking needs work. Being stuck doesn't mean you don't belong here. It's usually when the learning starts. Productive struggle is what we aim for, and you should be able to finish most of the questions in this book in under 10 minutes. If you find yourself stuck after 10 minutes, bring the question to class or office hours. You've done the productive part of the struggle and we can help you get through the sticking point.
 
-Mistakes are not a setback—they are the very heart of learning. When you get something wrong, you uncover where your thinking needs refinement, and that creates the space for real growth. Struggle is not a sign you don't belong; it's proof that your brain is building new connections and its when learning begins. Productive struggle is what we aim for, the majority of these questions in this book should be able to be completed in under 10 minutes. If you find yourself stuck after 10 minutes, bring the question to class or an office hours - you've done the productive part of the struggle and we can help you get through the sticking point.
+Learning calculus takes a few goes, just like science does. Sometimes (and more often than you think), restarting a problem on a clean page makes it easier to find an error than combing through your working searching for a flipped sign. Chances are you don't make the same mistake twice.
 
-Just like in science, learning calculus is about **iteration**—trying, testing, revising, and improving. Sometimes (and more often than you think), restarting a problem on a clean page makes it easier to find an error that combing through your working searching for a flipped sign. Chances are you don't make the same mistake twice. That process is what makes your understanding deeper and more durable.
+Tests are a snapshot of what you could do on one day. They're not a judgment about your intelligence or your worth. You'll have chances to revisit concepts and show what you've learned since. You don't need a perfect score on the first try.
 
-Assessments in this class are snapshots of your thinking at a particular moment in time. They are not a final judgments about your intelligence, your worth, or your potential. You will have chances to revisit concepts, refine your understanding, and demonstrate what you've learned. Growth comes from re-engaging with the material, not from getting a perfect score on the first try.
-
-So give yourself permission to be imperfect. Keep engaging, reflecting, and asking questions. We'll be here to support you every step of the way.
+So keep going, and keep asking questions. We'll be here to help.
 
 ---
 
@@ -143,7 +212,7 @@ By the end of this course, you will be able to:
 - **Read and create graphs** that communicate environmental trends with mathematical precision  
 - **Set up and solve applied problems** using real data from the environmental sciences  
 
-But even more important than any specific skill, you'll leave this course with a stronger belief in your ability to *learn mathematics*—and the confidence to use math as a tool to explore, protect, and better understand the natural world around you.
+I also hope you leave with more confidence in your ability to *learn mathematics*, and that you use it.
 
 ---
 
@@ -151,11 +220,11 @@ But even more important than any specific skill, you'll leave this course with a
 
 I started writing this textbook to create a calculus resource that speaks directly to your interests as environmental scientists. My goal is to make calculus feel relevant, supportive, and connected to the systems you care about.
 
-That said, this is very much a **work in progress**. This draft will have typos, rough edges, and the occasional mistake. But here's the good news: it's also **free**.
+This is very much a **work in progress**. It will have typos, rough edges, and the occasional mistake. But here's the good news: it's also **free**.
 
-If you come across an error—big or small—please let me know so I can fix it for you and for future students. Your feedback is not just welcome, it's essential to making this a better resource.
+If you find an error, big or small, please let me know so I can fix it for you and for future students.
 
-Thanks for your patience, your sharp eyes, and your willingness to learn from (and with) an evolving text. Together, we'll keep improving it. 
+Thanks for your patience and your sharp eyes.
 
 ## AI Transparency
 

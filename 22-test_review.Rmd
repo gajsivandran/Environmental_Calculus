@@ -27,143 +27,253 @@ Below are the general instructions for all tests
 
 ### 1. \(f(x)=7\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 The derivative of any constant is always \(0\).  
-Think of a flat line — its slope never changes.
+Think of a flat line. Its slope never changes.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=0\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+There's no \(x\), so nothing changes when \(x\) does.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=0\)
+</details>
+
 </details>
 
 ---
 
 ### 2. \(f(x)=x^5\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the **power rule**: \((x^n)' = n x^{n-1}\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=5x^4\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Bring the 5 down, then take one off: \(5x^{5-1}\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=5x^4\)
+</details>
+
 </details>
 
 ---
 
 ### 3. \(f(x)=3x^4\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 You have a constant multiplied by a power of \(x\).  
 Apply the **constant multiple rule** with the **power rule**.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=12x^3\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(3 \cdot 4x^3 = 12x^3\)
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=12x^3\)
+</details>
+
 </details>
 
 ---
 
 ### 4. \(f(x)=5x^3-2x^2\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the **difference rule**: differentiate each term individually.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=15x^2-4x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(5 \cdot 3x^2 = 15x^2\) and \(2 \cdot 2x = 4x\). Keep the minus sign.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=15x^2-4x\)
+</details>
+
 </details>
 
 ---
 
 ### 5. \(f(x)=x^4+3x^2+5\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the **sum rule** and note that the derivative of a constant is zero.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=4x^3+6x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(x^4 \to 4x^3\), \(3x^2 \to 6x\) and \(5 \to 0\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=4x^3+6x\)
+</details>
+
 </details>
 
 ---
 
 ### 6. \(f(x)=9x^7-4x^3+2x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Each term loses one power when you apply the power rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=63x^6-12x^2+2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(9 \cdot 7x^6 = 63x^6\), \(4 \cdot 3x^2 = 12x^2\) and \(2x \to 2\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=63x^6-12x^2+2\)
+</details>
+
 </details>
 
 ---
 
 ### 7. \(f(x)=\dfrac{1}{2}x^2-3x+4\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate each term.  
-The first term is a parabola — its slope changes linearly with \(x\).
+The first term is a parabola. Its slope changes linearly with \(x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=x-3\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(\frac{1}{2} \cdot 2x = x\), \(3x \to 3\) and \(4 \to 0\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=x-3\)
+</details>
+
 </details>
 
 ---
 
 ### 8. \(f(x)=10x^3+7x-12\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate each term using the power rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=30x^2+7\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(10 \cdot 3x^2 = 30x^2\), \(7x \to 7\) and \(12 \to 0\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=30x^2+7\)
+</details>
+
 </details>
 
 ---
 
 ### 9. \(f(x)=x^6-9x^2+1\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Find \(f'(x)\) and simplify.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=6x^5-18x=6x(x^4-3)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(x^6 \to 6x^5\) and \(9x^2 \to 18x\). Both terms have a \(6x\), so you can factor it out.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=6x^5-18x=6x(x^4-3)\)
+</details>
+
 </details>
 
 ---
 
 ### 10. \(f(x)=4x^3-12x^2+9x-1\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate each term; the derivative of a cubic is a quadratic.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=12x^2-24x+9\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(4 \cdot 3x^2 = 12x^2\), \(12 \cdot 2x = 24x\), \(9x \to 9\) and \(1 \to 0\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=12x^2-24x+9\)
+</details>
+
 </details>
 
 ---
@@ -172,280 +282,500 @@ Differentiate each term; the derivative of a cubic is a quadratic.
 
 ### 1. \(f(x)=e^x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the table entry for \(e^x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=e^x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(e^x\) is its own derivative.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=e^x\)
+</details>
+
 </details>
 
 ---
 
 ### 2. \(f(x)=3e^x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate \(e^x\) from the table, then scale by the constant.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=3e^x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The 3 comes along for the ride.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=3e^x\)
+</details>
+
 </details>
 
 ---
 
 ### 3. \(f(x)=2e^{2x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(e^{g(x)}\) with \(g(x)=2x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=4e^{2x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(g(x) = 2x\), so \(g'(x) = 2\). Then \(2 \cdot 2e^{2x} = 4e^{2x}\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=4e^{2x}\)
+</details>
+
 </details>
 
 ---
 
 ### 4. \(f(x)=5e^{-x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(e^{g(x)}\) with \(g(x)=-x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=-5e^{-x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(g(x) = -x\), so \(g'(x) = -1\). Then \(5 \cdot (-1)e^{-x}\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=-5e^{-x}\)
+</details>
+
 </details>
 
 ---
 
 ### 5. \(f(x)=e^{x^2}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(e^{g(x)}\) with \(g(x)=x^2\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=2x e^{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(g'(x) = 2x\). It goes out the front, and the exponent stays as \(x^2\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=2x e^{x^2}\)
+</details>
+
 </details>
 
 ---
 
 ### 6. \(f(x)=e^{3x+1}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(e^{g(x)}\) with \(g(x)=3x+1\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=3e^{3x+1}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(g'(x) = 3\), so it's \(3 \cdot e^{3x+1}\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=3e^{3x+1}\)
+</details>
+
 </details>
 
 ---
 
 ### 7. \(f(x)=10^x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the table entry for \(a^x\) with \(a=10\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=10^x \ln(10)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(\frac{d}{dx}[a^x] = a^x\ln(a)\) with \(a = 10\). It's not \(x \cdot 10^{x-1}\). That's the Power Rule, and the \(x\) is in the exponent here.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=10^x \ln(10)\)
+</details>
+
 </details>
 
 ---
 
 ### 8. \(f(x)=2^{3x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(a^{g(x)}\) with \(a=2\), \(g(x)=3x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=3\cdot 2^{3x}\ln 2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(g'(x) = 3\) goes out the front, and you still need the \(\ln 2\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=3\cdot 2^{3x}\ln 2\)
+</details>
+
 </details>
 
 ---
 
 ### 9. \(f(x)=5^x + 7^x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Apply the table entry for each exponential term separately.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=5^x\ln(5)+7^x\ln(7)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+One term at a time, each with its own \(\ln(a)\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=5^x\ln(5)+7^x\ln(7)\)
+</details>
+
 </details>
 
 ---
 
 ### 10. \(f(x)=3^x - 2^x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the \(a^x\) identity on each term.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=3^x\ln(3)-2^x\ln(2)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+One term at a time, and keep the minus sign.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=3^x\ln(3)-2^x\ln(2)\)
+</details>
+
 </details>
 
 ---
 
 ### 11. \(f(x)=\ln(x)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the table entry for \(\ln(x)\) (domain \(x>0\)).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{1}{x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Straight from the table.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{1}{x}\)
+</details>
+
 </details>
 
 ---
 
 ### 12. \(f(x)=\ln(3x)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(\ln(g(x))\) with \(g(x)=3x\) (domain \(x>0\)).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{1}{x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(\frac{g'(x)}{g(x)} = \frac{3}{3x} = \frac{1}{x}\). The 3 cancels. You can see why if you split it: \(\ln(3x) = \ln 3 + \ln x\), and \(\ln 3\) is a constant.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{1}{x}\)
+</details>
+
 </details>
 
 ---
 
 ### 13. \(f(x)=\ln(x^2+1)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(\ln(g(x))\) with \(g(x)=x^2+1\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{2x}{x^2+1}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(g(x) = x^2 + 1\) and \(g'(x) = 2x\), so it's \(\frac{2x}{x^2+1}\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{2x}{x^2+1}\)
+</details>
+
 </details>
 
 ---
 
 ### 14. \(f(x)=\ln(\sqrt{x})\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Write \(\sqrt{x}=x^{1/2}\), then use the \(\ln(x)\) identity (domain \(x>0\)).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{1}{2x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(\ln(x^{1/2}) = \frac{1}{2}\ln(x)\), and the derivative of that is \(\frac{1}{2} \cdot \frac{1}{x}\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{1}{2x}\)
+</details>
+
 </details>
 
 ---
 
 ### 15. \(f(x)=\log_2(x)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the table entry for \(\log_a(x)\) with \(a=2\) (domain \(x>0\)).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{1}{x\ln(2)}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(\frac{d}{dx}[\log_a(x)] = \frac{1}{x\ln(a)}\) with \(a = 2\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{1}{x\ln(2)}\)
+</details>
+
 </details>
 
 ---
 
 ### 16. \(f(x)=\log_3(2x)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(\log_a(g(x))\) with \(a=3\), \(g(x)=2x\) (domain \(x>0\)).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{1}{x\ln(3)}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(\frac{g'(x)}{g(x)\ln(a)} = \frac{2}{2x\ln(3)}\), and the 2 cancels.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{1}{x\ln(3)}\)
+</details>
+
 </details>
 
 ---
 
 ### 17. \(f(x)=\ln(e^x+1)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(\ln(g(x))\) with \(g(x)=e^x+1\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{e^x}{e^x+1}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(g(x) = e^x + 1\) and \(g'(x) = e^x\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{e^x}{e^x+1}\)
+</details>
+
 </details>
 
 ---
 
 ### 18. \(f(x)=e^{\ln(x)}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 First simplify using \(e^{\ln(x)}=x\) (domain \(x>0\)).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(e\) and \(\ln\) undo each other, so \(f(x) = x\). The derivative of \(x\) is 1.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=1\)
+</details>
+
 </details>
 
 ---
 
 ### 19. \(f(x)=x e^x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate each factor using the table entries \(d(x)/dx=1\) and \(d(e^x)/dx=e^x\), then combine appropriately.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=e^x(1+x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Product Rule with \(u = x\) and \(v = e^x\): \((1)e^x + x(e^x) = e^x(1 + x)\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=e^x(1+x)\)
+</details>
+
 </details>
 
 ---
 
 ### 20. \(f(x)=\ln(x^3+x)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the identity for \(\ln(g(x))\) with \(g(x)=x^3+x\) (domain \(x>0\)).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{3x^2+1}{x^3+x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(g(x) = x^3 + x\) and \(g'(x) = 3x^2 + 1\). Put one over the other.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{3x^2+1}{x^3+x}\)
+</details>
+
 </details>
 
 ---
@@ -455,140 +785,253 @@ Use the identity for \(\ln(g(x))\) with \(g(x)=x^3+x\) (domain \(x>0\)).
 
 ### 1. \(f(x)=\sin x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use \((\sin x)'=\cos x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\cos x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Straight from the table. Check it at \(x = 0\): sine is going up at its steepest there, and \(\cos(0) = 1\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\cos x\)
+</details>
+
 </details>
 
 ---
 
 ### 2. \(f(x)=\cos x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 \((\cos x)'=-\sin x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=-\sin x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Straight from the table. Cosine starts at its peak and goes down, so the slope is negative just after 0.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=-\sin x\)
+</details>
+
 </details>
 
 ---
 
 ### 3. \(f(x)=2\sin x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Multiply the derivative of \(\sin x\) by 2.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=2\cos x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The 2 comes along for the ride: \(2 \cdot \cos x\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=2\cos x\)
+</details>
+
 </details>
 
 ---
 
 ### 4. \(f(x)=5\cos x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 \((\cos x)'=-\sin x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=-5\sin x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(5 \cdot (-\sin x)\)
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=-5\sin x\)
+</details>
+
 </details>
 
 ---
 
 ### 5. \(f(x)=\sin x+\cos x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate each term separately.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\cos x-\sin x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(\sin x \to \cos x\) and \(\cos x \to -\sin x\). Add them.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\cos x-\sin x\)
+</details>
+
 </details>
 
 ---
 
 ### 6. \(f(x)=3\sin x-4\cos x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use constant multiple and sum/difference rules.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=3\cos x+4\sin x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(3\cos x - 4(-\sin x)\). Two minus signs make a plus.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=3\cos x+4\sin x\)
+</details>
+
 </details>
 
 ---
 
 ### 7. \(f(x)=\tan x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 \((\tan x)'=\sec^2 x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\sec^2 x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Straight from the table. You can get it from the Quotient Rule on \(\frac{\sin x}{\cos x}\):
+\[
+\frac{\cos x \cdot \cos x - \sin x(-\sin x)}{\cos^2 x} = \frac{1}{\cos^2 x} = \sec^2 x
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\sec^2 x\)
+</details>
+
 </details>
 
 ---
 
 ### 8. \(f(x)=\sec x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 \((\sec x)'=\sec x\tan x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\sec x\tan x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Straight from the table. Or write it as \((\cos x)^{-1}\) and use the Chain Rule: \(-(\cos x)^{-2}(-\sin x) = \frac{\sin x}{\cos^2 x} = \sec x\tan x\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\sec x\tan x\)
+</details>
+
 </details>
 
 ---
 
 ### 9. \(f(x)=\cot x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 \((\cot x)'=-\csc^2 x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=-\csc^2 x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Straight from the table. The derivatives of the three "co" functions all have a minus sign.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=-\csc^2 x\)
+</details>
+
 </details>
 
 ---
 
 ### 10. \(f(x)=\csc x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 \((\csc x)'=-\csc x\cot x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=-\csc x\cot x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Straight from the table. It's another "co" function, so there's a minus sign.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=-\csc x\cot x\)
+</details>
+
 </details>
 
 ---
@@ -597,140 +1040,280 @@ Use constant multiple and sum/difference rules.
 
 ### 1. \(f(x)=x\sin x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the product rule: \((uv)' = u'v + uv'\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\sin x + x\cos x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x\), \(u' = 1\), \(v = \sin x\), \(v' = \cos x\):
+\[
+f'(x) = (1)(\sin x) + (x)(\cos x)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\sin x + x\cos x\)
+</details>
+
 </details>
 
 ---
 
 ### 2. \(f(x)=x\cos x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 \((\cos x)'=-\sin x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\cos x - x\sin x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x\), \(u' = 1\), \(v = \cos x\), \(v' = -\sin x\):
+\[
+f'(x) = (1)(\cos x) + (x)(-\sin x)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\cos x - x\sin x\)
+</details>
+
 </details>
 
 ---
 
 ### 3. \(f(x)=x^2 e^x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Apply product rule: \(u=x^2, v=e^x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=2x e^x + x^2 e^x = e^x(x^2 + 2x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x^2\), \(u' = 2x\), \(v = e^x\), \(v' = e^x\):
+\[
+f'(x) = (2x)(e^x) + (x^2)(e^x)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=2x e^x + x^2 e^x = e^x(x^2 + 2x)\)
+</details>
+
 </details>
 
 ---
 
 ### 4. \(f(x)=x^3\ln x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the product rule and derivative of \(\ln x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=3x^2\ln x + x^2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x^3\), \(u' = 3x^2\), \(v = \ln x\), \(v' = \frac{1}{x}\):
+\[
+f'(x) = (3x^2)(\ln x) + (x^3)\left(\frac{1}{x}\right) = 3x^2\ln x + x^2
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=3x^2\ln x + x^2\)
+</details>
+
 </details>
 
 ---
 
 ### 5. \(f(x)=(x^2+1)\sin x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate both terms using product rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=2x\sin x + (x^2+1)\cos x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x^2 + 1\), \(u' = 2x\), \(v = \sin x\), \(v' = \cos x\):
+\[
+f'(x) = (2x)(\sin x) + (x^2+1)(\cos x)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=2x\sin x + (x^2+1)\cos x\)
+</details>
+
 </details>
 
 ---
 
 ### 6. \(f(x)=x e^{2x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Product rule with \(v' = 2e^{2x}\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=e^{2x}(1+2x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x\), \(u' = 1\), \(v = e^{2x}\), \(v' = 2e^{2x}\):
+\[
+f'(x) = (1)(e^{2x}) + (x)(2e^{2x}) = e^{2x}(1 + 2x)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=e^{2x}(1+2x)\)
+</details>
+
 </details>
 
 ---
 
 ### 7. \(f(x)=x^2\cos x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Product rule: \(u=x^2, v=\cos x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=2x\cos x - x^2\sin x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x^2\), \(u' = 2x\), \(v = \cos x\), \(v' = -\sin x\):
+\[
+f'(x) = (2x)(\cos x) + (x^2)(-\sin x)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=2x\cos x - x^2\sin x\)
+</details>
+
 </details>
 
 ---
 
 ### 8. \(f(x)=(3x-2)(x^2+4)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use product rule or expand first.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=9x^2-4x+12\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = 3x - 2\), \(u' = 3\), \(v = x^2 + 4\), \(v' = 2x\):
+\[
+f'(x) = 3(x^2+4) + (3x-2)(2x) = 3x^2 + 12 + 6x^2 - 4x = 9x^2 - 4x + 12
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=9x^2-4x+12\)
+</details>
+
 </details>
 
 ---
 
 ### 9. \(f(x)=(x+1)e^x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use product rule and factor \(e^x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=e^x(x+2)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x + 1\), \(u' = 1\), \(v = e^x\), \(v' = e^x\):
+\[
+f'(x) = (1)(e^x) + (x+1)(e^x) = e^x(x + 2)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=e^x(x+2)\)
+</details>
+
 </details>
 
 ---
 
 ### 10. \(f(x)=(2x-5)\tan x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use product rule: \(u=2x-5, v=\tan x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=2\tan x + (2x-5)\sec^2 x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = 2x - 5\), \(u' = 2\), \(v = \tan x\), \(v' = \sec^2 x\):
+\[
+f'(x) = (2)(\tan x) + (2x-5)(\sec^2 x)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=2\tan x + (2x-5)\sec^2 x\)
+</details>
+
 </details>
 
 ---
@@ -739,140 +1322,274 @@ Use product rule: \(u=2x-5, v=\tan x\)
 
 ### 1. \(f(x)=\dfrac{1}{x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Rewrite as \(x^{-1}\) or use the quotient rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=-\dfrac{1}{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(x^{-1} \to -1x^{-2} = -\frac{1}{x^2}\)
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=-\dfrac{1}{x^2}\)
+</details>
+
 </details>
 
 ---
 
 ### 2. \(f(x)=\dfrac{x}{x^2+1}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use \((u/v)'=\dfrac{u'v-uv'}{v^2}\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{1-x^2}{(x^2+1)^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x\), \(u' = 1\), \(v = x^2 + 1\), \(v' = 2x\):
+\[
+f'(x) = \frac{(1)(x^2+1) - (x)(2x)}{(x^2+1)^2} = \frac{1 - x^2}{(x^2+1)^2}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{1-x^2}{(x^2+1)^2}\)
+</details>
+
 </details>
 
 ---
 
 ### 3. \(f(x)=\dfrac{x^2}{x+1}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Apply quotient rule and simplify.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{x^2+2x}{(x+1)^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x^2\), \(u' = 2x\), \(v = x + 1\), \(v' = 1\):
+\[
+f'(x) = \frac{(2x)(x+1) - (x^2)(1)}{(x+1)^2} = \frac{x^2 + 2x}{(x+1)^2}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{x^2+2x}{(x+1)^2}\)
+</details>
+
 </details>
 
 ---
 
 ### 4. \(f(x)=\dfrac{x^2+1}{x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Simplify after differentiating.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=1-\dfrac{1}{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Split it up first: \(\frac{x^2+1}{x} = x + x^{-1}\). The derivative is \(1 - x^{-2}\). No Quotient Rule needed.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=1-\dfrac{1}{x^2}\)
+</details>
+
 </details>
 
 ---
 
 ### 5. \(f(x)=\dfrac{\sin x}{x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use quotient rule: \(u=\sin x, v=x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{x\cos x-\sin x}{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = \sin x\), \(u' = \cos x\), \(v = x\), \(v' = 1\):
+\[
+f'(x) = \frac{(\cos x)(x) - (\sin x)(1)}{x^2}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{x\cos x-\sin x}{x^2}\)
+</details>
+
 </details>
 
 ---
 
 ### 6. \(f(x)=\dfrac{x}{\sin x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate and simplify.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{\sin x - x\cos x}{\sin^2 x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x\), \(u' = 1\), \(v = \sin x\), \(v' = \cos x\):
+\[
+f'(x) = \frac{(1)(\sin x) - (x)(\cos x)}{\sin^2 x}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{\sin x - x\cos x}{\sin^2 x}\)
+</details>
+
 </details>
 
 ---
 
 ### 7. \(f(x)=\dfrac{e^x}{x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Combine exponential and quotient rules.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{e^x(x-1)}{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = e^x\), \(u' = e^x\), \(v = x\), \(v' = 1\):
+\[
+f'(x) = \frac{(e^x)(x) - (e^x)(1)}{x^2} = \frac{e^x(x-1)}{x^2}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{e^x(x-1)}{x^2}\)
+</details>
+
 </details>
 
 ---
 
 ### 8. \(f(x)=\dfrac{\ln x}{x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use quotient rule: \(u=\ln x, v=x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{1-\ln x}{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = \ln x\), \(u' = \frac{1}{x}\), \(v = x\), \(v' = 1\):
+\[
+f'(x) = \frac{\left(\frac{1}{x}\right)(x) - (\ln x)(1)}{x^2} = \frac{1 - \ln x}{x^2}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{1-\ln x}{x^2}\)
+</details>
+
 </details>
 
 ---
 
 ### 9. \(f(x)=\dfrac{x^2}{e^x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate numerator and denominator.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{2x-x^2}{e^x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = x^2\), \(u' = 2x\), \(v = e^x\), \(v' = e^x\):
+\[
+f'(x) = \frac{(2x)(e^x) - (x^2)(e^x)}{e^{2x}} = \frac{2x - x^2}{e^x}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{2x-x^2}{e^x}\)
+</details>
+
 </details>
 
 ---
 
 ### 10. \(f(x)=\dfrac{\tan x}{x^2}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use quotient rule and simplify.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{x\sec^2 x - 2\tan x}{x^3}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(u = \tan x\), \(u' = \sec^2 x\), \(v = x^2\), \(v' = 2x\):
+\[
+f'(x) = \frac{(\sec^2 x)(x^2) - (\tan x)(2x)}{x^4} = \frac{x\sec^2 x - 2\tan x}{x^3}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{x\sec^2 x - 2\tan x}{x^3}\)
+</details>
+
 </details>
 
 ---
@@ -881,140 +1598,253 @@ Use quotient rule and simplify.
 
 ### 1. \(f(x)=\sin(2x)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Outer: \(\sin(u)\), Inner: \(u=2x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=2\cos(2x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Outside: \(\cos(2x)\). Inside: 2. Multiply them.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=2\cos(2x)\)
+</details>
+
 </details>
 
 ---
 
 ### 2. \(f(x)=\cos(3x)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Outer: \(\cos(u)\), Inner: \(u=3x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=-3\sin(3x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Outside: \(-\sin(3x)\). Inside: 3. Multiply them.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=-3\sin(3x)\)
+</details>
+
 </details>
 
 ---
 
 ### 3. \(f(x)=e^{5x}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use \( (e^{g(x)})' = g'(x)e^{g(x)} \)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=5e^{5x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The exponent stays, and its derivative, 5, goes out the front.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=5e^{5x}\)
+</details>
+
 </details>
 
 ---
 
 ### 4. \(f(x)=\ln(4x+1)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use chain rule for \(\ln(g(x))\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{4}{4x+1}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+One over the inside, times the derivative of the inside: \(\frac{1}{4x+1} \cdot 4\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{4}{4x+1}\)
+</details>
+
 </details>
 
 ---
 
 ### 5. \(f(x)=\sqrt{3x+2}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 \(\sqrt{3x+2}=(3x+2)^{1/2}\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\dfrac{3}{2\sqrt{3x+2}}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Outside: \(\frac{1}{2}(3x+2)^{-1/2}\). Inside: 3. Multiply them:
+\[
+f'(x) = \frac{3}{2}(3x+2)^{-1/2} = \frac{3}{2\sqrt{3x+2}}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=\dfrac{3}{2\sqrt{3x+2}}\)
+</details>
+
 </details>
 
 ---
 
 ### 6. \(f(x)=(2x+1)^5\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use \((g(x))^n)'=n(g(x))^{n-1}g'(x)\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=10(2x+1)^4\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Outside: \(5(2x+1)^4\). Inside: 2. Multiply them.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=10(2x+1)^4\)
+</details>
+
 </details>
 
 ---
 
 ### 7. \(f(x)=\tan(4x)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Outer: \(\tan(u)\), Inner: \(u=4x\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=4\sec^2(4x)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Outside: \(\sec^2(4x)\). Inside: 4. Multiply them.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=4\sec^2(4x)\)
+</details>
+
 </details>
 
 ---
 
 ### 8. \(f(x)=\sin(x^2)\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Outer: \(\sin(u)\), Inner: \(u=x^2\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=2x\cos(x^2)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Outside: \(\cos(x^2)\). Inside: \(2x\). Multiply them.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=2x\cos(x^2)\)
+</details>
+
 </details>
 
 ---
 
 ### 9. \(f(x)=e^{x^2+1}\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate exponent using chain rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=2x e^{x^2+1}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The exponent stays, and its derivative, \(2x\), goes out the front.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=2x e^{x^2+1}\)
+</details>
+
 </details>
 
 ---
 
 ### 10. \(f(x)=\cos(\sqrt{x})\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Outer: \(\cos(u)\); Inner: \(u=\sqrt{x}\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=-\dfrac{\sin(\sqrt{x})}{2\sqrt{x}}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Outside: \(-\sin(\sqrt{x})\). Inside: \(\frac{1}{2\sqrt{x}}\). Multiply them.
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(f'(x)=-\dfrac{\sin(\sqrt{x})}{2\sqrt{x}}\)
+</details>
+
 </details>
 
 ---
@@ -1023,171 +1853,318 @@ Outer: \(\cos(u)\); Inner: \(u=\sqrt{x}\)
 
 ### 1. \(x^2 + y^2 = 25\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate both sides with respect to \(x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx} = -\dfrac{x}{y}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(2x + 2y\frac{dy}{dx} = 0\), so \(2y\frac{dy}{dx} = -2x\). Divide by \(2y\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx} = -\dfrac{x}{y}\)
+</details>
+
 </details>
 
 ---
 
 ### 2. \(x^3 + y^3 = 9xy\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use the product rule on \(9xy\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx} = \dfrac{9y - 3x^2}{3y^2 - 9x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Differentiate both sides:
+\[
+3x^2 + 3y^2\frac{dy}{dx} = 9y + 9x\frac{dy}{dx}
+\]
+Collect the \(\frac{dy}{dx}\) terms:
+\[
+(3y^2 - 9x)\frac{dy}{dx} = 9y - 3x^2
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx} = \dfrac{9y - 3x^2}{3y^2 - 9x}\)
+</details>
+
 </details>
 
 ---
 
 ### 3. \(x^2y + xy^2 = 6\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Apply product rule to both terms.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx} = -\dfrac{2xy + y^2}{x^2 + 2xy}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Differentiate both sides:
+\[
+2xy + x^2\frac{dy}{dx} + y^2 + 2xy\frac{dy}{dx} = 0
+\]
+Collect the \(\frac{dy}{dx}\) terms:
+\[
+(x^2 + 2xy)\frac{dy}{dx} = -(2xy + y^2)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx} = -\dfrac{2xy + y^2}{x^2 + 2xy}\)
+</details>
+
 </details>
 
 ---
 
 ### 4. \(\sin y = x^2 + y\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate \(\sin y\) using chain rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx} = \dfrac{2x}{\cos y - 1}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(\cos y\frac{dy}{dx} = 2x + \frac{dy}{dx}\), so \((\cos y - 1)\frac{dy}{dx} = 2x\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx} = \dfrac{2x}{\cos y - 1}\)
+</details>
+
 </details>
 
 ---
 
 ### 5. \(e^y = x^2y + 3\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate each term, use product rule for \(x^2y\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx} = \dfrac{2xy}{e^y - x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Differentiate both sides:
+\[
+e^y\frac{dy}{dx} = 2xy + x^2\frac{dy}{dx}
+\]
+Collect the \(\frac{dy}{dx}\) terms:
+\[
+(e^y - x^2)\frac{dy}{dx} = 2xy
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx} = \dfrac{2xy}{e^y - x^2}\)
+</details>
+
 </details>
 
 ---
 
 ### 6. \(\tan y = x\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate \(\tan y\) with chain rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx}=\cos^2 y\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(\sec^2 y\frac{dy}{dx} = 1\), so \(\frac{dy}{dx} = \frac{1}{\sec^2 y} = \cos^2 y\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx}=\cos^2 y\)
+</details>
+
 </details>
 
 ---
 
 ### 7. \(x^2 + xy + y^2 = 7\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Use product rule on \(xy\) and chain rule on \(y^2\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx} = -\dfrac{2x + y}{x + 2y}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Differentiate both sides:
+\[
+2x + y + x\frac{dy}{dx} + 2y\frac{dy}{dx} = 0
+\]
+Collect the \(\frac{dy}{dx}\) terms:
+\[
+(x + 2y)\frac{dy}{dx} = -(2x + y)
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx} = -\dfrac{2x + y}{x + 2y}\)
+</details>
+
 </details>
 
 ---
 
 ### 8. \(x^2 = \sin y\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Differentiate both sides.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx}=\dfrac{2x}{\cos y}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(2x = \cos y\frac{dy}{dx}\). Divide by \(\cos y\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx}=\dfrac{2x}{\cos y}\)
+</details>
+
 </details>
 
 ---
 
 ### 9. \(x^2y^2 = 16\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Product rule: \(u=x^2, v=y^2\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx} = -\dfrac{y}{x}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(2xy^2 + 2x^2y\frac{dy}{dx} = 0\), so:
+\[
+\frac{dy}{dx} = -\frac{2xy^2}{2x^2y} = -\frac{y}{x}
+\]
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx} = -\dfrac{y}{x}\)
+</details>
+
 </details>
 
 ---
 
 ### 10. \(x^2 + \cos y = 4\){-}
 
-<details>
-<summary><strong>Math Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
 Derivative of \(\cos y\) is \(-\sin y\dfrac{dy}{dx}\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\dfrac{dy}{dx} = \dfrac{2x}{\sin y}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(2x - \sin y\frac{dy}{dx} = 0\), so \(\sin y\frac{dy}{dx} = 2x\).
+
 </details>
 
-<details>
-<summary><strong>Solution</strong></summary>
-\(\dfrac{dy}{dx} = \dfrac{2x}{\sin y}\)
+</details>
+
 </details>
 
 
 
 ## Test 2 — Practice Test I {-}
 
-**How it works.** Each problem has a locked, step-by-step solution.  
-To unlock, translate the given **Australian slang** into **US English**.  
-Type the translation as **lowercase** with **no spaces/punctuation**.  
-*(Example: “gas station” → `gasstation`)*
+**How it works.** Each problem has a hint, then the answer, then the worked solution. Have a proper go before you open them.
 
-NOTE: The actual test will **NOT** include follow-ups — they are for review.
+NOTE: The actual test will **NOT** include follow-ups. They are for review.
 
 **SOLUTIONS: may have errors - please reach out if something doesn't seem right**
 
 ---
 
-### 🔒 Q1 {-}
+### Q1 {-}
 
-**Problem.** Find \(f'(x)\) for \(F(x)=4x^3-5x^2+6x-2\).
+**Problem.** Find \(F'(x)\) for \(F(x)=4x^3-5x^2+6x-2\).
 
 **Follow-up.** At what \(x\)-value is the slope zero? What does that tell you about the graph?
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>arvo</em> → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q1" hidden markdown="1" style="margin-top:0.75rem;">
+One term at a time. For the follow-up, check \(b^2 - 4ac\).
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — Differentiate each term separately
+\(F'(x) = 12x^2 - 10x + 6\). The slope is never zero, so the function is always increasing.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q1" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: Differentiate each term separately**
+
 \[
 \frac{d}{dx}(4x^3)=4\cdot3x^{3-1}=12x^2
 \]
@@ -1201,7 +2178,8 @@ NOTE: The actual test will **NOT** include follow-ups — they are for review.
 \frac{d}{dx}(-2)=0
 \]
 
-#### Step 2 — Combine results
+**Step 2: Combine results**
+
 \[
 F'(x)=12x^2-10x+6
 \]
@@ -1209,7 +2187,8 @@ F'(x)=12x^2-10x+6
 \boxed{F'(x)=12x^2-10x+6.}
 \]
 
-#### Step 3 — Analyze slope = 0
+**Step 3: Analyze slope = 0**
+
 \[
 12x^2-10x+6=0
 \]
@@ -1217,44 +2196,50 @@ Discriminant \(=100-288=-188<0\) → no real roots → slope never zero → func
 
 ---
 
-#### Common Trip-ups ⚠️{-}
+**Common trip-ups ⚠️**
+
 - Forgetting that constants differentiate to **0**.  
 - Losing the negative sign in \(-5x^2\).  
 - Skipping the exponent reduction step in the power rule.  
 
 </div>
 
-<form onsubmit="unlock_q1(); return false;" id="gate_q1">
-  <input type="password" id="pwd_q1" placeholder="password = translation of 'arvo'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q1"></span>
-</form>
+</details>
 
-<script>
-function unlock_q1(){var i=document.getElementById('pwd_q1'),m=document.getElementById('msg_q1'),s=document.getElementById('sol_q1');if(i.value.trim()==='afternoon'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent='Nope—think time of day.';i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
 
-### 🔒 Q2 {-}
+### Q2 {-}
 
 **Problem.** Differentiate \(F(x)=\dfrac{4e^{3x}}{x^2}=4e^{3x}x^{-2}\).
 
 **Follow-up.** As \(x\) increases, does exponential growth or division by \(x^2\) dominate the slope?
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>sunnies</em> → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q2" hidden markdown="1" style="margin-top:0.75rem;">
+It's already written as a product for you. You need the Chain Rule for \(e^{3x}\).
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — Recognize structure
+\(F'(x) = \frac{4e^{3x}(3x-2)}{x^3}\). The exponential wins.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q2" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: Recognize structure**
+
 Product of \(f(x)=4e^{3x}\) and \(g(x)=x^{-2}\).  
 Apply product rule: \(F'(x)=f'(x)g(x)+f(x)g'(x)\).
 
-#### Step 2 — Differentiate each component
+**Step 2: Differentiate each component**
+
 \[
 f'(x)=4\cdot3e^{3x}=12e^{3x}
 \]
@@ -1262,7 +2247,8 @@ f'(x)=4\cdot3e^{3x}=12e^{3x}
 g'(x)=-2x^{-3}
 \]
 
-#### Step 3 — Substitute and simplify
+**Step 3: Substitute and simplify**
+
 \[
 F'(x)=12e^{3x}x^{-2}+4e^{3x}(-2x^{-3})
 \]
@@ -1273,43 +2259,51 @@ F'(x)=12e^{3x}x^{-2}+4e^{3x}(-2x^{-3})
 \boxed{F'(x)=\dfrac{4e^{3x}(3x-2)}{x^3}.}
 \]
 
-#### Step 4 — Interpretation
+**Step 4: Interpretation**
+
 As \(x\to\infty\), exponential dominates → slope grows rapidly.
 
 ---
 
-#### Common Trip-ups ⚠️{-}
+**Common trip-ups ⚠️**
+
 - Missing the **3** from the chain rule in \(e^{3x}\).  
 - Incorrect sign when differentiating \(x^{-2}\).  
 - Forgetting to simplify exponents properly.  
 
 </div>
 
-<form onsubmit="unlock_q2(); return false;" id="gate_q2">
-  <input type="password" id="pwd_q2" placeholder="password = translation of 'sunnies'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q2"></span>
-</form>
+</details>
 
-<script>
-function unlock_q2(){var i=document.getElementById('pwd_q2'),m=document.getElementById('msg_q2'),s=document.getElementById('sol_q2');if(i.value.trim()==='sunglasses'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent='Think eye protection.';i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
 
-### 🔒 Q3 {-}
+### Q3 {-}
 
 **Problem.** Find \(F'(x)\) for \(F(x)=e^x + x e^2 + 4e\).
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>mozzie</em> → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q3" hidden markdown="1" style="margin-top:0.75rem;">
+Which of these are constants? Look for the \(x\).
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — Differentiate each term
+\[
+F'(x)=e^x+e^2
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q3" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: Differentiate each term**
+
 \[
 \frac{d}{dx}(e^x)=e^x
 \]
@@ -1320,49 +2314,58 @@ function unlock_q2(){var i=document.getElementById('pwd_q2'),m=document.getEleme
 \frac{d}{dx}(4e)=0
 \]
 
-#### Step 2 — Combine
+**Step 2: Combine**
+
 \[
 \boxed{F'(x)=e^x+e^2.}
 \]
 
 ---
 
-#### Common Trip-ups ⚠️{-}
-- Treating \(e^2\) as a variable — it’s a constant.  
+**Common trip-ups ⚠️**
+
+- Treating \(e^2\) as a variable. It’s a constant.  
 - Forgetting constants vanish when differentiated.  
 - Combining unrelated terms instead of keeping \(e^x\) separate.  
 
 </div>
 
-<form onsubmit="unlock_q3(); return false;" id="gate_q3">
-  <input type="password" id="pwd_q3" placeholder="password = translation of 'mozzie'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q3"></span>
-</form>
+</details>
 
-<script>
-function unlock_q3(){var i=document.getElementById('pwd_q3'),m=document.getElementById('msg_q3'),s=document.getElementById('sol_q3');if(i.value.trim()==='mosquito'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent='Think summer bug.';i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
 
-### 🔒 Q4 {-}
+### Q4 {-}
 
 **Problem.** Find \(F'(x)\) for \(F(x)=x^2 e^{x^3}\).
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>servo</em> → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q4" hidden markdown="1" style="margin-top:0.75rem;">
+Product Rule, with the Chain Rule for \(e^{x^3}\).
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — Identify rules
+\[
+F'(x)=e^{x^3}(2x+3x^4)
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q4" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: Identify rules**
+
 Combination of **product** and **chain** rules.  
 \(f(x)=x^2,\ g(x)=e^{x^3}\)
 
-#### Step 2 — Differentiate each
+**Step 2: Differentiate each**
+
 \[
 f'(x)=2x
 \]
@@ -1370,7 +2373,8 @@ f'(x)=2x
 g'(x)=e^{x^3}\cdot3x^2
 \]
 
-#### Step 3 — Combine
+**Step 3: Combine**
+
 \[
 F'(x)=f'(x)g(x)+f(x)g'(x)=2x e^{x^3}+x^2(e^{x^3}\cdot3x^2)
 \]
@@ -1383,49 +2387,58 @@ F'(x)=f'(x)g(x)+f(x)g'(x)=2x e^{x^3}+x^2(e^{x^3}\cdot3x^2)
 
 ---
 
-#### Common Trip-ups ⚠️{-}
+**Common trip-ups ⚠️**
+
 - Forgetting to multiply by the inner derivative \(3x^2\).  
 - Factoring incorrectly after applying the product rule.  
 - Forgetting both rules apply simultaneously.  
 
 </div>
 
-<form onsubmit="unlock_q4(); return false;" id="gate_q4">
-  <input type="password" id="pwd_q4" placeholder="password = translation of 'servo'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q4"></span>
-</form>
+</details>
 
-<script>
-function unlock_q4(){var i=document.getElementById('pwd_q4'),m=document.getElementById('msg_q4'),s=document.getElementById('sol_q4');if(i.value.trim()==='gasstation'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent='Where cars refuel.';i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
 
-### 🔒 Q5 {-}
+### Q5 {-}
 
 **Problem.** Differentiate \(F(x)=\dfrac{\ln x}{x^3}\) for \(x>0\).
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>brekkie</em> → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q5" hidden markdown="1" style="margin-top:0.75rem;">
+Quotient Rule. Low d-high minus high d-low.
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — Apply Quotient Rule
+\[
+F'(x)=\frac{1-3\ln x}{x^4}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q5" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: Apply Quotient Rule**
+
 \[
 F'(x)=\frac{f'(x)g(x)-f(x)g'(x)}{g(x)^2}
 \]
 Let \(f(x)=\ln x,\ g(x)=x^3\).
 
-#### Step 2 — Differentiate
+**Step 2: Differentiate**
+
 \[
 f'(x)=\frac{1}{x},\quad g'(x)=3x^2
 \]
 
-#### Step 3 — Substitute
+**Step 3: Substitute**
+
 \[
 F'(x)=\frac{\frac{1}{x}\cdot x^3 - (\ln x)(3x^2)}{x^6}
 =\frac{x^2 - 3x^2\ln x}{x^6}
@@ -1437,38 +2450,45 @@ F'(x)=\frac{\frac{1}{x}\cdot x^3 - (\ln x)(3x^2)}{x^6}
 
 ---
 
-#### Common Trip-ups ⚠️{-}
+**Common trip-ups ⚠️**
+
 - Forgetting the denominator squared in the quotient rule.  
 - Dropping the minus sign in \(f'g - fg'\).  
 - Forgetting to simplify the powers of \(x\).  
 
 </div>
 
-<form onsubmit="unlock_q5(); return false;" id="gate_q5">
-  <input type="password" id="pwd_q5" placeholder="password = translation of 'brekkie'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q5"></span>
-</form>
+</details>
 
-<script>
-function unlock_q5(){var i=document.getElementById('pwd_q5'),m=document.getElementById('msg_q5'),s=document.getElementById('sol_q5');if(i.value.trim()==='breakfast'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent='Morning meal!';i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
 
-### 🔒 Q6 {-}
+### Q6 {-}
 
 **Problem.** Find \(F'(x)\) for \(F(x)=\ln(2x+5)\).
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>thongs</em> (footwear) → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q6" hidden markdown="1" style="margin-top:0.75rem;">
+One over the inside, times the derivative of the inside.
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — Chain Rule
+\[
+F'(x)=\frac{2}{2x+5}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q6" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: Chain Rule**
+
 Outer = log, inner = \(2x+5\):
 \[
 F'(x)=\frac{1}{2x+5}\cdot2
@@ -1479,38 +2499,45 @@ F'(x)=\frac{1}{2x+5}\cdot2
 
 ---
 
-#### Common Trip-ups ⚠️{-}
+**Common trip-ups ⚠️**
+
 - Forgetting the inner derivative (the “×2”).  
 - Misplacing denominator parentheses.  
 - Thinking derivative of ln is 1/x no matter the inside.  
 
 </div>
 
-<form onsubmit="unlock_q6(); return false;" id="gate_q6">
-  <input type="password" id="pwd_q6" placeholder="password = translation of 'thongs'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q6"></span>
-</form>
+</details>
 
-<script>
-function unlock_q6(){var i=document.getElementById('pwd_q6'),m=document.getElementById('msg_q6'),s=document.getElementById('sol_q6');if(i.value.trim()==='flipflops'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent='Beach footwear.';i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
 
-### 🔒 Q7 {-}
+### Q7 {-}
 
 **Problem.** Differentiate \(F(x)=e^{x^2}\sin x\).
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>ute</em> → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q7" hidden markdown="1" style="margin-top:0.75rem;">
+Two things multiplied, and one of them has a chain inside it.
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — Product Rule
+\[
+F'(x)=e^{x^2}(2x\sin x+\cos x)
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q7" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: Product Rule**
+
 \(f(x)=e^{x^2},\ g(x)=\sin x\)
 
 \[
@@ -1525,43 +2552,51 @@ F'(x)=f'g+fg'=e^{x^2}(2x\sin x+\cos x)
 
 ---
 
-#### Common Trip-ups ⚠️{-}
+**Common trip-ups ⚠️**
+
 - Missing inner derivative \(2x\).  
 - Forgetting both terms in product rule.  
 - Trying to multiply \(e^{x^2}\sin x\) first before differentiating.  
 
 </div>
 
-<form onsubmit="unlock_q7(); return false;" id="gate_q7">
-  <input type="password" id="pwd_q7" placeholder="password = translation of 'ute'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q7"></span>
-</form>
+</details>
 
-<script>
-function unlock_q7(){var i=document.getElementById('pwd_q7'),m=document.getElementById('msg_q7'),s=document.getElementById('sol_q7');if(i.value.trim()==='truck'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent='Small work vehicle.';i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
 
-### 🔒 Q8 {-}
+### Q8 {-}
 
 **Problem.** Find \(F''(x)\) for \(F(x)=x^2\cos x\).
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>Macca's</em> → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q8" hidden markdown="1" style="margin-top:0.75rem;">
+The two dashes mean second derivative. Do it once, then do it again.
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — First derivative
+\[
+F''(x)=2\cos x - 4x\sin x - x^2\cos x
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q8" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: First derivative**
+
 \[
 F'(x)=2x\cos x - x^2\sin x
 \]
 
-#### Step 2 — Second derivative
+**Step 2: Second derivative**
+
 Differentiate each term:
 \[
 (2x\cos x)'=2\cos x - 2x\sin x
@@ -1578,38 +2613,45 @@ F''(x)=2\cos x-2x\sin x -2x\sin x - x^2\cos x
 
 ---
 
-#### Common Trip-ups ⚠️{-}
+**Common trip-ups ⚠️**
+
 - Forgetting to apply product rule twice.  
 - Dropping the negative from \(-x^2\sin x\).  
 - Forgetting to simplify combined like terms.  
 
 </div>
 
-<form onsubmit="unlock_q8(); return false;" id="gate_q8">
-  <input type="password" id="pwd_q8" placeholder="password = translation of 'Macca's'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q8"></span>
-</form>
+</details>
 
-<script>
-function unlock_q8(){var i=document.getElementById('pwd_q8'),m=document.getElementById('msg_q8'),s=document.getElementById('sol_q8');if(i.value.trim()==='mcdonalds'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent="It's a fast-food chain.";i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
 
-### 🔒 Q9 {-}
+### Q9 {-}
 
 **Problem.** Implicitly differentiate \(x^2+y^2=9\) and solve for \(\dfrac{dy}{dx}\).
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>sanga</em> → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q9" hidden markdown="1" style="margin-top:0.75rem;">
+Each time you differentiate a \(y\), multiply by \(\frac{dy}{dx}\).
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — Differentiate both sides
+\[
+\frac{dy}{dx}=-\frac{x}{y}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q9" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: Differentiate both sides**
+
 \[
 \frac{d}{dx}(x^2+y^2)=0
 \]
@@ -1617,7 +2659,8 @@ function unlock_q8(){var i=document.getElementById('pwd_q8'),m=document.getEleme
 2x+2y\frac{dy}{dx}=0
 \]
 
-#### Step 2 — Solve for \(\dfrac{dy}{dx}\)
+**Step 2: Solve for \(\dfrac{dy}{dx}\)**
+
 \[
 2y\frac{dy}{dx}=-2x
 \]
@@ -1627,38 +2670,45 @@ function unlock_q8(){var i=document.getElementById('pwd_q8'),m=document.getEleme
 
 ---
 
-#### Common Trip-ups ⚠️{-}
+**Common trip-ups ⚠️**
+
 - Forgetting to multiply by \(y'\) when differentiating \(y^2\).  
 - Dropping a factor of 2.  
 - Plugging in \(y=0\) before isolating \(y'\).  
 
 </div>
 
-<form onsubmit="unlock_q9(); return false;" id="gate_q9">
-  <input type="password" id="pwd_q9" placeholder="password = translation of 'sanga'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q9"></span>
-</form>
+</details>
 
-<script>
-function unlock_q9(){var i=document.getElementById('pwd_q9'),m=document.getElementById('msg_q9'),s=document.getElementById('sol_q9');if(i.value.trim()==='sandwich'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent='Two slices of bread.';i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
 
-### 🔒 Q10 {-}
+### Q10 {-}
 
 **Problem.** Implicitly differentiate \(e^y+xy=5\) and solve for \(\dfrac{dy}{dx}\).
 
-<details>
-<summary><strong>Click to Unlock Solution</strong> — Password prompt: Translate <em>brolly</em> → US English</summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<div id="sol_q10" hidden markdown="1" style="margin-top:0.75rem;">
+\(xy\) is a product.
 
-### Step-by-Step Solution{-}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-#### Step 1 — Differentiate both sides
+\[
+\frac{dy}{dx}=-\frac{y}{e^y+x}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+<div id="sol_q10" markdown="1" style="margin-top:0.75rem;">
+
+**Step 1: Differentiate both sides**
+
 \[
 \frac{d}{dx}(e^y)+\frac{d}{dx}(xy)=0
 \]
@@ -1666,7 +2716,8 @@ function unlock_q9(){var i=document.getElementById('pwd_q9'),m=document.getEleme
 e^y\frac{dy}{dx}+x\frac{dy}{dx}+y=0
 \]
 
-#### Step 2 — Factor out \(\frac{dy}{dx}\)
+**Step 2: Factor out \(\frac{dy}{dx}\)**
+
 \[
 (e^y+x)\frac{dy}{dx}=-y
 \]
@@ -1676,22 +2727,18 @@ e^y\frac{dy}{dx}+x\frac{dy}{dx}+y=0
 
 ---
 
-#### Common Trip-ups ⚠️{-}
+**Common trip-ups ⚠️**
+
 - Forgetting \(e^y\frac{dy}{dx}\) (chain rule).  
 - Incorrectly differentiating \(xy\) (needs product rule).  
 - Mixing up sign when moving \(y\) to the other side.  
 
 </div>
 
-<form onsubmit="unlock_q10(); return false;" id="gate_q10">
-  <input type="password" id="pwd_q10" placeholder="password = translation of 'brolly'">
-  <button type="submit">Unlock</button>
-  <span id="msg_q10"></span>
-</form>
+</details>
 
-<script>
-function unlock_q10(){var i=document.getElementById('pwd_q10'),m=document.getElementById('msg_q10'),s=document.getElementById('sol_q10');if(i.value.trim()==='umbrella'){s.hidden=false;i.parentNode.hidden=true;}else{m.textContent='A sign of weakness in Seattle.';i.value='';i.focus();}}
-</script>
+</details>
+
 </details>
 
 ---
@@ -1702,7 +2749,7 @@ function unlock_q10(){var i=document.getElementById('pwd_q10'),m=document.getEle
 
 **Instructions.** For each function, find \(f'(x)\) **without simplifying**.  
 Assume \(y=y(x)\) (implicit differentiation where needed).  
-Click to reveal **Step 1**, then **Step 2**, etc.
+Open the hint first. The steps are all in the worked solution.
 
 **SOLUTIONS: may have errors - please reach out if something doesn't seem right**
 
@@ -1713,8 +2760,24 @@ Click to reveal **Step 1**, then **Step 2**, etc.
 f_1(x)=\frac{(x^2+y)\,e^{xy}}{\,1+\sin x\,}
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Quotient Rule on the outside. The top is a product. And \(xy\) is a product too.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_1'(x)=
+\frac{(1+\sin x)\Big[(2x+y')e^{xy}+(x^2+y)e^{xy}(y+x\,y')\Big]
+-(x^2+y)e^{xy}\cos x}{(1+\sin x)^2}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 N(x)=(x^2+y)\,e^{xy},\qquad D(x)=1+\sin x.
@@ -1722,10 +2785,8 @@ N(x)=(x^2+y)\,e^{xy},\qquad D(x)=1+\sin x.
 \[
 f_1'(x)=\frac{D(x)\,N'(x)-N(x)\,D'(x)}{[D(x)]^2}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 N(x)=A(x)\cdot B(x),\quad A(x)=x^2+y,\; A'(x)=2x+y',\;
@@ -1734,24 +2795,25 @@ B(x)=e^{xy},\; B'(x)=e^{xy}(y+x\,y').
 \[
 N'(x)=(2x+y')\,e^{xy}+(x^2+y)\,e^{xy}(y+x\,y').
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 D(x)=1+\sin x\quad\Rightarrow\quad D'(x)=\cos x.
 \]
-</details>
 
-<details>
-<summary><strong>Step 4</strong></summary>
+**Step 4**
 
 \[
 \boxed{f_1'(x)=
 \frac{(1+\sin x)\Big[(2x+y')e^{xy}+(x^2+y)e^{xy}(y+x\,y')\Big]
 -(x^2+y)e^{xy}\cos x}{(1+\sin x)^2}}.
 \]
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -1761,8 +2823,24 @@ D(x)=1+\sin x\quad\Rightarrow\quad D'(x)=\cos x.
 f_2(x)=\ln(x+y^2)\,\sqrt{\,1+x^2\,}
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Two things multiplied. \(y^2\) gives you \(2y\,y'\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_2'(x)=
+\left[\frac{1+2y\,y'}{x+y^2}\right]\sqrt{\,1+x^2\,}
++\ln(x+y^2)\left[\frac{x}{\sqrt{\,1+x^2\,}}\right]
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 F(x)=\ln(x+y^2),\quad G(x)=\sqrt{\,1+x^2\,}.
@@ -1770,32 +2848,31 @@ F(x)=\ln(x+y^2),\quad G(x)=\sqrt{\,1+x^2\,}.
 \[
 f_2'(x)=F'(x)G(x)+F(x)G'(x).
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 F'(x)=\frac{1}{x+y^2}(1+2y\,y').
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 G'(x)=\frac{x}{\sqrt{\,1+x^2\,}}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 4</strong></summary>
+**Step 4**
 
 \[
 \boxed{f_2'(x)=
 \left[\frac{1+2y\,y'}{x+y^2}\right]\sqrt{\,1+x^2\,}
 +\ln(x+y^2)\left[\frac{x}{\sqrt{\,1+x^2\,}}\right]}.
 \]
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -1805,8 +2882,24 @@ G'(x)=\frac{x}{\sqrt{\,1+x^2\,}}.
 f_3(x)=\frac{(x+y)\sin(x^2)}{\sqrt{\,1+y\,}}
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Quotient Rule on the outside, Product Rule on the top. The bottom is \((1+y)^{1/2}\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_3'(x)=
+\frac{\sqrt{\,1+y\,}\Big[(1+y')\sin(x^2)+(x+y)2x\cos(x^2)\Big]
+-(x+y)\sin(x^2)\dfrac{y'}{2\sqrt{\,1+y\,}}}{(\sqrt{\,1+y\,})^2}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 N(x)=(x+y)\sin(x^2),\quad D(x)=\sqrt{\,1+y\,}.
@@ -1814,10 +2907,8 @@ N(x)=(x+y)\sin(x^2),\quad D(x)=\sqrt{\,1+y\,}.
 \[
 f_3'(x)=\frac{D(x)N'(x)-N(x)D'(x)}{[D(x)]^2}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 C(x)=x+y,\; C'(x)=1+y',\;
@@ -1826,24 +2917,25 @@ S(x)=\sin(x^2),\; S'(x)=2x\cos(x^2).
 \[
 N'(x)=(1+y')\sin(x^2)+(x+y)2x\cos(x^2).
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 D'(x)=\frac{y'}{2\sqrt{\,1+y\,}}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 4</strong></summary>
+**Step 4**
 
 \[
 \boxed{f_3'(x)=
 \frac{\sqrt{\,1+y\,}\Big[(1+y')\sin(x^2)+(x+y)2x\cos(x^2)\Big]
 -(x+y)\sin(x^2)\dfrac{y'}{2\sqrt{\,1+y\,}}}{(\sqrt{\,1+y\,})^2}}.
 \]
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -1853,8 +2945,24 @@ D'(x)=\frac{y'}{2\sqrt{\,1+y\,}}.
 f_4(x)=e^{\sin(xy)}\cdot\frac{x^2+y}{\,1+xy\,}
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Two things multiplied. The second one is a quotient, and \(xy\) turns up twice.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_4'(x)=
+e^{\sin(xy)}\cos(xy)(y+x\,y')\frac{x^2+y}{1+xy}
++e^{\sin(xy)}\frac{(2x+y')(1+xy)-(x^2+y)(y+x\,y')}{(1+xy)^2}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 P(x)=e^{\sin(xy)},\quad Q(x)=\frac{x^2+y}{1+xy}.
@@ -1862,18 +2970,14 @@ P(x)=e^{\sin(xy)},\quad Q(x)=\frac{x^2+y}{1+xy}.
 \[
 f_4'(x)=P'(x)Q(x)+P(x)Q'(x).
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 P'(x)=e^{\sin(xy)}\cos(xy)(y+x\,y').
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 U(x)=x^2+y,\; U'(x)=2x+y',\;
@@ -1882,16 +2986,19 @@ V(x)=1+xy,\; V'(x)=y+x\,y'.
 \[
 Q'(x)=\frac{(2x+y')(1+xy)-(x^2+y)(y+x\,y')}{(1+xy)^2}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 4</strong></summary>
+**Step 4**
 
 \[
 \boxed{f_4'(x)=
 e^{\sin(xy)}\cos(xy)(y+x\,y')\frac{x^2+y}{1+xy}
 +e^{\sin(xy)}\frac{(2x+y')(1+xy)-(x^2+y)(y+x\,y')}{(1+xy)^2}}.
 \]
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -1901,8 +3008,24 @@ e^{\sin(xy)}\cos(xy)(y+x\,y')\frac{x^2+y}{1+xy}
 f_5(x)=\sqrt{\,1+x^2y\,}\cdot\frac{\ln(x+y)}{\cos x}
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Two things multiplied. The second one is a quotient. \(x^2y\) is a product.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_5'(x)=
+\frac{2x\,y+x^2\,y'}{2\sqrt{\,1+x^2y\,}}\cdot\frac{\ln(x+y)}{\cos x}
++\sqrt{\,1+x^2y\,}\left[\frac{\frac{1+y'}{x+y}\cos x+\ln(x+y)\sin x}{\cos^2 x}\right]
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 A(x)=\sqrt{\,1+x^2y\,},\quad B(x)=\frac{\ln(x+y)}{\cos x}.
@@ -1910,18 +3033,14 @@ A(x)=\sqrt{\,1+x^2y\,},\quad B(x)=\frac{\ln(x+y)}{\cos x}.
 \[
 f_5'(x)=A'(x)B(x)+A(x)B'(x).
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 A'(x)=\frac{2x\,y+x^2\,y'}{2\sqrt{\,1+x^2y\,}}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 R(x)=\ln(x+y),\; R'(x)=\frac{1+y'}{x+y},\;
@@ -1930,22 +3049,25 @@ S(x)=\cos x,\; S'(x)=-\sin x.
 \[
 B'(x)=\frac{\frac{1+y'}{x+y}\cos x+\ln(x+y)\sin x}{\cos^2 x}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 4</strong></summary>
+**Step 4**
 
 \[
 \boxed{f_5'(x)=
 \frac{2x\,y+x^2\,y'}{2\sqrt{\,1+x^2y\,}}\cdot\frac{\ln(x+y)}{\cos x}
 +\sqrt{\,1+x^2y\,}\left[\frac{\frac{1+y'}{x+y}\cos x+\ln(x+y)\sin x}{\cos^2 x}\right]}.
 \]
+
+</details>
+
+</details>
+
 </details>
 
 
 ## Test 2 — Practice Test II {-}
 
-**Instructions.** Each problem has a click-to-reveal, step-by-step solution.  
+**Instructions.** Each problem has a hint, then the answer, then a step-by-step solution.  
 Assume \(y=y(x)\) when a problem uses implicit differentiation.  
 You do **not** need to simplify final derivatives unless stated.
 
@@ -1958,8 +3080,20 @@ You do **not** need to simplify final derivatives unless stated.
 F(x)=\frac{3}{5}x^{5}-4x^{1/2}+7.
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Three terms. What's \(\frac{1}{2} - 1\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+F'(x)=3x^{4}-2x^{-1/2}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 \frac{d}{dx}\!\left(\tfrac{3}{5}x^{5}\right)=3x^{4},\qquad
@@ -1972,6 +3106,10 @@ F(x)=\frac{3}{5}x^{5}-4x^{1/2}+7.
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Q2 {-}
@@ -1979,8 +3117,20 @@ F(x)=\frac{3}{5}x^{5}-4x^{1/2}+7.
 F(x)=(x^{2}+1)\ln x \quad (x>0)
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Product Rule. \((x^2 + 1) \cdot \frac{1}{x}\) simplifies.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+F'(x)=2x\ln x+x+\frac1x
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Product rule: \(f'(x)=2x,\ g'(x)=1/x.\)
 \[
@@ -1992,6 +3142,10 @@ F'(x)=f'g+fg' = 2x\ln x+(x^{2}+1)\frac1x = 2x\ln x+x+\frac1x.
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Q3 {-}
@@ -1999,8 +3153,20 @@ F'(x)=f'g+fg' = 2x\ln x+(x^{2}+1)\frac1x = 2x\ln x+x+\frac1x.
 F(x)=\frac{e^{2x}}{1+x}.
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Quotient Rule, and don't lose the 2 from \(e^{2x}\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+F'(x)=\frac{e^{2x}(1+2x)}{(1+x)^2}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \(f'(x)=2e^{2x},\ g'(x)=1.\)
 \[
@@ -2014,6 +3180,10 @@ F'(x)=\frac{f'g-fg'}{g^{2}}
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Q4 {-}
@@ -2021,8 +3191,20 @@ F'(x)=\frac{f'g-fg'}{g^{2}}
 F(x)=\sin\!\big(\ln(1+x^{2})\big).
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Three layers: sine, then \(\ln\), then \(1 + x^2\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+F'(x)=\frac{2x}{1+x^{2}}\cos\!\big(\ln(1+x^{2})\big)
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Chain rule:  
 Outer \(\sin(\cdot)\to\cos(\cdot)\cdot(\cdot)'\).  
@@ -2036,6 +3218,10 @@ F'(x)=\cos\!\big(\ln(1+x^{2})\big)\cdot\frac{2x}{1+x^{2}}.
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Q5 {-}
@@ -2043,8 +3229,20 @@ F'(x)=\cos\!\big(\ln(1+x^{2})\big)\cdot\frac{2x}{1+x^{2}}.
 F(x)=x\,e^{\cos x}.
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Product Rule. The derivative of \(\cos x\) has a minus sign.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+F'(x)=e^{\cos x}(1-x\sin x)
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Product rule with \(f'(x)=1,\ g'(x)=e^{\cos x}(-\sin x)\):
 \[
@@ -2056,6 +3254,10 @@ F'(x)=f'g+fg'=e^{\cos x}+x\,e^{\cos x}(-\sin x)=e^{\cos x}(1-x\sin x).
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Q6 {-}
@@ -2063,16 +3265,32 @@ F'(x)=f'g+fg'=e^{\cos x}+x\,e^{\cos x}(-\sin x)=e^{\cos x}(1-x\sin x).
 F(x)=\ln(1+x^{3}).
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-Chain rule — outer \(\ln(\cdot)\), inner \(1+x^{3}\):
+One over the inside, times the derivative of the inside.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+F'(x)=\frac{3x^{2}}{1+x^{3}}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Chain rule, outer \(\ln(\cdot)\), inner \(1+x^{3}\):
 \[
 F'(x)=\frac{1}{1+x^{3}}\cdot(3x^{2})=\frac{3x^{2}}{1+x^{3}}.
 \]
 \[
 \boxed{F'(x)=\frac{3x^{2}}{1+x^{3}}.}
 \]
+
+</details>
+
+</details>
 
 </details>
 
@@ -2083,8 +3301,20 @@ F'(x)=\frac{1}{1+x^{3}}\cdot(3x^{2})=\frac{3x^{2}}{1+x^{3}}.
 x\,e^{y}+y^{2}=1.
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(xe^y\) is a product, and \(e^y\) needs a \(y'\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+y'=-\frac{e^{y}}{x\,e^{y}+2y}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Differentiate:
 \[
@@ -2099,6 +3329,10 @@ y'(x\,e^{y}+2y)=-e^{y}.
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Q8 {-}
@@ -2106,8 +3340,20 @@ y'(x\,e^{y}+2y)=-e^{y}.
 \sin(xy)=x.
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The inside of the sine is \(xy\), and that's a product.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+y'=\frac{1-\cos(xy)y}{x\cos(xy)}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Differentiate:
 \[
@@ -2122,15 +3368,30 @@ x\cos(xy)y'=1-\cos(xy)y.
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Q9 {-}
+Find the **second** derivative of
 \[
 F(x)=x\,e^{x}.
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The worked solution finds the second derivative as well. Do the Product Rule twice.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(F'(x) = e^x(1+x)\) and \(F''(x) = e^x(x+2)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 First derivative:
 \[
@@ -2146,6 +3407,10 @@ F''(x)=e^{x}(1+x)+e^{x}=e^{x}(x+2).
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Q10 {-}
@@ -2153,8 +3418,22 @@ F''(x)=e^{x}(1+x)+e^{x}=e^{x}(x+2).
 F(x)=\frac{\ln(1+x e^{x})}{\sqrt{1-x^{2}}},\quad |x|<1.
 \]
 
-<details>
-<summary><strong>Step-by-Step Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Quotient Rule on the outside. Work out \(f'\) and \(g'\) separately before you put them in.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+F'(x)=
+\frac{\frac{e^{x}(1+x)}{1+x e^{x}}\sqrt{1-x^{2}}+\frac{x\ln(1+x e^{x})}{\sqrt{1-x^{2}}}}
+{1-x^{2}}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \(f(x)=\ln(1+x e^{x})\Rightarrow f'(x)=\dfrac{e^{x}(1+x)}{1+x e^{x}}\).  
 \(g(x)=\sqrt{1-x^{2}}\Rightarrow g'(x)=-\dfrac{x}{\sqrt{1-x^{2}}}.\)
@@ -2171,11 +3450,15 @@ F'(x)=\frac{f'g-fg'}{g^{2}}
 
 </details>
 
+</details>
+
+</details>
+
 # More Mixed-Rule Derivative Practice {-}
 
 **Instructions.** For each function, find \(f'(x)\) **without simplifying**.  
 Assume \(y=y(x)\) (implicit differentiation when needed).  
-Click to reveal each step of the structured solution.
+Open the hint first. The steps are all in the worked solution.
 
 ---
 
@@ -2184,8 +3467,24 @@ Click to reveal each step of the structured solution.
 f_1(x)=\frac{(x+y^2)\,e^{\cos(xy)}}{1+x^2}.
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Quotient Rule first. The top is a product, and the exponent is \(\cos(xy)\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_1'(x)=
+\frac{(1+x^2)\!\left[(1+2y\,y')e^{\cos(xy)}+(x+y^2)e^{\cos(xy)}[-\sin(xy)](y+x\,y')\right]
+-2x(x+y^2)e^{\cos(xy)}}{(1+x^2)^2}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 N(x)=(x+y^2)e^{\cos(xy)},\qquad D(x)=1+x^2.
@@ -2193,10 +3492,8 @@ N(x)=(x+y^2)e^{\cos(xy)},\qquad D(x)=1+x^2.
 \[
 f_1'(x)=\frac{D(x)N'(x)-N(x)D'(x)}{[D(x)]^2}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 A(x)=x+y^2,\quad A'(x)=1+2y\,y',\qquad
@@ -2205,24 +3502,25 @@ B(x)=e^{\cos(xy)},\quad B'(x)=e^{\cos(xy)}(-\sin(xy))(y+x\,y').
 \[
 N'(x)=(1+2y\,y')e^{\cos(xy)}+(x+y^2)e^{\cos(xy)}[-\sin(xy)](y+x\,y').
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 D'(x)=2x.
 \]
-</details>
 
-<details>
-<summary><strong>Step 4</strong></summary>
+**Step 4**
 
 \[
 \boxed{f_1'(x)=
 \frac{(1+x^2)\!\left[(1+2y\,y')e^{\cos(xy)}+(x+y^2)e^{\cos(xy)}[-\sin(xy)](y+x\,y')\right]
 -2x(x+y^2)e^{\cos(xy)}}{(1+x^2)^2}}.
 \]
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2232,8 +3530,23 @@ D'(x)=2x.
 f_2(x)=(x^2+y)\,\sin(\ln(1+xy)).
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Product Rule first. The second piece is three layers deep.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_2'(x)=(2x+y')\sin(\ln(1+xy))
++(x^2+y)\frac{\cos(\ln(1+xy))(y+x\,y')}{1+xy}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 f_2(x)=A(x)\,B(x),\quad A(x)=x^2+y,\; B(x)=\sin(\ln(1+xy)).
@@ -2241,10 +3554,8 @@ f_2(x)=A(x)\,B(x),\quad A(x)=x^2+y,\; B(x)=\sin(\ln(1+xy)).
 \[
 f_2'(x)=A'(x)B(x)+A(x)B'(x).
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 A'(x)=2x+y'.
@@ -2253,15 +3564,18 @@ A'(x)=2x+y'.
 B'(x)=\cos(\ln(1+xy))\cdot\frac{1}{1+xy}\cdot(y+x\,y')
 =\frac{\cos(\ln(1+xy))(y+x\,y')}{1+xy}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 \boxed{f_2'(x)=(2x+y')\sin(\ln(1+xy))
 +(x^2+y)\frac{\cos(\ln(1+xy))(y+x\,y')}{1+xy}}.
 \]
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2271,8 +3585,24 @@ B'(x)=\cos(\ln(1+xy))\cdot\frac{1}{1+xy}\cdot(y+x\,y')
 f_3(x)=\frac{\ln(x+y)\,e^{xy}}{\cos y}.
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Quotient Rule first. The derivative of \(\cos y\) is \(-\sin y\,y'\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_3'(x)=
+\frac{\cos y\!\left[\frac{1+y'}{x+y}e^{xy}+\ln(x+y)e^{xy}(y+x\,y')\right]
++\sin y\,y'\ln(x+y)e^{xy}}{(\cos y)^2}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 N(x)=\ln(x+y)e^{xy},\quad D(x)=\cos y.
@@ -2280,10 +3610,8 @@ N(x)=\ln(x+y)e^{xy},\quad D(x)=\cos y.
 \[
 f_3'(x)=\frac{D(x)N'(x)-N(x)D'(x)}{[D(x)]^2}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 A(x)=\ln(x+y),\; A'(x)=\frac{1+y'}{x+y},\quad
@@ -2293,24 +3621,25 @@ B(x)=e^{xy},\; B'(x)=e^{xy}(y+x\,y').
 N'(x)=A'(x)B(x)+A(x)B'(x)
 =\frac{1+y'}{x+y}e^{xy}+\ln(x+y)e^{xy}(y+x\,y').
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 D'(x)=-\sin y\,y'.
 \]
-</details>
 
-<details>
-<summary><strong>Step 4</strong></summary>
+**Step 4**
 
 \[
 \boxed{f_3'(x)=
 \frac{\cos y\!\left[\frac{1+y'}{x+y}e^{xy}+\ln(x+y)e^{xy}(y+x\,y')\right]
 +\sin y\,y'\ln(x+y)e^{xy}}{(\cos y)^2}}.
 \]
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2320,8 +3649,24 @@ D'(x)=-\sin y\,y'.
 f_4(x)=e^{y}\cdot\frac{x+\sin(xy)}{1+y^2}.
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Two things multiplied. The second one is a quotient.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_4'(x)=
+e^{y}y'\frac{x+\sin(xy)}{1+y^2}
++e^{y}\frac{(1+\cos(xy)(y+x\,y'))(1+y^2)-(x+\sin(xy))(2y\,y')}{(1+y^2)^2}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 f_4(x)=P(x)\,Q(x),\quad P(x)=e^{y},\quad Q(x)=\frac{x+\sin(xy)}{1+y^2}.
@@ -2329,10 +3674,8 @@ f_4(x)=P(x)\,Q(x),\quad P(x)=e^{y},\quad Q(x)=\frac{x+\sin(xy)}{1+y^2}.
 \[
 f_4'(x)=P'(x)Q(x)+P(x)Q'(x).
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 P'(x)=e^{y}y'.
@@ -2347,16 +3690,19 @@ R'(x)=1+\cos(xy)(y+x\,y'),\quad S'(x)=2y\,y'.
 Q'(x)=\frac{R'S-RS'}{S^2}
 =\frac{(1+\cos(xy)(y+x\,y'))(1+y^2)-(x+\sin(xy))(2y\,y')}{(1+y^2)^2}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 \boxed{f_4'(x)=
 e^{y}y'\frac{x+\sin(xy)}{1+y^2}
 +e^{y}\frac{(1+\cos(xy)(y+x\,y'))(1+y^2)-(x+\sin(xy))(2y\,y')}{(1+y^2)^2}}.
 \]
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2366,8 +3712,24 @@ e^{y}y'\frac{x+\sin(xy)}{1+y^2}
 f_5(x)=\frac{(x^2+1)\tan(xy)}{e^{x+y}}.
 \]
 
-<details>
-<summary><strong>Step 1</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Quotient Rule first. The bottom is \(e^{x+y}\), so its derivative has a \((1+y')\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\[
+f_5'(x)=
+\frac{e^{x+y}\!\left[2x\tan(xy)+(x^2+1)\sec^2(xy)(y+x\,y')\right]
+-(x^2+1)\tan(xy)e^{x+y}(1+y')}{(e^{x+y})^2}
+\]
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1**
 
 \[
 N(x)=(x^2+1)\tan(xy),\quad D(x)=e^{x+y}.
@@ -2375,10 +3737,8 @@ N(x)=(x^2+1)\tan(xy),\quad D(x)=e^{x+y}.
 \[
 f_5'(x)=\frac{D(x)N'(x)-N(x)D'(x)}{[D(x)]^2}.
 \]
-</details>
 
-<details>
-<summary><strong>Step 2</strong></summary>
+**Step 2**
 
 \[
 A(x)=x^2+1,\; A'(x)=2x,\quad
@@ -2387,23 +3747,24 @@ B(x)=\tan(xy),\; B'(x)=\sec^2(xy)(y+x\,y').
 \[
 N'(x)=2x\tan(xy)+(x^2+1)\sec^2(xy)(y+x\,y').
 \]
-</details>
 
-<details>
-<summary><strong>Step 3</strong></summary>
+**Step 3**
 
 \[
 D'(x)=e^{x+y}(1+y').
 \]
-</details>
 
-<details>
-<summary><strong>Step 4</strong></summary>
+**Step 4**
 
 \[
 \boxed{f_5'(x)=
 \frac{e^{x+y}\!\left[2x\tan(xy)+(x^2+1)\sec^2(xy)(y+x\,y')\right]
 -(x^2+1)\tan(xy)e^{x+y}(1+y')}{(e^{x+y})^2}}.
 \]
+
+</details>
+
+</details>
+
 </details>
 

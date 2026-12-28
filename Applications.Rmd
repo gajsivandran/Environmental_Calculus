@@ -1,6 +1,6 @@
 # Bonus Applications
 
-With Artemis 11 landing last week - I wanted to use the flight as a way to apply some of the concepts we have been covering in class.
+Artemis II took four people around the moon and brought them home in April 2026. I wanted to use the flight as a way to apply some of the concepts we have been covering in class.
 
 I know I promised no (low) physics in this class. But I think we can all agree that going to the moon and back is a special case.
 
@@ -45,6 +45,41 @@ where:
 
 ---
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's the clock doing at \(t = 0\)? Then put 60 and 120 into the formula. Don't forget to square.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. The rocket is on the launch pad: \(h(0) = 0\).
+2. \(h(60) \approx 12.0\) km and \(h(120) \approx 48.0\) km
+3. \(h\) is in kilometers and \(t\) is in seconds.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.** \(h(0) = 0.00333(0)^2 = 0\). At liftoff the rocket hasn't gone anywhere yet.
+
+**2.**
+\[
+\begin{aligned}
+h(60) &= 0.00333(60)^2 = 0.00333(3600) \approx 11.99 \text{ km} \\
+h(120) &= 0.00333(120)^2 = 0.00333(14400) \approx 47.95 \text{ km}
+\end{aligned}
+\]
+Double the time and you get four times the height. That's the square at work.
+
+**3.** \(h(t)\) is in kilometers and \(t\) is in seconds.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Part B: Average Rate of Change (AROC)
 
 4. Compute the average rate of change of height:
@@ -61,6 +96,40 @@ b) From \(t=60\) to \(t=120\)
 
 ---
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Change in height over change in time. What are the units?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+4\. (a) About 0.20 km/s (b) About 0.60 km/s
+
+5\. It's the average velocity, and the rocket is speeding up.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**4a.**
+\[
+\frac{h(60) - h(0)}{60 - 0} = \frac{11.988 - 0}{60} \approx 0.200 \; \frac{\text{km}}{\text{s}}
+\]
+
+**4b.**
+\[
+\frac{h(120) - h(60)}{120 - 60} = \frac{47.952 - 11.988}{60} \approx 0.599 \; \frac{\text{km}}{\text{s}}
+\]
+
+**5.** Kilometers per second is a speed, so this is the **average velocity** over each minute. It's three times bigger in the second minute, so the rocket is speeding up.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Part C: Zooming In (Toward Instantaneous Velocity)
 
 6. Estimate the velocity at \(t=60\) using smaller intervals:
@@ -76,6 +145,40 @@ b) From \(t=60\) to \(t=120\)
 
 ---
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Keep plenty of decimal places. The two heights are very close together.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+6\. 0.4029 km/s and 0.4013 km/s
+
+7\. They're closing in on about 0.40 km/s, which is the velocity at exactly 60 seconds.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**6.** From \(t = 60\) to \(t = 61\):
+\[
+\frac{12.39093 - 11.988}{1} = 0.40293 \; \frac{\text{km}}{\text{s}}
+\]
+
+From \(t = 60\) to \(t = 60.5\):
+\[
+\frac{12.18863 - 11.988}{0.5} \approx 0.40127 \; \frac{\text{km}}{\text{s}}
+\]
+
+**7.** Make the interval smaller again and you'll get closer to 0.3996 km/s. That's the **instantaneous velocity** at \(t = 60\): what the speedometer says at that moment.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Part D: Derivative (Velocity Function)
 
 8. The derivative of a function can be defined using limits:
@@ -84,16 +187,16 @@ b) From \(t=60\) to \(t=120\)
 f'(x)=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}
 \]
 
-Use this definition to find \(h'(t)\) for:
+We're already using \(h\) for height, so call the small step \(\Delta t\). Use this definition to find \(h'(t)\) for:
 
 \[
 h(t) = 0.00333\, t^2
 \]
 
-- First compute \(h(t+h)\)  
+- First compute \(h(t+\Delta t)\)  
 - Form the difference quotient  
 - Simplify  
-- Take the limit as \(h \to 0\)
+- Take the limit as \(\Delta t \to 0\)
 
 ---
 
@@ -114,6 +217,58 @@ h(t) = 0.00333\, t^2
 - How is the rocket’s velocity changing over time?
 
 ---
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Expand \((t + \Delta t)^2\) first. Everything without a \(\Delta t\) should cancel.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+9\. \(h'(t) = 0.00666t\)
+
+10\. \(h'(60) \approx 0.40\) km/s and \(h'(120) \approx 0.80\) km/s
+
+11\. It's the velocity at each moment, and it keeps going up.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**8.** Start with the height a little later:
+\[
+h(t + \Delta t) = 0.00333(t + \Delta t)^2 = 0.00333t^2 + 0.00666t\,\Delta t + 0.00333(\Delta t)^2
+\]
+
+Subtract \(h(t)\) and divide by \(\Delta t\):
+\[
+\frac{h(t + \Delta t) - h(t)}{\Delta t} = \frac{0.00666t\,\Delta t + 0.00333(\Delta t)^2}{\Delta t} = 0.00666t + 0.00333\,\Delta t
+\]
+
+Now let \(\Delta t\) go to zero.
+
+**9.**
+\[
+h'(t) = 0.00666t
+\]
+
+**10.**
+\[
+\begin{aligned}
+h'(60) &= 0.00666(60) = 0.3996 \; \frac{\text{km}}{\text{s}} \\
+h'(120) &= 0.00666(120) = 0.7992 \; \frac{\text{km}}{\text{s}}
+\end{aligned}
+\]
+The first one matches what we were closing in on in Part C.
+
+**11.** \(h'(t)\) is the rocket's velocity at time \(t\). It goes up in a straight line, by the same amount every second.
+
+</details>
+
+</details>
+
+</details>
+
 
 ### Part E: Acceleration (Second Derivative)
 
@@ -139,11 +294,49 @@ Use this definition to find \(h''(t)\).
 
 ---
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Do exactly what you did in Part D, but start with \(h'(t) = 0.00666t\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+13\. \(h''(t) = 0.00666\) km/s²
+
+14\. The acceleration
+
+15\. Constant
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**12.**
+\[
+\frac{h'(t + \Delta t) - h'(t)}{\Delta t} = \frac{0.00666(t + \Delta t) - 0.00666t}{\Delta t} = \frac{0.00666\,\Delta t}{\Delta t} = 0.00666
+\]
+
+**13.** There's no \(\Delta t\) left, so the limit is easy:
+\[
+h''(t) = 0.00666 \; \frac{\text{km}}{\text{s}^2}
+\]
+
+**14.** It's the rate of change of velocity: the **acceleration**. In meters it's 6.66 m/s². Every second, the rocket is going 6.66 m/s faster than it was the second before.
+
+**15.** There's no \(t\) in it, so it's constant. That's a feature of our simple model. The real thing is messier, as you'll see in question 18.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Part F: Graphical Thinking
 
 
 
-```{r, echo=FALSE, message=FALSE, error=FALSE, warning=FALSE}
+```{r artemis-height, fig.cap="The model for the rocket's height.", fig.alt="Height against time for the rocket. The curve starts flat at zero and gets steeper, reaching about 48 kilometers at 120 seconds.", echo=FALSE, message=FALSE, error=FALSE, warning=FALSE}
 
 # Load library
 library(ggplot2)
@@ -154,7 +347,7 @@ h <- function(t) {
 }
 
 # Create time values
-t_vals <- seq(0, 150, by = 1)
+t_vals <- seq(0, 120, by = 1)
 
 # Create data frame
 df <- data.frame(
@@ -181,7 +374,7 @@ ggplot(df, aes(x = t, y = h)) +
 
 - Draw a **secant line** from \(t=0\) to \(t=120\)  
   - What does that line represent?
-- Draw a **tangent line** at \(t=25\) and \(t=125\)
+- Draw a **tangent line** at \(t=25\) and \(t=100\)
   - What do those lines represent?
 
 ---
@@ -193,12 +386,53 @@ ggplot(df, aes(x = t, y = h)) +
 
 ---
 
-18.Below is an image of g forcing testing that measured the actual g-forces felt by astronauts during the first 10mins of a mission.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+A secant line goes through two points. A tangent line touches at one. For concavity: cup or frown?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+16\. The secant slope is the average velocity. The tangent slopes are the velocities at those two moments.
+
+17\. The slope keeps increasing, so it's concave up.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**16.**
+
+```{r artemis-lines, fig.cap="The secant line from 0 to 120 seconds, and tangent lines at 25 and 100 seconds.", fig.alt="Height against time for the rocket, curving upward from 0 to about 48 kilometers at 120 seconds. A dashed green secant line joins the two ends. Red tangent lines touch the curve at 25 and 100 seconds, and the second is much steeper.", echo=FALSE}
+h <- function(t) 0.00333*t^2
+curve(h, 0, 120, lwd = 3, col = "#1a4b8c", xlab = "Time (s)", ylab = "Height (km)", ylim = c(-3, 50))
+segments(0, 0, 120, h(120), lwd = 2, lty = 2, col = "#1a5e3a")
+for (a in c(25, 100)) { z <- a + c(-20, 20); lines(z, h(a) + 0.00666*a*(z - a), lwd = 2, col = "#9a2820"); points(a, h(a), pch = 19, col = "#9a2820", cex = 1.4) }
+legend("topleft", c("Height", "Secant line", "Tangent lines"), lwd = c(3, 2, 2), lty = c(1, 2, 1), col = c("#1a4b8c", "#1a5e3a", "#9a2820"), bty = "n")
+```
+
+- Secant slope: \(\frac{47.952}{120} \approx 0.400\) km/s, the **average velocity** over the two minutes
+- Tangent slope at 25 s: \(h'(25) = 0.00666(25) \approx 0.167\) km/s
+- Tangent slope at 100 s: \(h'(100) = 0.00666(100) = 0.666\) km/s
+
+The tangent slopes are the **instantaneous velocities** at those moments.
+
+**17.** The slope starts at zero and gets steeper the whole way. That makes the graph **concave up**, and it agrees with \(h'' = 0.00666\), which is positive.
+
+</details>
+
+</details>
+
+</details>
+
+
+18\. Below is a graph of the acceleration felt by astronauts during the first 10 minutes of a mission.
 
 ![Figure: Acceleration forces felt by astronauts during takeoff.](images/pilot_gs.png){fig.alt="line graph showing acceleration (in meters per second squared) versus mission elapsed time (in seconds) for a rocket launch. The x-axis runs from 0 to about 540 seconds, and the y-axis ranges from 0 to about 35 m/s². The acceleration starts around 10 m/s² at launch (P1), increases with small fluctuations to about 18 m/s², then dips slightly (P2). It rises sharply to a peak near 24 m/s² before dropping suddenly to around 9 m/s² at about 120 seconds (P3). After this drop, acceleration gradually increases over time, forming a smooth upward curve, reaching about 29–30 m/s² near 450–480 seconds. It then levels off briefly before dropping abruptly to near 0 m/s² around 520 seconds (P5). Several vertical dashed lines mark key time points labeled A through G along the timeline, and specific points on the curve are labeled P1 through P5."}
+
 Describe:
 
-- Describe the concavity of this plot/
+- The concavity of this plot
 
 Sketch the derivative of this graph.
 Challenge: 
@@ -206,282 +440,132 @@ Challenge:
 - Can you take a guess at which might be happening at P2 and P3?
 - At P5, why does the acceleration the astronauts feel drop to zero? Any idea why?
 
-19.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-Below is the height above the earth's surface of the re-entry vehicle over time. 
+Go through it one lettered section at a time. For the derivative, ask "is the graph going up or down here, and how fast?" At P5 think about what the engines are doing.
 
-![Figure: Re-entry .](images/entry-sequence.jpg){fig.alt="A diagram showing a spacecraft’s descent profile over time, with altitude (in feet) on the vertical axis up to 400,000 feet and elapsed time (in minutes) on the horizontal axis from 0 to about 13 minutes. The trajectory begins at high altitude (around 400,000 feet) and descends steeply. Early in the descent, the spacecraft enters an “exo-atmospheric 3-axis control” phase, followed by a curved “loft” maneuver near 200,000 feet, where peak heating of about 5000°F occurs. The path then flattens briefly during “atmospheric flight” before continuing downward more gradually. Around 8–9 minutes, the spacecraft enters the “subsonic region.” Near 10 minutes, parachutes deploy in stages: first drogue chutes, then main chutes, slowing the descent significantly.In the final phase, labeled “touchdown roll control,” the spacecraft reorients before landing. The trajectory ends at ground level around 12–13 minutes with “touchdown,” shown with parachutes still attached.Several key phases are labeled along the path, and small capsule icons mark the vehicle’s position at different times."}
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+- Concave up from about 120 s to 450 s, and a mix before that
+- The derivative is mostly small, with a huge negative spike at about 110 s and another at about 510 s.
+- P2: the engines were throttled back, and now they're powering up again. P3: the boosters have burned out.
+- P5: the engines are off, so the astronauts are in free fall.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Concavity:** in the first two minutes the graph goes up and down, so the concavity keeps switching. From P3 (about 120 s) to about 450 s it's a long, smooth, **concave up** curve. In section F it's flat, so there's no bend at all.
+
+**The derivative:**
+
+| Section | What the graph does | The derivative |
+|:--|:--|:--|
+| A | Rises quickly, then more slowly | Large and positive, falling to zero |
+| B | Falls | Negative |
+| C | Rises, then levels off | Positive, falling to zero |
+| D | Drops off a cliff | A big negative spike |
+| E | Rises faster and faster | Positive and increasing |
+| F | Flat | Zero |
+| F to G | Drops to zero | An even bigger negative spike |
+| G | Flat | Zero |
+
+It's the rate of change of acceleration. Physicists call that **jerk**, and if you've been in a car with someone learning to drive a manual, you know what it feels like.
+
+**P2 and P3:** the air is thick down low, and going fast through it puts a lot of force on the rocket. So the engines are turned down for a little while and then turned back up at P2. By P3 the solid boosters have run out of fuel, and that push disappears.
+
+Why does the acceleration rise through section E? The engines push with the same force, but the rocket is burning fuel and getting lighter.
+
+**P5:** the engines are off. The astronauts and the spacecraft are both falling around the Earth together, so nothing is pushing on the astronauts. They float.
+
+</details>
+
+</details>
+
+</details>
+
+
+19\. Below is the height above the earth's surface of the re-entry vehicle over time. 
+
+![Figure: Re-entry.](images/entry-sequence.jpg){fig.alt="A diagram showing a spacecraft’s descent profile over time, with altitude (in feet) on the vertical axis up to 400,000 feet and elapsed time (in minutes) on the horizontal axis from 0 to about 13 minutes. The trajectory begins at high altitude (around 400,000 feet) and descends steeply. Early in the descent, the spacecraft enters an “exo-atmospheric 3-axis control” phase, followed by a curved “loft” maneuver near 200,000 feet, where peak heating of about 5000°F occurs. The path then rises slightly until about 4 minutes during “atmospheric flight” before continuing downward more gradually. Around 8–9 minutes, the spacecraft enters the “subsonic region.” Near 10 minutes, parachutes deploy in stages: first drogue chutes, then main chutes, slowing the descent significantly. In the final phase, labeled “touchdown roll control,” the spacecraft reorients before landing. The trajectory ends at ground level around 12–13 minutes with “touchdown,” shown with parachutes still attached. Several key phases are labeled along the path, and small capsule icons mark the vehicle’s position at different times."}
+
 - Sketch the derivative of this function
   - What does this derivative represent?
--Sketch the second derivative?
+- Sketch the second derivative
   - What does this derivative represent?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Mark where the graph is flat first. Those are the zeros of the derivative. Then decide where it's going down fast and where it's going down slowly.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The first derivative is the vertical velocity. It's negative most of the way, and slightly positive between about 2 and 4 minutes. The second derivative is the vertical acceleration.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r artemis-entry, fig.cap="A rough sketch of the height, vertical velocity and vertical acceleration during re-entry.", fig.alt="Three stacked graphs against time in minutes. Height falls from 400 to 200 thousand feet in two minutes, rises slightly until four minutes, then falls to near zero by about eleven minutes. Velocity starts very negative, crosses zero near two minutes, is slightly positive until four minutes, goes negative again, and returns close to zero. Acceleration starts positive, is negative between about three and seven minutes, and is positive again as the parachutes open.", echo=FALSE, fig.height=7}
+tt <- c(0, 0.5, 1, 1.5, 2, 3, 4, 5, 5.7, 7.3, 9, 10.2, 11.2, 12, 13.3); yy <- c(400, 300, 235, 206, 200, 206, 211, 203, 187, 132, 68, 32, 15, 11, 8)
+s <- smooth.spline(tt, yy, spar = 0.35); z <- seq(0, 13.3, 0.02); op <- par(mfrow = c(3, 1), mar = c(4, 5, 1.5, 1), cex = 0.9)
+plot(z, predict(s, z)$y, type = "l", lwd = 3, col = "#1a4b8c", xlab = "", ylab = "Height (1000 ft)")
+plot(z, predict(s, z, deriv = 1)$y, type = "l", lwd = 3, col = "#9a2820", xlab = "", ylab = "Velocity", yaxt = "n"); axis(2, at = 0); abline(h = 0, lty = 2, col = "gray40")
+a <- predict(smooth.spline(z, predict(s, z, deriv = 1)$y, spar = 0.9), z, deriv = 1)$y
+plot(z, a, type = "l", lwd = 3, col = "#1a5e3a", xlab = "Time (minutes)", ylab = "Acceleration", yaxt = "n"); axis(2, at = 0); abline(h = 0, lty = 2, col = "gray40")
+par(op)
+```
+
+**First derivative (vertical velocity)**
+
+- Start: very negative. The capsule is dropping fast.
+- About 2 minutes: zero. It has stopped going down.
+- 2 to 4 minutes: a little positive. This is the "loft". The capsule climbs a bit before it comes back down.
+- After 4 minutes: negative again.
+- After 10 minutes: still negative, but close to zero. The parachutes are doing their job.
+
+**Second derivative (vertical acceleration)**
+
+- Positive at the start, where the height graph is a cup. The atmosphere is slowing the fall.
+- Negative around 4 to 5 minutes, where the height graph is a frown.
+- Positive again as the parachutes open.
+
+</details>
+
+</details>
+
+</details>
 
 
 ### Part G: Reflection
 
 20. In your own words:
 
-- What is the difference between **average rate of change** and **instantaneous rate of change**?  
+- What is the difference between **average rate of change** and **instantaneous rate of change**?
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Solution</strong></summary>
+How many points do you need for each one?
 
-**Answer Key: Bonus Applications — Artemis Takeoff**
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-Given
+Average: over an interval, using two points (a secant line). Instantaneous: at one moment (a tangent line).
 
-\[
-h(t)=0.00333t^2
-\]
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
-where \(t\) is in seconds and \(h(t)\) is in kilometers.
+The **average rate of change** is the total change divided by how long it took. It doesn't care what happened in between. The rocket averaged 0.4 km/s over its first two minutes.
 
----
+The **instantaneous rate of change** is what's happening right now. At 25 seconds the rocket was doing 0.17 km/s, and at 100 seconds it was doing 0.67 km/s.
 
-**Part A: Understanding the Function**
+To get from one to the other, shrink the interval until there's nothing left of it. That's the limit, and that's the derivative.
 
-**1.**
+</details>
 
-\[
-h(0)=0
-\]
-
-Interpretation: The rocket is on the launch pad at \(t=0\).
-
----
-
-**2.**
-
-\[
-h(60)=0.00333(3600)=11.988 \approx 11.99 \text{ km}
-\]
-
-\[
-h(120)=0.00333(14400)=47.952 \approx 47.95 \text{ km}
-\]
-
----
-
-**3.**
-
-- \(h(t)\): kilometers  
-- \(t\): seconds  
-
----
-
-**Part B: Average Rate of Change (AROC)**
-
-**4a.**
-
-\[
-\frac{11.988-0}{60}=0.1998 \text{ km/s}
-\]
-
-**4b.**
-
-\[
-\frac{47.952-11.988}{60}=0.5994 \text{ km/s}
-\]
-
----
-
-**5.**
-
-Represents **average velocity**.
-
-Since the value increases, the rocket is **speeding up**.
-
----
-
-**Part C: Zooming In (Toward Instantaneous Velocity)**
-
-**6a.**
-
-\[
-h(61)=12.39093
-\]
-
-\[
-\frac{12.39093-11.988}{1}=0.40293 \text{ km/s}
-\]
-
----
-
-**6b.**
-
-\[
-h(60.5)=12.1886325
-\]
-
-\[
-\frac{12.1886325-11.988}{0.5}=0.401265 \text{ km/s}
-\]
-
----
-
-**7.**
-
-Approaching:
-
-\[
-0.3996 \text{ km/s}
-\]
-
-Interpretation: **instantaneous velocity at \(t=60\)**.
-
----
-
-**Part D: Derivative (Velocity Function)**
-
-**8.**
-
-\[
-h(t)=0.00333t^2
-\]
-
-\[
-h(t+h)=0.00333(t+h)^2
-\]
-
-\[
-=0.00333t^2+0.00666th+0.00333h^2
-\]
-
-\[
-\frac{h(t+h)-h(t)}{h}
-=\frac{0.00666th+0.00333h^2}{h}
-=0.00666t+0.00333h
-\]
-
-\[
-h'(t)=\lim_{h\to 0}(0.00666t+0.00333h)
-=0.00666t
-\]
-
----
-
-**9.**
-
-\[
-h'(t)=0.00666t
-\]
-
----
-
-**10.**
-
-\[
-h'(60)=0.3996 \text{ km/s}
-\]
-
-\[
-h'(120)=0.7992 \text{ km/s}
-\]
-
----
-
-**11.**
-
-Represents **instantaneous velocity**.
-
-Velocity increases over time → rocket is accelerating.
-
----
-
-**Part E: Acceleration (Second Derivative)**
-
-**12.**
-
-\[
-h'(t)=0.00666t
-\]
-
-\[
-h'(t+h)=0.00666t+0.00666h
-\]
-
-\[
-\frac{h'(t+h)-h'(t)}{h}
-=\frac{0.00666h}{h}=0.00666
-\]
-
-\[
-h''(t)=0.00666
-\]
-
----
-
-**13.**
-
-\[
-h''(t)=0.00666
-\]
-
----
-
-**14.**
-
-Represents **acceleration**.
-
----
-
-**15.**
-
-Acceleration is **constant**.
-
----
-
-**Part F: Graphical Thinking**
-
-**16.**
-
-- Secant line → **average velocity** over the interval  
-- Tangent line → **instantaneous velocity** at a point  
-
-\[
-h'(25)=0.1665 \text{ km/s}
-\]
-
-\[
-h'(125)=0.8325 \text{ km/s}
-\]
-
----
-
-**17.**
-
-- Slope increases over time  
-- Graph is **concave up**
-
----
-
-**18. G-force graph**
-
-- Concavity changes throughout  
-- Derivative represents **rate of change of acceleration (jerk)**  
-
-**P2/P3:** likely staging or thrust changes  
-**P5:** astronauts experience **weightlessness (free fall)**  
-
----
-
-**19. Re-entry graph**
-
-- First derivative → **velocity (negative during descent)**  
-- Second derivative → **acceleration**
-
----
-
-**Part G: Reflection**
-
-**20.**
-
-- Average rate of change = change over an interval  
-- Instantaneous rate of change = rate at a single point  
-
-In this context:
-
-- AROC = average velocity  
-- IROC = instantaneous velocity
+</details>
 
 </details>

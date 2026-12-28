@@ -3,59 +3,59 @@
 
 ## Introduction: Why Optimize?
 
-Every environmental system operates under limits — finite land, finite water, finite energy, finite sunlight, finite budgets. Because of these limits, we constantly face questions of *trade-offs* and *efficiency*:  
+There's only so much land, water, money and sunlight. So we're always asking how to get the best out of what we have:  
 
 - How can we plant trees to **maximize carbon uptake** on a fixed amount of land?  
 - What fertilization level **maximizes yield** without wasting resources or harming water quality?  
 - How much water should a reservoir release to **minimize downstream flood risk** while still meeting hydro power or ecological needs?  
 - What harvest rate allows a population to **sustainably regenerate** while still providing maximum yield?  
 
-These are all **optimization** problems — situations where we want to find the *best possible value* under the constraints of a real system.
+These are all **optimization** problems. We want the *best possible value*, given the limits.
 
 ### Environmental motivations
-Optimization naturally arises in environmental science because we often want to:
+In environmental science we usually want to:
 
 - **Maximize** biomass, carbon uptake, recharge rate, biodiversity, habitat quality, photosynthesis, or flow efficiency  
 - **Minimize** pollution loads, cost, energy use, heat stress, erosion, runoff, or water loss  
 - **Balance** competing ecological or resource constraints when no single quantity can be improved without affecting another  
 
-In every case, we need to translate the physical situation into a **function** — an equation that ties the decision variable (like planting density, harvest rate, flow release, or cost) to an environmental outcome of interest.
+Either way, we need a **function** that connects the thing we can change (like planting density, or how much water we release) to the thing we care about.
 
 ### Where derivatives enter the story
-Once we have a function that represents the quantity we want to optimize, derivatives allow us to understand *how that quantity changes* as the system changes.
+Once you have the function, you already know what to do. You did it in the last chapter: take the derivative and find the peaks and valleys.
 
-The key observations are:
+A reminder:
 
 - A **maximum** occurs where the function **stops increasing and begins decreasing**  
   → derivative changes from positive to negative  
 - A **minimum** occurs where the function **stops decreasing and begins increasing**  
   → derivative changes from negative to positive  
-- A **critical point** — where the derivative is zero or undefined — is a candidate for an optimum  
+- A **critical point** (where the derivative is zero or undefined) is a candidate for an optimum  
 - The **second derivative** reveals whether the function is bending upward (concave up → minimum) or downward (concave down → maximum)
 
-This gives a powerful recipe:
+So here's the recipe:
 
 1. Write the environmental quantity as a function \( f(x) \).  
 2. Compute the derivative \( f'(x) \).  
 3. Solve \( f'(x) = 0 \) to find potential optima.  
 4. Use derivative sign charts or concavity (via \( f''(x) \)) to confirm where the function actually reaches a maximum or minimum.  
-5. Check domain boundaries — many environmental systems have natural limits such as \( x \ge 0 \), \( x \le K \), or \( Q_{\text{min}} \le Q \le Q_{\text{max}} \).
+5. Check domain boundaries. Many environmental systems have natural limits such as \( x \ge 0 \), \( x \le K \), or \( Q_{\text{min}} \le Q \le Q_{\text{max}} \).
 
 ### Putting it all together
-Optimization with derivatives combines:
+There are three parts to this:
 
-- **Modeling** — turning an environmental scenario into mathematics  
-- **Calculus** — using derivatives to locate optimal points  
-- **Interpretation** — translating those mathematical results back into ecological or environmental meaning  
+- **Modeling**: turning an environmental scenario into mathematics  
+- **Calculus**: using derivatives to locate optimal points  
+- **Interpretation**: translating those mathematical results back into ecological or environmental meaning  
 
-This chapter introduces the core ideas behind optimization, shows how derivatives reveal the structure of optima, and uses environmental case studies to connect mathematics back to real-world systems.
+The calculus is the easy bit. Most of the work is in turning the story into a function.
 
 
 ---
 
 ## What Optimization Problems Look Like
 
-At their core, optimization problems follow a consistent structure: we choose a variable to control, define the quantity we care about, and understand the boundaries within which the system must operate. Even the most complex environmental scenario can usually be reduced to this framework.
+Every optimization problem has the same three pieces: something you can control, something you care about, and some limits.
 
 ### Key components of any optimization problem
 
@@ -71,13 +71,13 @@ At their core, optimization problems follow a consistent structure: we choose a 
 - **Constraints:**  
   Realistic boundaries on the decision variable.  
   These may come from physical limits (non-negative area or population), ecological conditions (maximum carrying capacity, minimum habitat flow), or resource limits (budget, space, time).  
-  Mathematically, constraints define the **feasible domain** — the set of values where the function actually makes sense.
+  Mathematically, constraints define the **feasible domain**, the set of values where the function actually makes sense.
 
 Together, these three pieces form a complete optimization model:
 > **Choose a variable → express the outcome → restrict the domain.**
 
 ### Environmental examples
-Environmental science provides many natural optimization settings because systems are limited by resources, energy, or space:
+Here are a few:
 
 - **Maximum sustainable harvest:**  
   Find the harvest level that maximizes long-term yield without collapsing the population.
@@ -97,7 +97,7 @@ Environmental science provides many natural optimization settings because system
 - **Maximizing recharge area in green infrastructure design:**  
   Choose geometry and material constraints to maximize infiltration.
 
-Each example can be expressed in terms of a function to optimize plus constraints that reflect real environmental limits.
+Each one has a function to optimize and some limits on what's allowed.
 
 ### Unconstrained vs. constrained optimization
 
@@ -110,7 +110,7 @@ Each example can be expressed in terms of a function to optimize plus constraint
 
 - **Constrained optimization:**  
   Much more common in environmental science.  
-  The domain is restricted — often to a closed interval such as  
+  The domain is restricted, often to a closed interval such as  
   \[
   a \le x \le b.
   \]  
@@ -120,18 +120,18 @@ Each example can be expressed in terms of a function to optimize plus constraint
 
   This reflects real environmental systems: populations cannot be negative, flows are capped at infrastructure limits, land areas are finite, and budgets are fixed.
 
-Understanding whether a problem is constrained or unconstrained shapes the mathematical strategy we use and guides how we interpret the results in ecological or physical terms.
+So always ask first: are there limits? If there are, you have to check the endpoints.
 
 ---
 
 
 ## The Mathematical Structure of Optimization
 
-Optimization is most powerful when we can translate a real scenario into a clean mathematical function. Even complex environmental processes — from population dynamics to hydrology to energy budgets — can often be expressed as a function of a single variable. Once we have that, derivatives provide the tools to identify where the function reaches its highest or lowest value.
+Our job is to get from a story to a function of *one* variable. After that, it's derivatives.
 
 ### Turning a Situation Into a Function
 
-The first challenge in any optimization problem is **model-building**: taking a real ecological or environmental scenario and expressing it mathematically.
+This is the hard part: **building the model**.
 
 This typically involves three steps:
 
@@ -154,13 +154,13 @@ This typically involves three steps:
   - **Rational models:** pollutant dilution, hydraulic resistance  
   Recognizing these patterns helps students quickly set up the right kind of function.
 
-The goal is to turn a real system into a function \( f(x) \) that meaningfully represents the quantity we care about — whether that’s carbon uptake, cost, biomass, pollutant load, or efficiency.
+You're done when you have \( f(x) \), with one variable, for the thing you care about.
 
 ---
 
 ### The Four-Step Optimization Framework
 
-Once the model is built, finding optimal values becomes a structured, repeatable process. This framework mirrors the strategies students learned earlier when analyzing extrema using derivatives.
+Then it's the same four steps every time.
 
 1. **Define the variables**  
    Identify the decision variable(s) and describe what they represent physically.  
@@ -182,9 +182,9 @@ Once the model is built, finding optimal values becomes a structured, repeatable
    - Use a **sign chart** or the **second derivative test** to classify each critical point.  
    - Evaluate endpoints when the domain is constrained (e.g., \( x \ge 0 \), \( x \le K \)).
 
-This four-step process connects directly to earlier work with critical points, increasing/decreasing behavior, and concavity. Optimization is essentially an *applied version* of those derivative tools: the mathematics is the same, but now each step maps onto a real environmental decision.
+You've done step 4 before. The new part is steps 1 to 3.
 
-In later sections, we’ll apply this framework to environmental examples such as maximizing carbon uptake, minimizing pollution, optimizing flow releases, and determining sustainable harvest rates.
+We'll do this with planting trees, cleaning up pollution, releasing water from a dam, and harvesting fish.
 
 ---
 
@@ -193,30 +193,74 @@ In later sections, we’ll apply this framework to environmental examples such a
 
 **1. A student sets $f(x) = 0$ to find the optimal point. What did they do wrong?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What does \(f(x) = 0\) tell you about the graph?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+They set the function to zero. It should be the derivative.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 They set the **function** equal to zero instead of the **derivative**. To find extrema, we solve $f'(x) = 0$, not $f(x) = 0$. Setting $f(x) = 0$ finds the *roots* (where the function crosses the x-axis), not where it reaches a peak or valley.
 
 </details>
 
+</details>
+
+</details>
+
 **2. A student finds a critical point at $x = 15$ for a planting density problem where the feasible range is $0 \le x \le 10$. What should they conclude?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Can you plant 15 if the most you're allowed is 10?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+15 isn't allowed. Compare the two endpoints instead.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 The critical point $x = 15$ is **outside the feasible domain**, so it can't be the answer. The optimum must occur at one of the **endpoints**: either $x = 0$ or $x = 10$. Compare $f(0)$ and $f(10)$ to determine which is the maximum or minimum.
 
-This is why checking endpoints is critical in real-world optimization — physical constraints often limit the domain.
+This is why checking endpoints is critical in real-world optimization, physical constraints often limit the domain.
+
+</details>
+
+</details>
 
 </details>
 
 **3. True or false: If there is only one critical point in the domain and it's a local maximum, it must also be the global maximum.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-**It depends on the domain.** On an *open* interval, yes — a single local max is the global max. But on a *closed* interval $[a, b]$, the function value at an endpoint could exceed the local max. Always compare the critical point value with the endpoint values.
+Think about the ends of the interval. If there's only one place to turn around, can the graph climb back up?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+True, as long as the function is continuous
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**True, for a continuous function on one interval.** Suppose the only critical point is a local max. To the right of it, the function starts going down. To get back up higher, it would have to turn around, and that needs another critical point. There isn't one. It's the same on the left.
+
+So with a single critical point that's a local max, you've found the global max. As soon as there are two or more critical points, you need to compare them with each other and with the endpoints.
+
+</details>
+
+</details>
 
 </details>
 
@@ -224,7 +268,7 @@ This is why checking endpoints is critical in real-world optimization — physic
 
 ## Derivatives and Critical Points in Optimization
 
-Once we express an environmental quantity as a function \( f(x) \), the next step is to understand *how that function changes*. Derivatives give us a precise way to measure the rate of change and identify where the system switches direction — from increasing to decreasing or vice versa. These turning points are where optima occur.
+You have \( f(x) \). Now find out where it turns around.
 
 ### First Derivative and Candidates for Optima
 
@@ -248,13 +292,13 @@ Critical points arise naturally in environmental models:
 - the flow that maximizes hydro power,
 - the planting density that maximizes biomass.
 
-In each case, the derivative captures the moment where environmental trade-offs balance out.
+In each case, that's where the good and the bad cancel out.
 
 ---
 
 ### Classifying Optima
 
-Finding critical points is only half the story — we must determine whether each point is a **maximum**, a **minimum**, or neither. Derivatives provide clear tools for this.
+Now work out if each one is a **maximum**, a **minimum** or neither.
 
 #### First derivative sign chart
 A sign chart tracks where \( f'(x) \) is positive or negative around a critical point:
@@ -356,9 +400,9 @@ Not every critical point is an optimum. Three common complications arise:
 
 - **Constraints eliminate internal candidates**  
   A mathematically valid critical point may lie outside a feasible ecological range.  
-  Example: a model predicts an optimal harvest at a negative population — impossible in reality.
+  Example: a model predicts an optimal harvest at a negative population, impossible in reality.
 
-These cases reinforce that optimization is always a combination of **calculus** and **context**.
+So do the **calculus**, then check it against the **context**.
 
 ---
 
@@ -424,7 +468,7 @@ text(-2, 50, labels="Unfeasible region \n(negative x)", col="red")
 
 ## Optimization in Finite Domains
 
-Most environmental systems are constrained by clear physical limits. This means the feasible domain for \( x \) is not the entire real line but a closed, bounded interval.
+In the real world \( x \) can't be anything it likes. There's a smallest value and a largest value.
 
 Common examples:
 
@@ -447,20 +491,20 @@ Because of these limits:
   \]  
   and choose the best.
 
-This mirrors how environmental systems function: nature imposes boundaries, and the best solution often emerges at the edge of what is physically or ecologically possible.
+Very often, the best answer is right at the limit.
 
 ---
 
 
 ## Environmental Case Studies
 
-Environmental systems naturally create optimization problems because they involve limited resources, energetic trade-offs, competition, and physical constraints. Below are four expanded case studies that illustrate how calculus-based optimization can be used to understand and manage ecological and environmental processes. Each highlights the full workflow: modeling → differentiating → analyzing → interpreting results in real-world terms.
+Here are four case studies. For each one, build the model, take the derivative, find the best value, and say what it means.
 
 ---
 
 ### Optimizing Planting Density for Maximum Carbon Uptake
 
-Planting density is one of the strongest drivers of carbon storage in reforestation and restoration projects. At low densities, trees have plenty of resources but leave much of the land underutilized. At very high densities, competition for light, nutrients, and water reduces growth. Somewhere between these extremes lies an optimal density.
+If you plant too few trees, you waste land. If you plant too many, they compete for light, water and nutrients, and none of them grow well. Somewhere in between is the best density.
 
 **Modeling approach**
 
@@ -674,8 +718,18 @@ text(
 
 **1. In the carbon uptake model, increasing planting density beyond the optimum *decreases* total carbon uptake. Name two ecological mechanisms that could explain this.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What do trees compete for?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Shading, and competition for water and nutrients
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 1. **Competition for light:** At high densities, trees shade each other, reducing photosynthesis per tree faster than the additional trees can compensate.
 2. **Competition for water and nutrients:** More trees draw from the same soil resources, stunting individual growth and potentially increasing mortality.
@@ -684,19 +738,37 @@ Other possibilities include increased susceptibility to disease or fire in dense
 
 </details>
 
+</details>
+
+</details>
+
 **2. A manager says: "The math says 400 trees per hectare is optimal, so we should plant exactly 400." What important considerations might the math be missing?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What isn't in the equation?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Trees that die, mixed species, patchy soil, and the model itself being a simplification
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Several factors the simplified model doesn't capture:
 
 - **Seedling mortality:** If 20% of seedlings die, you might plant 500 to end up near 400.
 - **Species diversity:** Monoculture at optimal density might be ecologically fragile; a mix of species at slightly lower density could be more resilient.
-- **Spatial variation:** Soil quality, slope, and water availability vary across the site — a single density won't be optimal everywhere.
-- **Model uncertainty:** The quadratic model is an approximation. The true optimum might differ, and a flat region near the peak means a range of densities could perform nearly as well.
+- **Spatial variation:** Soil quality, slope, and water availability vary across the site, a single density won't be optimal everywhere.
+- **Model uncertainty:** The model is an approximation. The true optimum might differ, and a flat region near the peak means a range of densities could perform nearly as well.
 
 Optimization gives a starting point for decision-making, not a final answer.
+
+</details>
+
+</details>
 
 </details>
 
@@ -968,9 +1040,9 @@ Set the derivative equal to zero:
 120 - 0.8R + 2.5e^{-0.05R} = 0
 \]
 
-This equation has a **single solution near \( R \approx 145 \)** (verified numerically).
+This equation has a **single solution near \( R \approx 150 \)** (verified numerically).
 
-**Critical point:** \( R \approx 145 \) m³/s
+**Critical point:** \( R \approx 150 \) m³/s
 
 ---
 
@@ -979,7 +1051,7 @@ This equation has a **single solution near \( R \approx 145 \)** (verified numer
 - For small \( R \), \( B'(R) > 0 \) → benefits increase  
 - After the critical point, \( B'(R) < 0 \) → benefits decrease  
 
-Thus, \( R \approx 145 \) is a **local maximum**.
+Thus, \( R \approx 150 \) is a **local maximum**.
 
 ---
 
@@ -1006,7 +1078,7 @@ Therefore the critical point is **concave down** → a **maximum**.
 - The best release occurs at the point where increasing flow yields no further net benefits.
 
 **Conclusion:**  
-Total benefits peak at approximately **145 m³/s**, giving reservoir operators a data-informed release target—unless infrastructure or ecological constraints limit allowable flows, in which case the optimum occurs at the nearest boundary.
+Total benefits peak at approximately **150 m³/s**, giving reservoir operators a data-informed release target, unless infrastructure or ecological constraints limit allowable flows, in which case the optimum occurs at the nearest boundary.
 
 ---
 
@@ -1070,7 +1142,7 @@ Harvest models naturally produce optimization problems because they involve bala
 **Interpreting the optimum**
 
 - Derivatives provide a biological explanation: growth is slow when populations are too small (limited reproduction) or too large (heavy competition).  
-- The optimum reflects the point where reproduction rates peak — the ecological balance point between under- and over-harvesting.
+- The optimum reflects the point where reproduction rates peak, the ecological balance point between under- and over-harvesting.
 
 ---
 
@@ -1223,14 +1295,14 @@ text(
 
 ## Common Optimization Patterns
 
-Although environmental optimization problems can appear diverse, many of them fall into a handful of recurring mathematical patterns. Recognizing these patterns helps build intuition and approach new problems with confidence. Each pattern reflects a specific type of physical or ecological trade-off, and each leads to a characteristic type of function that can be analyzed with derivatives.
+A lot of these problems look different but use the same math. Here are the common types.
 
 ---
 
 
 ### Geometric Optimization
 
-Many environmental systems involve spatial design: determining shapes, dimensions, or layouts that maximize or minimize some spatial quantity. These problems rely heavily on geometric formulas and often reduce neatly to single-variable functions once constraints are applied.
+What shape should it be? You'll need a formula for the area or the volume, and usually a fixed amount of something.
 
 **Typical goals**
 
@@ -1240,7 +1312,7 @@ Many environmental systems involve spatial design: determining shapes, dimension
 - Determine the best tilt or curvature of solar collectors to maximize radiation interception.
 
 **Why optimization matters here**
-Geometric structures influence ecological processes such as temperature regulation, habitat connectivity, infiltration capacity, and energy capture. Optimal shapes can reduce costs while improving ecological performance.
+The shape of a buffer or a tank decides how much edge it has, how much it costs, and how much habitat is inside.
 
 **Mathematical features**
 
@@ -1252,7 +1324,7 @@ Geometric structures influence ecological processes such as temperature regulati
 
 ### Resource Allocation Models
 
-Environmental decision-making often requires distributing limited resources among competing needs. Optimization provides a principled way to balance costs and benefits, ensuring maximum efficiency with minimal waste.
+You have a fixed amount of money, water or time, and more than one place to spend it.
 
 **Common applications**
 
@@ -1262,7 +1334,7 @@ Environmental decision-making often requires distributing limited resources amon
 - Allocating conservation funding to maximize biodiversity preserved.
 
 **Why derivatives are useful**
-Marginal returns — how much benefit comes from a small change in a resource — often decrease over time. Derivatives help quantify this by identifying when increasing effort no longer leads to proportional gains.
+Marginal returns (how much benefit comes from a small change in a resource) often decrease over time. Derivatives help quantify this by identifying when increasing effort no longer leads to proportional gains.
 
 **Mathematical features**
 
@@ -1274,7 +1346,7 @@ Marginal returns — how much benefit comes from a small change in a resource �
 
 ### Rate and Growth Optimization
 
-Many ecological or environmental processes change over time, and the rate at which they grow, decay, or spread can have important management implications. Optimization in this context identifies the conditions that maximize or minimize rates rather than amounts.
+Here we want the best *rate*. When is it growing the fastest?
 
 **Examples**
 
@@ -1295,7 +1367,7 @@ P = \frac{K}{2}.
 Derivatives reveal this by showing where the rate function switches from increasing to decreasing.
 
 **Why these problems matter**
-Understanding optimal growth rates helps support sustainable management, avoid ecological collapse, and identify tipping points in natural systems.
+If you know when a population grows the fastest, you know how much you can take from it.
 
 **Mathematical features**
 
@@ -1307,7 +1379,7 @@ Understanding optimal growth rates helps support sustainable management, avoid e
 
 ### Time Optimization
 
-Many environmental processes vary cyclically or respond to external forces such as tides, diurnal cycles, or seasonal patterns. Optimization helps identify the “best” or “worst” times for a particular event, process, or intervention.
+When is the best time? Or the worst time?
 
 **Typical applications**
 
@@ -1331,12 +1403,12 @@ Many environmental processes vary cyclically or respond to external forces such 
 
 ---
 
-These patterns help you recognize that despite surface differences, many environmental optimization problems share the same mathematical structure. By mastering a handful of core approaches, results in increasing your ability to tackle a much wider range of applied scenarios.
+Once you can see which type a problem is, you're halfway there.
 
 
 ## Optimization with Constraints
 
-Most environmental optimization problems are not free to take any value of \( x \). Real systems operate within **physical, ecological, economic, and regulatory limits**, which impose constraints on the model. Understanding how constraints shape feasible solutions is essential because they often determine whether an optimum lies at a critical point or at the edge of the allowable range.
+Most problems come with limits: physical ones, legal ones, or the budget. The best answer can be a critical point, or it can be right at the limit.
 
 ---
 
@@ -1361,7 +1433,7 @@ These inequalities define the **feasible domain**, the set of values where the m
 2. **Endpoints**, where \( x \) equals the boundary values.
 
 A key lesson:  
-**An optimum outside the feasible domain is not an optimum at all — it must be discarded.**
+**An optimum outside the feasible domain is not an optimum at all. It must be discarded.**
 
 For example, if a model predicts optimal planting density at \( x = -5 \), the mathematical procedure is correct but the result is meaningless. The true optimum must then occur at the boundary.
 
@@ -1400,7 +1472,7 @@ The optimization problem is now:
 - **Minimize:** \( C(x) \)  
 - **Subject to:** \( x \ge x_{\min} \)
 
-Because \( C(x) \) increases with \( x \), the least expensive solution is the **smallest feasible value** — the boundary created by the environmental constraint.
+Because \( C(x) \) increases with \( x \), the least expensive solution is the **smallest feasible value**, the boundary created by the environmental constraint.
 
 This illustrates a major theme:
 > Environmental constraints often determine the optimum, even when the unconstrained mathematical optimum lies elsewhere.
@@ -1687,7 +1759,7 @@ Since \( 8 > 0 \), the function is **concave up** → the critical point is a **
 - The optimum at **19°C** represents the best trade-off between energy use and comfort.
 
 This differs from the constrained-treatment example:  
-**Here the optimum arises from balancing competing factors — not from constraints.**
+**Here the optimum arises from balancing competing factors, not from constraints.**
 
 ---
 
@@ -1741,11 +1813,11 @@ text(
 
 ## Interpreting and Communicating Solutions
 
-Finding an optimum mathematically is only half the process. Effective environmental decision-making requires interpreting the result within its ecological, physical, and policy context.
+You have a number. Now you have to decide if it makes sense, and explain it to somebody.
 
 ### Meaning of the optimal value
 
-Students must ask:
+Ask yourself:
 
 - *Does this value make sense biologically or physically?*  
 - *What assumptions were made?*  
@@ -1755,14 +1827,14 @@ An optimal harvest level mathematically might occur at a population size below t
 
 ### Sensitivity to system changes
 
-Environmental systems are rarely static. Parameters such as rainfall, temperature, costs, pollutant loads, and species interactions change over time. Good practice includes examining how the optimum shifts when:
+Things change: the rainfall, the price, the climate. So check how much your answer moves when:
 
 - coefficients change,  
 - constraints tighten or loosen,  
 - environmental conditions vary, or  
 - models incorporate uncertainty.
 
-This is especially important when the optimum lies near a boundary, where slight perturbations can dramatically change feasibility.
+This matters most when your answer is close to a limit. A small change could push it over.
 
 ### When mathematically optimal solutions are unrealistic
 
@@ -1773,18 +1845,18 @@ Sometimes the optimum suggests impossible or undesirable actions:
 - Harvesting at levels that lead to population collapse.  
 - Operating equipment outside safe ranges.
 
-Students must learn that **mathematical solutions require ecological judgment** before being implemented.
+So **use your judgment** before you act on a number.
 
 ### Guiding environmental decisions
 
-Optimization is most powerful when interpreted thoughtfully:
+Even when you don't follow the answer exactly, it helps. It:
 
 - It identifies **trade-offs** clearly.  
 - It prioritizes **efficient** and **sustainable** choices.  
 - It highlights whether additional investment yields meaningful improvement.  
 - It provides a transparent basis for policy, engineering, or management actions.
 
-Ultimately, the goal of calculus-based optimization is not only to compute a number, but to use mathematical insight to support better decisions in managing environmental systems.
+You're using the math to make a better decision. The number is where that conversation starts.
 
 ---
 
@@ -1794,7 +1866,7 @@ Ultimately, the goal of calculus-based optimization is not only to compute a num
 - Optimization is finding the **best outcome under constraints**.  
 - Derivatives identify where systems **change direction** or **balance forces**.  
 - Endpoints and constraints matter just as much as internal critical points.  
-- Environmental interpretation is essential — the optimum must make sense physically.  
+- Environmental interpretation is essential. The optimum must make sense physically.  
 - Optimization integrates all major calculus tools: derivatives, sign charts, concavity, limits, and modeling.
 
 
@@ -1814,8 +1886,18 @@ where \(d\) is spacing in meters.
 **a)** Find the spacing that maximizes growth.  
 **b)** Interpret the result.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(G'(d) = 0\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(d = 5\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 We differentiate:
 \[
@@ -1835,6 +1917,11 @@ Since \(G(d)\) is a downward-opening parabola (coefficient of \(d^2\) is \(-1\))
 If trees are closer than 5 m, competition reduces growth.  
 If they are farther apart than 5 m, there is unused space/light.  
 The 5 m spacing balances competition and resource use.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -1861,9 +1948,20 @@ Your task is to determine the rectangle dimensions that **maximize interior area
 **e)** Why is this shape ecologically preferred?
 
 
-<details>
-<summary><strong>Show Solution</strong></summary>
-**Step 1 — Set up the relationships**
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Get \(y\) on its own in the perimeter equation, then put it into the area.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A square, 50 m by 50 m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1: Set up the relationships**
 
 For a rectangle:
 
@@ -1885,7 +1983,7 @@ A = xy.
 
 ---
 
-**Step 2 — Express area in a single variable**
+**Step 2: Express area in a single variable**
 
 Substitute \(y = 100 - x\):
 
@@ -1895,7 +1993,7 @@ A(x) = x(100 - x) = 100x - x^2.
 
 ---
 
-**Step 3 — Differentiate and classify the critical point**
+**Step 3: Differentiate and classify the critical point**
 
 Differentiate the area function:
 
@@ -1945,7 +2043,7 @@ x = y = 50 \text{ m}.
 
 ---
 
-**Step 4 — Identify the shape**
+**Step 4: Identify the shape**
 
 Since \(x = y = 50\),  
 the maximum-area rectangle is a **square**.
@@ -1965,6 +2063,16 @@ Ecologically, this means:
 - more protected interior habitat,  
 - better conditions for species sensitive to edge effects.
 
+```{r opt-enclosure, fig.cap="Area against side length.", fig.alt="A hill-shaped curve of area against side length, zero at 0 and 100, with a marked peak of 2500 at 50.", echo=FALSE}
+f <- function(x) x*(100 - x)
+curve(f, 0, 100, lwd = 3, col = "#1a4b8c", xlab = "Side length x (m)", ylab = "Area (square meters)"); points(50, f(50), pch = 19, cex = 1.5, col = "#9a2820")
+abline(v = 50, lty = 3, col = "gray50"); text(50, f(50), "x = 50, area 2500", pos = 1, offset = 1, col = "#9a2820")
+```
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -1979,8 +2087,18 @@ for temperature \(T\) in °C.
 **a)** Find the temperature that maximizes growth.  
 **b)** Explain the ecological meaning.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Expand it first: \(30T - T^2\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(T = 15\)°C
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Differentiate:
 \[
@@ -2013,6 +2131,11 @@ Thus, the reaction rate is maximized at
 **Interpretation:**  
 Algae grow fastest at a moderate, optimal temperature.  
 Lower temperatures slow metabolism; higher ones cause heat stress or enzyme denaturing.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2028,6 +2151,7 @@ v(h) = 2h - h^2.
 \]
 
 This simplified model captures two competing effects:
+
 - At very shallow depths, water cannot move quickly.
 - At very large depths, friction and cross-sectional resistance slow the flow.
 - Somewhere in between is a depth where flow is fastest.
@@ -2035,8 +2159,18 @@ This simplified model captures two competing effects:
 **a)** Find the depth that maximizes flow speed.  
 **b)** Explain what this depth implies about pollutant retention or removal effectiveness.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(v'(h) = 0\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h = 1\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Differentiate:
 \[
@@ -2062,6 +2196,11 @@ Shallower or deeper conditions reduce velocity and **increase residence time**. 
 - slow down contaminant flushing in *restoration channels* (longer residence = delayed transport).
 
 Understanding the depth–velocity relationship helps managers tune wetland design for either **retention** or **rapid transport**, depending on context.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2081,10 +2220,20 @@ Early on, food is abundant and easy to find, but as the bird stays longer, the p
 
 ---
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-**Step 1 — Differentiate \(E(t)\)**
+Quotient Rule. Can the top of your answer ever be zero?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+There's no maximum. \(E(t)\) keeps rising toward 15 and never gets there.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1: Differentiate \(E(t)\)**
 
 Start directly with:
 \[
@@ -2108,7 +2257,7 @@ Thus, **\(E(t)\) is increasing for all allowable times**.
 
 ---
 
-**Step 2 — Curvature Check with \(E''(t)\)**
+**Step 2: Curvature Check with \(E''(t)\)**
 
 Differentiate again:
 \[
@@ -2129,7 +2278,7 @@ This means:
 
 ---
 
-**Step 3 — Does a maximum occur at a finite \(t\)?**
+**Step 3: Does a maximum occur at a finite \(t\)?**
 
 Take the limit:
 \[
@@ -2158,7 +2307,7 @@ The extrema (maximum value approached) is:
 **Interpretation**
 
 - Energy gain rate always increases with time spent at the patch.
-- However, the **marginal gain** (slope) drops quickly — this is diminishing returns.
+- However, the **marginal gain** (slope) drops quickly. This is diminishing returns.
 
 - Real birds do not stay indefinitely because they face constraints:
   - travel time to the next patch
@@ -2168,6 +2317,14 @@ The extrema (maximum value approached) is:
 
 Ecologically, the bird should leave when the **marginal gain** falls below the benefit of switching patches.  
 The calculus here shows the biological pattern: **always increasing but flattening out**, which is exactly the diminishing-return structure assumed in optimal foraging theory.
+
+```{r opt-shorebird, fig.cap="Energy gained, with the limit it never reaches.", fig.alt="Curve of energy against time that rises quickly at first and then flattens out below a dashed line at 15.", echo=FALSE}
+curve(15*x/(x + 3), 0, 40, lwd = 3, col = "#1a4b8c", xlab = "Time at the patch", ylab = "Energy gained", ylim = c(0, 16)); abline(h = 15, lty = 2, col = "#9a2820")
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -2190,10 +2347,20 @@ Your goal is to determine **when that maximum occurs**, using derivatives.
 
 ---
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-**Step 1 — Differentiate to find critical points**
+You'll find two critical points. Which one is the peak?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(t = 4\) years, with \(P(4) = 32\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1: Differentiate to find critical points**
 
 \[
 P'(t) = -3t^2 + 12t.
@@ -2214,7 +2381,7 @@ Both are feasible times since protection began.
 
 ---
 
-**Step 2 — Use the second derivative to classify max/min**
+**Step 2: Use the second derivative to classify max/min**
 
 Differentiate again:
 
@@ -2226,13 +2393,13 @@ Evaluate:
 
 - At \(t = 0\):  
   \[
-  P''(0) = 12 > 0 \quad\Rightarrow\quad \text{local **minimum**.}
+  P''(0) = 12 > 0 \quad\Rightarrow\quad \text{local minimum.}
   \]
 
 - At \(t = 4\):  
   \[
   P''(4) = -24 + 12 = -12 < 0 
-  \quad\Rightarrow\quad \text{local **maximum**.}
+  \quad\Rightarrow\quad \text{local maximum.}
   \]
 
 Thus the population (and therefore the sustainable harvest timing) is maximized at:
@@ -2243,7 +2410,7 @@ Thus the population (and therefore the sustainable harvest timing) is maximized 
 
 ---
 
-**Step 3 — Compute the maximum population**
+**Step 3: Compute the maximum population**
 
 \[
 P(4) = -(4^3) + 6(4^2) = -64 + 96 = 32.
@@ -2253,11 +2420,21 @@ P(4) = -(4^3) + 6(4^2) = -64 + 96 = 32.
 
 **Interpretation**
 
-- Very early in recovery (\(t = 0\)), the population is small — harvesting would undermine recovery.  
+- Very early in recovery (\(t = 0\)), the population is small, harvesting would undermine recovery.  
 - The population peaks around **4 years**, providing the best ecological moment to begin harvesting.  
 - Waiting too long risks drawing from a **declining** population, which could reduce long-term sustainability.
 
 This example shows how derivatives help identify **when** a system reaches its biological peak, guiding more sustainable management decisions.
+
+```{r opt-fish-recovery, fig.cap="The recovering fish population.", fig.alt="Curve that rises from zero to a marked peak of 32 at year 4 and falls back to zero at year 6.", echo=FALSE}
+f <- function(x) -x^3 + 6*x^2
+curve(f, 0, 6, lwd = 3, col = "#1a4b8c", xlab = "Years since protection", ylab = "Population"); points(4, f(4), pch = 19, cex = 1.5, col = "#9a2820")
+abline(v = 4, lty = 3, col = "gray50"); text(4, f(4), "Peak at year 4", pos = 1, offset = 1, col = "#9a2820")
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -2265,7 +2442,7 @@ This example shows how derivatives help identify **when** a system reaches its b
 
 Crop growth responds strongly to irrigation, but the relationship is rarely linear.  
 At low irrigation, plants are water-limited and yield is low.  
-At high irrigation, soils can become waterlogged, nutrients leach out, and roots lose oxygen — reducing yield again.
+At high irrigation, soils can become waterlogged, nutrients leach out, and roots lose oxygen, reducing yield again.
 
 A simple model of **net water benefit** (yield gains minus losses from over-watering) is:
 
@@ -2283,8 +2460,18 @@ Your goal is to find the irrigation level that **maximizes crop benefit while mi
 **a)** Find the irrigation level \(x\) that maximizes \(W(x)\).  
 **b)** Explain why both too little and too much irrigation reduce the benefit.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(W'(x) = 0\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x = 5\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Differentiate:
 \[
@@ -2312,6 +2499,11 @@ Since \(W''(x) = -2 < 0\), the graph is **concave down**, confirming a **maximum
 
 This reflects a common agricultural principle:  
 > **Optimal irrigation balances plant water needs with soil capacity and avoids waste.**
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2327,8 +2519,18 @@ where \(d\) is planting density in **hundreds** of trees per hectare.
 **a)** Find the density that maximizes carbon storage.  
 **b)** Explain the trade-off.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Remember that \(d\) is in *hundreds* of trees.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(d = 6.25\), so 625 trees per hectare
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Differentiate:
 \[
@@ -2348,6 +2550,11 @@ optimal density ≈ **625 trees/ha**.
 **Interpretation:**  
 Low densities under use space and light; very high densities cause strong competition and mortality.  
 The optimal density balances these, maximizing total stand carbon.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2368,8 +2575,18 @@ Q \ge 10 \quad \text{(minimum flow for fish)}.
 **b)** Find the optimal **feasible** release given the constraint.  
 **c)** Interpret.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Find the best \(Q\) first. Then check if it's allowed.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(Q = 25\) m³/s, and it's feasible
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Differentiate:
 \[
@@ -2390,8 +2607,13 @@ So the **optimal feasible release** is \(Q = 25\) m³/s.
 
 **Interpretation:**  
 
-- Here, the ecological constraint \(Q \ge 10\) doesn’t change the optimum—hydro power is maximized at a habitat-safe flow.  
+- Here, the ecological constraint \(Q \ge 10\) doesn’t change the optimum, hydro power is maximized at a habitat-safe flow.  
 - In other contexts, the unconstrained optimum might violate habitat needs, in which case operators would be forced to choose a boundary flow that satisfies ecological requirements.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2418,8 +2640,18 @@ However, the site has a **physical excavation limit**:
 
 ---
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+There are two critical points and two endpoints. Work out \(S\) at all four.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(d = 5\) m, with \(S = 50\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **(a) Find all critical points on \([0,5]\)**
 
@@ -2474,26 +2706,26 @@ S(5) = 4(5^3) - 30(5^2) + 60(5)
 
 1. At \(d_1 \approx 1.382\):
 
-- \(d_1^2 \approx 1.909\)
-- \(d_1^3 \approx 2.641\)
+- \(d_1^2 \approx 1.9098\)
+- \(d_1^3 \approx 2.6393\)
 
 \[
-S(d_1) \approx 4(2.641) - 30(1.909) + 60(1.382)
+S(d_1) \approx 4(2.6393) - 30(1.9098) + 60(1.38197)
 \]
 \[
-\approx 10.564 - 57.27 + 82.92 = 36.21.
+\approx 10.557 - 57.295 + 82.918 = 36.18.
 \]
 
 2. At \(d_2 \approx 3.618\):
 
-- \(d_2^2 \approx 13.089\)
-- \(d_2^3 \approx 47.376\)
+- \(d_2^2 \approx 13.0902\)
+- \(d_2^3 \approx 47.3607\)
 
 \[
-S(d_2) \approx 4(47.376) - 30(13.089) + 60(3.618)
+S(d_2) \approx 4(47.3607) - 30(13.0902) + 60(3.61803)
 \]
 \[
-\approx 189.50 - 392.67 + 217.08 = 13.91.
+\approx 189.443 - 392.705 + 217.082 = 13.82.
 \]
 
 ---
@@ -2505,8 +2737,8 @@ Comparing all values:
 | Depth \(d\) | \(S(d)\) (kg/m²) |
 |------------:|------------------:|
 | \(0\)       | \(0\)             |
-| \(1.382\)   | \(36.21\)         |
-| \(3.618\)   | \(13.91\)         |
+| \(1.382\)   | \(36.18\)         |
+| \(3.618\)   | \(13.82\)         |
 | \(5\)       | **50** (largest)  |
 
 \[
@@ -2535,11 +2767,21 @@ Although \(d \approx 1.382\) gives a **local** maximum, it is **not** the larges
 
 **Interpretation:**  
 Even though the carbon curve has a small “hump” near 1.38 m, the site allows digging deeper.  
-Since carbon continues increasing toward the boundary, the **physical constraint** determines the optimum—not the calculus critical point.
+Since carbon is increasing again as it gets to the boundary, the **physical constraint** determines the optimum, not the calculus critical point.
 
 This illustrates a key optimization theme:
 
 > **Under domain limits, the global optimum often occurs at a boundary, even when interior critical points exist.**
+
+```{r opt-soil-carbon, fig.cap="Carbon stored on the allowed range of depths.", fig.alt="Curve of carbon against depth from 0 to 5 meters. It rises to a small peak of 36 near 1.4, dips to 14 near 3.6, and climbs to 50 at the right-hand end.", echo=FALSE}
+f <- function(x) 4*x^3 - 30*x^2 + 60*x; z <- (5 + c(-1, 1)*sqrt(5))/2
+curve(f, 0, 5, lwd = 3, col = "#1a4b8c", xlab = "Depth (m)", ylab = "Carbon stored", ylim = c(0, 55)); points(c(0, z, 5), f(c(0, z, 5)), pch = 19, cex = 1.4, col = c("gray40", "gray40", "gray40", "#9a2820"))
+text(z[1], f(z[1]), "Local max", pos = 3); text(5, 50, "Global max", pos = 2, col = "#9a2820")
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -2571,8 +2813,18 @@ G(d) = 40d - 2d^2.
 2. Confirm it is a maximum using the second derivative.  
 3. Interpret why this spacing is ecologically ideal.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(G'(d) = 0\), then check the sign of \(G''\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(d = 10\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Differentiate**
 
@@ -2601,6 +2853,10 @@ so \(d = 10\) m maximizes growth.
 **Interpretation**
 
 Ten meters gives enough spacing to reduce competition while maintaining canopy structure.
+
+</details>
+
+</details>
 
 </details>
 
@@ -2637,8 +2893,18 @@ A = xy.
 2. Find the dimensions maximizing area.  
 3. Explain why these dimensions give the largest possible habitat.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(y = 600 - 2x\). Put that into \(A = xy\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x = 150\) m, \(y = 300\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Substitute**
 
@@ -2667,7 +2933,11 @@ y = 600 - 300 = 300.
 **Result**
 
 - \(x = 150\) m  
-- \(y = 300\) m  
+- \(y = 300\) m
+
+</details>
+
+</details>
 
 </details>
 
@@ -2704,8 +2974,18 @@ A = \pi r^2 + 2\pi r h.
 3. Compute the corresponding height \(h\).  
 4. Provide numerical values (in meters).
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Use the volume to get rid of \(h\). The \(\pi\)'s will help you out.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(r = h \approx 5.42\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Use the constraint to eliminate \(h\)**
 
@@ -2759,7 +3039,7 @@ r^3 = \frac{500}{\pi}.
 Numerically:
 
 \[
-r \approx 5.43 \text{ m}.
+r \approx 5.42 \text{ m}.
 \]
 
 ---
@@ -2790,13 +3070,11 @@ h = \frac{500}{\pi r^2}.
 \]
 
 \[
-r^2 \approx 5.43^2 \approx 29.49.
+r^2 \approx 5.42^2 \approx 29.4.
 \]
 
 \[
-h \approx \frac{500}{3.14159 \cdot 29.49}
-       \approx \frac{500}{92.66}
-       \approx 5.40 \text{ m}.
+h \approx \frac{500}{3.1416 \times 29.4} \approx 5.42 \text{ m}.
 \]
 
 ---
@@ -2805,12 +3083,12 @@ h \approx \frac{500}{3.14159 \cdot 29.49}
 
 - **Radius:**  
   \[
-  \boxed{r \approx 5.43\ \text{m}}
+  \boxed{r \approx 5.42\ \text{m}}
   \]
 
 - **Height:**  
   \[
-  \boxed{h \approx 5.40\ \text{m}}
+  \boxed{h \approx 5.42\ \text{m}}
   \]
 
 ---
@@ -2818,7 +3096,17 @@ h \approx \frac{500}{3.14159 \cdot 29.49}
 **Interpretation**
 
 Because the second derivative is **always positive**, surface area is minimized at this single critical point.  
-The optimal open-top tank is almost perfectly **balanced** in height and radius, which minimizes material use while maintaining the required volume.
+The best open-top tank has a height exactly equal to its radius.
+
+```{r opt-open-tank, fig.cap="Surface area against radius for the open tank.", fig.alt="A U-shaped curve of surface area against radius with a marked lowest point near 5.42 meters.", echo=FALSE}
+f <- function(x) pi*x^2 + 1000/x
+curve(f, 2, 12, lwd = 3, col = "#1a4b8c", xlab = "Radius (m)", ylab = "Surface area (square meters)"); points((500/pi)^(1/3), f((500/pi)^(1/3)), pch = 19, cex = 1.5, col = "#9a2820")
+abline(v = (500/pi)^(1/3), lty = 3, col = "gray50"); text((500/pi)^(1/3), f((500/pi)^(1/3)), "Smallest at r = 5.42", pos = 3, offset = 1, col = "#9a2820")
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -2860,8 +3148,18 @@ C(r) \le 500{,}000.
 3. Determine whether the optimal radius is **feasible** given the enforcement budget.  
 4. Explain the ecological meaning of diminishing returns and why “bigger is not always better.”
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Do the budget first. How big can \(r\) be?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(r \approx 3.98\) km. The best radius, 16 km, is too expensive.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Apply the budget constraint**
 
@@ -2961,10 +3259,14 @@ B(r_{\max}) \approx 1900.8 - 315.65 \approx 1585.2.
 
 - The biological optimum (16 km) lies far outside what the enforcement budget can support.  
 - The term \(-5r^3\) models diminishing returns: very large MPAs provide less additional biodiversity benefit per km².  
-- Because surveillance cost grows with perimeter, the **budget**—not ecology—limits final MPA size.
+- Because surveillance cost grows with perimeter, the **budget** (not ecology) limits final MPA size.
 - The optimal feasible design is therefore the **largest radius allowed by the budget constraint**, here about 3.98 km.
 
 This mirrors real-world MPA planning: ecological goals often exceed available financial resources.
+
+</details>
+
+</details>
 
 </details>
 
@@ -3005,8 +3307,18 @@ This creates a trade off: a **larger radius** waters more land but has **much hi
 2. Use the second derivative to determine whether a minimum exists.  
 3. Provide a practical recommendation to the farmer based on the mathematics and context.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Expand it to \(100\pi r^2 + 0.5\pi r^3\). Are either of the critical points positive?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+There's no minimum for \(r > 0\). Use the smallest radius that does the job.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Expand the total cost function (optional for clarity)**
 
@@ -3043,6 +3355,7 @@ Critical points occur when:
 2. \(200 + 1.5r = 0 \quad \Rightarrow \quad r = -\frac{200}{1.5} \approx -133.3\)
 
 **Interpretation:**  
+
 - \(r = 0\) is not physically meaningful for an irrigation system.  
 - The only other critical point is negative and therefore **infeasible**.
 
@@ -3086,6 +3399,10 @@ This aligns with the model: expanding irrigation radius increases cost at an acc
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 
@@ -3099,11 +3416,11 @@ If spacing is too wide, the site may become dominated by invasive grasses, and t
 To explore this trade-off, a restoration team models the **percent of full sunlight** reaching the under-story as a function of the distance \(d\) (in meters) between canopy trees:
 
 \[
-L(d) = 60d - 3d^2.
+L(d) = 12d - 0.6d^2.
 \]
 
-- The linear term \(60d\) reflects the increase in light availability as canopy trees are spaced further apart.
-- The quadratic term \(-3d^2\) captures the diminishing returns and eventual decline: if trees are *too far apart*, under-story plants may be exposed to excessive light, drying out soil and harming shade-tolerant species.
+- The linear term \(12d\) reflects the increase in light availability as canopy trees are spaced further apart.
+- The quadratic term \(-0.6d^2\) captures the diminishing returns and eventual decline: if trees are *too far apart*, under-story plants may be exposed to excessive light, drying out soil and harming shade-tolerant species.
 
 The goal is to find the **optimal spacing** for maximizing usable under-story light.
 
@@ -3116,25 +3433,35 @@ The goal is to find the **optimal spacing** for maximizing usable under-story li
 3. Explain why this spacing makes ecological sense.
 
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(L'(d) = 0\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(d = 10\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Differentiate to find critical points**
 
 \[
-L(d) = 60d - 3d^2.
+L(d) = 12d - 0.6d^2.
 \]
 
 \[
-L'(d) = 60 - 6d.
+L'(d) = 12 - 1.2d.
 \]
 
 Set the derivative equal to zero:
 
 \[
-60 - 6d = 0
+12 - 1.2d = 0
 \quad\Longrightarrow\quad 
-6d = 60
+1.2d = 12
 \quad\Longrightarrow\quad 
 d = 10\ \text{meters}.
 \]
@@ -3146,17 +3473,17 @@ This is the *candidate* for maximum light availability.
 **Step 2: Apply the second derivative test**
 
 \[
-L''(d) = -6.
+L''(d) = -1.2.
 \]
 
 Because:
 
 \[
-L''(10) = -6 < 0,
+L''(10) = -1.2 < 0,
 \]
 
 the function is **concave down** at the critical point.  
-Therefore, \(d = 10\) meters gives a **local (and global) maximum** for under-story light.
+Therefore, \(d = 10\) meters gives a **local (and global) maximum** for under-story light: \(L(10) = 120 - 60 = 60\%\) of full sunlight.
 
 ---
 
@@ -3164,9 +3491,13 @@ Therefore, \(d = 10\) meters gives a **local (and global) maximum** for under-st
 
 - At **smaller spacings** (e.g., 4–6 m), canopy trees shade each other, reducing under-story light.  
 - At **larger spacings** (e.g., 14–18 m), the site becomes too exposed, drying soil and stressing shade-adapted forest species.  
-- The model suggests that **10 meters** strikes the best balance—enough canopy separation to let light penetrate, but not so much that under-story vegetation becomes overexposed.
+- The model suggests that **10 meters** strikes the best balance, enough canopy separation to let light penetrate, but not so much that under-story vegetation becomes overexposed.
 
-This result aligns with many forest restoration guidelines, where **8–12 m spacing** is often recommended to maximize diversity of shade-tolerant plants, early successional shrubs, and tree seedlings.
+Real restoration plans would also look at the species, the slope and the soil before settling on a spacing.
+
+</details>
+
+</details>
 
 </details>
 
@@ -3210,8 +3541,18 @@ l^2 h = 1.5.
 5. Use the **second derivative test** to confirm that you found a minimum.  
 6. Interpret why these dimensions minimize material cost.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One base at $30 per m² and four sides at $20 per m². Then use the volume to get rid of \(h\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(l \approx 1.26\) m, \(h \approx 0.94\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Build the cost function**
 
@@ -3331,6 +3672,10 @@ This trade-off produces a bin that is slightly wider than it is tall, minimizing
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 
@@ -3383,8 +3728,18 @@ where:
 
 7. Explain why this combination of dimensions makes ecological sense.
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Two widths and one length: \(2x + y = 90\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x \approx 7.70\) m, \(y \approx 74.6\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Student-generated constraint**
 
@@ -3513,6 +3868,16 @@ y = 90 - 2x
 This pattern reflects real restoration practices:  
 > Long, continuous buffers near waterways often provide more ecological value than extremely wide buffers that extend far from the water’s edge.
 
+```{r opt-buffer, fig.cap="Benefit against buffer width.", fig.alt="A hill-shaped curve of benefit against width with a marked peak near 7.7 meters.", echo=FALSE}
+f <- function(x) 270*x - 6*x^2 - x^3
+curve(f, 0, 14, lwd = 3, col = "#1a4b8c", xlab = "Width x (m)", ylab = "Ecological benefit"); points((-2 + sqrt(94)), f((-2 + sqrt(94))), pch = 19, cex = 1.5, col = "#9a2820")
+abline(v = (-2 + sqrt(94)), lty = 3, col = "gray50"); text((-2 + sqrt(94)), f((-2 + sqrt(94))), "Best at x = 7.7", pos = 1, offset = 1, col = "#9a2820")
+```
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -3533,7 +3898,7 @@ You are given:
 2L + 2W = 300.
 \]
 
-The expected ecological benefit of the corridor—based on species movement models and habitat suitability metrics—is:
+The expected ecological benefit of the corridor (based on species movement models and habitat suitability metrics) is:
 
 \[
 B(L, W) = 4LW - 0.05L^2.
@@ -3555,8 +3920,18 @@ This function reflects two interacting ecological effects:
    - How does the fencing constraint shape the corridor layout?
 
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(W = 150 - L\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(L \approx 74.1\) m, \(W \approx 75.9\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Use the constraint**
 
@@ -3595,6 +3970,11 @@ A near-square shape maximizes benefit because it increases interior area relativ
 
 - \(L \approx 74.1\) m  
 - \(W \approx 75.9\) m
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -3644,8 +4024,18 @@ d \ge 1 \quad \text{(minimum safe depth)}.
 
 ---
 
-<details>
-<summary><strong>Show Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+When you put in \(A = \frac{600}{d}\), the first term turns into a plain number.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(d = \frac{25}{9} \approx 2.78\) m, \(A = 216\) m²
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Step 1: Substitute the constraint**
 
@@ -3716,6 +4106,15 @@ A^{*} = \frac{600}{d^{*}}
   A^{*} = 216 \text{ m}^2
   \]
 
+```{r opt-wetland-depth, fig.cap="Pollutant removal against depth.", fig.alt="A curve of removal against depth from 1 to 10 meters with a marked peak of about 608 near 2.78 meters.", echo=FALSE}
+f <- function(x) 600 - 3*x + 10*sqrt(x)
+curve(f, 1, 10, lwd = 3, col = "#1a4b8c", xlab = "Depth d (m)", ylab = "Pollutant removal"); points(25/9, f(25/9), pch = 19, cex = 1.5, col = "#9a2820")
+abline(v = 25/9, lty = 3, col = "gray50"); text(25/9, f(25/9), "Best at d = 2.78", pos = 1, offset = 1, col = "#9a2820")
+```
+
+</details>
+
+</details>
 
 </details>
 

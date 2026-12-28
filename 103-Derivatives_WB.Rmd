@@ -17,6 +17,31 @@ For each objective, write one sentence in your own words or a question you still
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Don't look anything up yet. Write what you think, even if you're not sure. You'll come back to this at the end.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+An average rate is over an interval, and an instantaneous rate is at one moment. A derivative is the second one.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. The **average** rate uses two points and tells you how fast something changed over the whole stretch between them. The **instantaneous** rate is how fast it's changing right at one point.
+2. On a **graph** it's the slope of the tangent line. In a **dataset** you estimate it from two measurements close together. With an **equation** you calculate it, using a limit for now and the rules later.
+3. \(\frac{dT}{dt}\) reads as "how fast \(T\) is changing as \(t\) changes". The units come straight off the notation: units of \(T\) over units of \(t\).
+4. One example: how fast a river is rising right now, so you know if you need to move the sandbags tonight or tomorrow.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ## Understanding the Speed of Change
@@ -45,6 +70,36 @@ For each objective, write one sentence in your own words or a question you still
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Finish this sentence: "\_\_\_\_ is changing with respect to \_\_\_\_."
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+One for Lake Washington: water temperature is changing with respect to depth.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Lake Washington:**
+
+| What is changing? | With respect to what? | Why does the speed matter? |
+|:--|:--|:--|
+| Water temperature | Depth | A sharp change over a few meters keeps the top and bottom of the lake from mixing |
+| Water temperature | Time | Fish need time to adjust, so fast warming is harder on them |
+| Algae concentration | Time | If it's growing quickly, you have less time to close the beach |
+
+The same quantity can change with respect to two different things. Temperature is in there twice.
+
+</details>
+
+</details>
+
+</details>
+
+
 
 ---
 
@@ -60,6 +115,32 @@ Using your scenario:
 **Notes:**  
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For the average you need two measurements. For "right now", think of a speedometer.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The average uses the start and the end. The instantaneous rate is how fast it's changing at one moment.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Using algae in the lake:
+
+1. **Average:** 2 mg/L on June 1 and 14 mg/L on June 13 gives \(\frac{14 - 2}{12} = 1\ \frac{\text{mg/L}}{\text{day}}\).
+2. **Instantaneous:** on June 13 the algae might be going up by 3 mg/L a day, because it started slowly and sped up.
+3. **Decisions:** with the average you'd expect 15 mg/L tomorrow. With the rate right now you'd expect about 17. If the beach closes at 16, that matters.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -77,6 +158,39 @@ Sketch a simple curve of your quantity vs. its input (e.g., population vs. time)
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Draw one hill. You'll get all three slopes for free.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Going up is positive, the top is zero, and coming down is negative. The steeper it is, the faster the change.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb3-slope-story, fig.cap="One hill, three slopes.", fig.alt="A hill-shaped population curve against years. A green point on the way up is labeled positive, a black point at the top is labeled zero, and a red point on the way down is labeled negative.", echo=FALSE}
+f <- function(x) 10 + 90*exp(-(x - 5)^2/6)
+curve(f, 0, 10, lwd = 3, col = "#1a4b8c", xlab = "Years", ylab = "Number of rabbits", ylim = c(0, 115))
+points(c(3, 5, 7), f(c(3, 5, 7)), pch = 19, cex = 1.4, col = c("#1a5e3a", "black", "#9a2820"))
+text(3, f(3), "Positive", pos = 2, col = "#1a5e3a"); text(5, f(5), "Zero", pos = 3); text(7, f(7), "Negative", pos = 4, col = "#9a2820")
+```
+
+- **Positive:** "There's plenty of grass and the rabbits are breeding."
+- **Zero:** "Births and deaths are equal, just for a moment."
+- **Negative:** "The foxes have noticed."
+
+**Steepness** is how fast it's happening. A steep section means a lot of change in a short time.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### From Monitoring to Action
@@ -91,6 +205,30 @@ Imagine you only have resources to collect limited data.
 **Notes:**  
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Which one would you want for a yearly report? Which one during an emergency?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Average rates for long-term trends. Instantaneous rates when you have to act now.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. **Average:** when you care about the overall trend. How much forest did we lose per year this decade? Two good measurements will do.
+2. **Instantaneous:** when things are moving fast and you need to decide now. How quickly is this river rising?
+3. **Better estimates:** measurements closer together. A sensor logging every 15 minutes gives you a much better idea of "right now" than a site visit once a month.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -142,9 +280,40 @@ Complete this sentence as a group:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+How long do the planners have? Can you answer that with only the 1.2 m? With only the 4 mm per year?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The snapshot tells us **where we are**, but the derivative tells us **how fast, and in which direction, we're going**. You need both to work out how long you've got.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 1.** The snapshot tells them how high the water is today, so they can see what floods now. It doesn't tell them if the water is rising, falling or staying put. A fast rise makes everything more urgent.
+
+**Step 2.** With only the snapshot, they might build a wall that works today and is too low in 30 years. With only the speed, they don't know how close the water already is to the top of the wall. Say the wall is 1.4 m above the baseline. With both numbers:
+\[
+\frac{1.4 - 1.2}{0.004} = \frac{0.2}{0.004} = 50 \text{ years}
+\]
+
+**Step 3.** If the speed is constant, 50 years is a fair answer. If it's accelerating, they have less than that. A long record shows if it's speeding up. A short one can be fooled by a couple of unusual years.
+
+**Step 4.** "A snapshot tells us **where the system is**, but the derivative tells us **how fast it's changing and in which direction**."
+
+</details>
+
+</details>
+
+</details>
+
+
 ## What Is A Derivative? 
 
-You’ve probably seen derivatives before—even if you didn’t call them that. If you've ever looked at how fast something was growing, declining, or shifting in space or time, you've already been thinking about derivatives.
+You’ve probably used derivatives before without calling them that. If you've ever looked at how fast something was growing or shrinking, that's a derivative.
 
 
 ```{r derivative-terms-table, echo=FALSE}
@@ -180,18 +349,18 @@ knitr::kable(
 )
 ```
 
-Mathematically, the derivative describes the **instantaneous rate of change**—the slope of the tangent line to a curve at a given point.
+The derivative is the **instantaneous rate of change**. On a graph, it's the slope of the tangent line at a point.
 
 
 ### Derivative Notation: Speaking the Language of Change
 
-In calculus, there are several common notations used to represent the **derivative**—the instantaneous rate of change of a function. Understanding these notations is key to reading and writing mathematics fluently, especially when interpreting real-world problems in environmental science.
+There are several ways to write a derivative, and you'll see all of them. They all mean the same thing.
 
 ---
 
 #### Common Derivative Notations
 
-Let’s say we have a function, we could right this as:
+Let’s say we have a function, we could write this as:
 
 $$
 f(x) = something\ with\ x's \ in\ it \\
@@ -217,7 +386,7 @@ We can then write the notation of the derivative  with respect to \( x \) in sev
 
 #### The Derivative as an Operator
 
-The notation \( \frac{d}{dx} \) is not just a symbol—it’s an **operator**. That means it **acts on** a function to produce another function: the derivative.
+The notation \( \frac{d}{dx} \) is an **operator**. It **acts on** a function and gives you back another function, the derivative.
 
 Think of it this way:
 
@@ -241,7 +410,7 @@ $$
 
 ### Snapshots vs speed of change
 
-We’ve seen examples where snapshots (a single measurement) and speed (how fast something changes) both matter. The derivative is the mathematical tool that lets us capture that “speed of change” precisely.
+A snapshot is a single measurement. The speed is how fast it's changing. We need both, and the derivative is how we get the second one.
 
 ---
 
@@ -250,11 +419,33 @@ We’ve seen examples where snapshots (a single measurement) and speed (how fast
 **Prompt:**  
 Complete this thought:  
 
-> *A derivative is not just a formula — it’s a way of describing ________.*  
+> *A derivative is a way of describing ________.*  
 
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What do the units of a derivative always look like?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"...a way of describing **how fast something is changing at one moment**."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Any version that has *how fast* and *at one moment* in it is good. If you also said *in which direction*, even better, because the sign tells you that.
+
+</details>
+
+</details>
+
+</details>
+
 
 ## Average Rate of Change
 
@@ -293,6 +484,47 @@ $$\frac{f(b) - f(a)}{b - a}$$
 **Notes:** <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Pick easy points. \(x = 0\) and \(x = 2\) are nice. Read their heights off the graph.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It depends on your points. From \(x = 0\) to \(x = 2\) it's 2.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+I'll take \(x = 0\) and \(x = 2\).
+
+\(f(0) = 5\) and \(f(2) = -4 + 8 + 5 = 9\), so:
+\[
+\frac{f(2) - f(0)}{2 - 0} = \frac{9 - 5}{2} = 2
+\]
+
+**Sign:** positive, so overall the function went up between those points.
+
+**Sentence:** "Between \(x = 0\) and \(x = 2\), the function goes up by 2 for every 1 across, on average."
+
+Now try \(x = 1\) and \(x = 3\). Both have a height of 8, so the average rate is **zero**, even though the curve went up to 9 and came back down. An average can hide things.
+
+```{r wb3-secants, fig.cap="Two secant lines on the same curve.", fig.alt="The parabola negative x squared plus 4x plus 5 from 0 to 6. A red secant line joins 0, 5 and 2, 9 with slope 2. A green secant line joins 1, 8 and 3, 8 and is flat.", echo=FALSE}
+f <- function(x) -x^2 + 4*x + 5
+curve(f, 0, 6, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)", ylim = c(-8, 11)); grid()
+segments(0, 5, 2, 9, lwd = 3, lty = 2, col = "#9a2820"); points(c(0, 2), c(5, 9), pch = 19, col = "#9a2820", cex = 1.3)
+segments(1, 8, 3, 8, lwd = 3, lty = 2, col = "#1a5e3a"); points(c(1, 3), c(8, 8), pch = 19, col = "#1a5e3a", cex = 1.3)
+legend("bottomleft", c("Slope 2", "Slope 0"), col = c("#9a2820", "#1a5e3a"), lwd = 3, lty = 2, bty = "n")
+```
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Practice: Environmental Table
@@ -315,6 +547,36 @@ The table below shows the amount of carbon stored in forest soil over time.
 **Notes:** <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Three separate rise-over-runs. Is the third one just the average of the first two?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+2000 to 2005: 0.14. 2005 to 2010: 0.04. 2000 to 2010: 0.09. All in kg/m² per year.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**2000 to 2005:** \(\dfrac{4.8 - 4.1}{5} = \dfrac{0.7}{5} = 0.14\ \dfrac{\text{kg/m}^2}{\text{year}}\)
+
+**2005 to 2010:** \(\dfrac{5.0 - 4.8}{5} = \dfrac{0.2}{5} = 0.04\ \dfrac{\text{kg/m}^2}{\text{year}}\)
+
+**2000 to 2010:** \(\dfrac{5.0 - 4.1}{10} = \dfrac{0.9}{10} = 0.09\ \dfrac{\text{kg/m}^2}{\text{year}}\)
+
+**In words:** the soil gained carbon the whole time, but the gain slowed right down in the second five years. The 10-year average hides that slowdown.
+
+The third one *is* the average of the first two here, but only because both intervals are 5 years long.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Practice: Application to Sea Level
@@ -336,12 +598,50 @@ where $S(t)$ is in millimeters and $t$ is years since 2000.
 **Notes:** <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(t\) is years since 2000. So what's \(t\) in 2010?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+3.2 mm per year
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+2010 is \(t = 10\) and 2020 is \(t = 20\).
+
+\(S(10) = 3.2(10) + 45 = 77\) and \(S(20) = 3.2(20) + 45 = 109\), so:
+\[
+\frac{109 - 77}{20 - 10} = \frac{32}{10} = 3.2\ \frac{\text{mm}}{\text{year}}
+\]
+
+**Meaning:** sea level goes up by 3.2 mm every year in this model.
+
+**Shortcut:** yes. It's a straight line, so the average rate is always the slope, 3.2. You could have read it straight off the equation.
+
+**Sketch:** the secant line sits right on top of the function.
+
+```{r wb3-sealevel-secant, fig.cap="The secant line lies on top of a linear function.", fig.alt="Straight rising line of sea level in millimeters against years since 2000. Points at 10, 77 and 20, 109 are joined by a dashed red secant line that lies exactly on the blue line.", echo=FALSE}
+curve(3.2*x + 45, 0, 25, lwd = 6, col = "#9db8dc", xlab = "Years since 2000", ylab = "Sea level (mm)")
+segments(10, 77, 20, 109, lwd = 3, lty = 2, col = "#9a2820"); points(c(10, 20), c(77, 109), pch = 19, col = "#9a2820", cex = 1.4)
+```
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ::: promptbox
 **Environmental Application - A Visual View**
 
-![Figure: Sea Level Rise](images/sea_level.png){fig.alt='Line graph showing changes in global mean sea level from 1993 to 2023. The black line (NASA) shows total sea level rise, increasing from near 0 mm in 1993 to over 110 mm in 2023. Two contributing factors are plotted: blue line (JPL) shows added ocean mass from mostly land ice melt, rising steadily from about 20 mm in 2003 to over 60 mm in 2023; red line (SIO) shows thermal expansion, rising from near 0 mm in 2003 to about 40 mm in 2023. The purple shaded region (Mass + steric) closely matches the black line. Together, the figure shows that sea level rise is explained by added water plus thermal expansion.'}
+![Figure: Sea Level Rise](images/sea_level.png){fig.alt='Line graph showing changes in global mean sea level from 1993 to 2023. The black line (NASA) shows total sea level rise, increasing from near 0 mm in 1993 to over 110 mm in 2023. Two contributing factors are plotted: blue line (JPL) shows added ocean mass from mostly land ice melt, rising from about 24 mm in 2005 to over 60 mm in 2023; red line (SIO) shows thermal expansion, rising from about 10 mm in 2005 to about 33 mm in 2023. The purple shaded region (Mass + steric) closely matches the black line. Together, the figure shows that sea level rise is explained by added water plus thermal expansion.'}
 
 **Discussion Questions**
 
@@ -395,17 +695,63 @@ where $S(t)$ is in millimeters and $t$ is years since 2000.
 
 -   If this were a smooth function $S(t)$ representing sea level at year $t$, what would the *derivative* $S'(t)$ represent?
 -   What would a plot of the average rate of change look like?
--   What would happen if we looked at the average rate of change over shorter and shorter periods? How would this chang the way a plot of the rate of change look like?
+-   What would happen if we looked at the average rate of change over shorter and shorter periods? How would this change what a plot of the rate of change looks like?
 
 **Reflection Prompt**
 Describe a situation in your area of interest (marine biology, forestry, climate science, etc.) where an average rate of change is used. What does it tell you, and what might it leave out?
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Read the black line where it crosses each gridline. Your numbers only need to be within a few mm.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+About 3 mm per year overall. The five-year rates go up from about 2 to about 4 mm per year, so the rise is speeding up.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1. The trend:** sea level has been rising since 1993, with some wiggles. It's close to linear, but it gets steeper toward the end.
+
+**2. Average rate:** I read about 18 mm in 1995 and 96 mm in 2020:
+\[
+\frac{96 - 18}{25} = \frac{78}{25} \approx 3.1\ \frac{\text{mm}}{\text{year}}
+\]
+
+**3. In context:** over those 25 years the ocean went up by about 3 mm a year. A planner can use that to estimate how high the water will be when a new building is 30 years old.
+
+**4. Acceleration:** my readings, so yours will be a bit different:
+
+| Time interval | Start (mm) | End (mm) | Avg. rate (mm/year) |
+|:--|:--:|:--:|:--:|
+| 1995–2000 | 18 | 28 | 2.0 |
+| 2000–2005 | 28 | 43 | 3.0 |
+| 2005–2010 | 43 | 58 | 3.0 |
+| 2010–2015 | 58 | 76 | 3.6 |
+| 2015–2020 | 76 | 96 | 4.0 |
+| 2020–2025 | 96 | Data stops at about 118, near the start of 2024 | About 5.5, over 4 years |
+
+The rate is going up, so sea level rise is **accelerating**. Go easy on the last row. It's a short interval that ends on a jump.
+
+**5. Derivatives:** \(S'(t)\) is how fast sea level is rising in year \(t\), in mm per year. A plot of the average rates would be a set of steps, climbing from about 2 to about 4 or more. With shorter and shorter intervals the steps would get narrower. The plot would also get a lot noisier, because it would start picking up every little wiggle in the data. For a smooth function it would settle down to \(S'(t)\).
+
+**Reflection:** one example is tree rings. The average ring width over 50 years tells you roughly how quickly the tree grew. It leaves out the drought year when it hardly grew at all.
+
+</details>
+
+</details>
+
+</details>
+
+
 
 
 ## Instantaneous Rate of Change
 
-The instantaneous rate of change tells us how fast something is changing at a *specific moment*. Unlike the average rate, which looks at an interval, the instantaneous rate captures the slope of the tangent line at a single point. This is the essence of a derivative.
+The instantaneous rate of change tells us how fast something is changing at a *specific moment*. The average rate needs an interval. The instantaneous rate is the slope of the tangent line at one point, and that's the derivative.
 
 ---
 
@@ -431,6 +777,35 @@ points(2010, f(2010), pch = 19, col = "red")
 
 **Notes:** <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Put your pen flat against the curve at the red point. Which way does it tilt?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's how fast sea level was rising in 2010, about 0.4 mm per year for this curve.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**The slope at 2010** is how fast sea level is rising *in* 2010. This curve is \(f(x) = 0.02(x - 2000)^2 + 5\). Going a tiny step past 2010:
+\[
+\frac{f(2010.01) - f(2010)}{0.01} \approx 0.4\ \frac{\text{mm}}{\text{year}}
+\]
+
+**Tangent and secant:** a secant line goes through two points on the curve and gives an average. The tangent just touches at one point and gives the rate right there.
+
+**Other settings:** for a glacier's length, a negative slope means it's retreating. For a population, the slope is births minus deaths. For a pollutant, a negative slope means it's clearing.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -558,6 +933,45 @@ grid()
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Find the flat spots first. The sign can only change where the curve is flat.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Positive at the left and right ends, negative through the middle. It's flat near \(x = 1.7\) and again near \(x = 8.6\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Zero:** at the top of the first hill, near \(x = 1.7\), and at the bottom of the dip, near \(x = 8.6\). There's also a stretch around \(x = 5\) to \(5.6\) that's almost flat.
+
+**Positive:** before \(x = 1.7\) and after \(x = 8.6\). **Negative:** most of the stretch in between.
+
+**Fastest:** it climbs fastest at the two ends. It falls fastest near \(x = 3\) and again near \(x = 7.4\).
+
+**A story:** say it's a fish population. It grows quickly, peaks, then crashes when the food runs out. There's a pause in the middle, then it falls again. Near \(x = 8.6\) it hits its lowest point and starts to recover.
+
+**The derivative:** put a point on zero wherever the original is flat, then ask what happens to the slope in between.
+
+```{r wb3-tangent-hunt-derivative, fig.cap="The curve and its derivative.", fig.alt="Two stacked graphs over x from 0 to 10. The top shows the original curve with a peak near 1.7, a nearly flat stretch near 5, and a low near 8.6. The bottom shows its derivative, which starts near 3, crosses zero near 1.7, dips to about negative 1.3 near 3, just touches zero near 5.3, dips again near 7.4, and crosses zero near 8.6 on its way up.", echo=FALSE, fig.height=6}
+op <- par(mfrow = c(2, 1), mar = c(4, 4, 1, 1))
+curve(0.04*(x - 5)^3 - 0.9*(x - 5) + 0.8*sin(1.2*x) + 8, 0, 10, n = 400, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)")
+abline(v = c(1.685, 8.568), lty = 3, col = "gray40")
+curve(0.12*(x - 5)^2 - 0.9 + 0.96*cos(1.2*x), 0, 10, n = 400, lwd = 3, col = "#9a2820", xlab = "x", ylab = "f'(x)")
+abline(h = 0, col = "gray60"); abline(v = c(1.685, 8.568), lty = 3, col = "gray40")
+par(op)
+```
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Practice: Bear Growth Scenario
@@ -577,6 +991,39 @@ Now try sketching the derivative, or the rate of change of the bear's weight.
  <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+When does a cub grow the fastest? What about a 20-year-old bear? And what do bears do in winter?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Steepest when it's young, flat when it's full grown, and yes, it can be negative. Bears lose weight every winter.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Steepest:** in its first few years. **Flattens out:** once it's an adult. **Negative:** every winter while it's hibernating, and in a bad year for food.
+
+Here's the simple version, which ignores the winters. The derivative is highest where the weight curve is steepest, and drops toward zero as the bear stops growing.
+
+```{r wb3-bear, fig.cap="A made-up bear: its weight and how fast it is gaining.", fig.alt="Two stacked graphs against age from 0 to 15 years. Weight rises in an S shape and levels off at 200 kilograms. The derivative is a hump that peaks at age 4 and falls toward zero.", echo=FALSE, fig.height=6}
+op <- par(mfrow = c(2, 1), mar = c(4, 4, 1, 1)); W <- function(x) 200/(1 + exp(-0.8*(x - 4)))
+curve(W, 0, 15, lwd = 3, col = "#1a4b8c", xlab = "Age (years)", ylab = "Weight (kg)"); abline(v = 4, lty = 3)
+curve(0.8*W(x)*(1 - W(x)/200), 0, 15, lwd = 3, col = "#9a2820", xlab = "Age (years)", ylab = "Rate (kg per year)"); abline(v = 4, lty = 3)
+par(op)
+```
+
+**Why managers care:** if young bears are still gaining weight but the gain is slowing down earlier than it should, that's a warning about food. You'd see it in the rate before you'd see it in the weight.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### From a's and b's to a's and h's
@@ -590,6 +1037,39 @@ $$
 
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(h\) is just the gap between \(a\) and \(b\). Write that as an equation.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h = b - a\), so \(b = a + h\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Swap those two things into the formula:
+
+- \(b - a\) on the bottom becomes \(h\).
+- \(f(b)\) on the top becomes \(f(a+h)\).
+
+\[
+\frac{f(b)-f(a)}{b-a} = \frac{f(a+h)-f(a)}{h}
+\]
+
+It's the same two points and the same slope. We do it this way because now the size of the step has its own letter, and we can shrink it.
+
+For example, from \(a = 3\) to \(b = 5\), the step is \(h = 2\), and \(5\) is just \(3 + 2\).
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -622,6 +1102,38 @@ with $h = 1$.
  <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For Day 4 you need Day 5. For Day 6 you need...
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(-0.05\ \frac{\text{mg/L}}{\text{day}}\) on Day 4 and Day 5. You can't do Day 6 this way.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Day 4:** \(\dfrac{8.10 - 8.15}{1} = -0.05\ \dfrac{\text{mg/L}}{\text{day}}\)
+
+**Day 5:** \(\dfrac{8.05 - 8.10}{1} = -0.05\ \dfrac{\text{mg/L}}{\text{day}}\)
+
+**Day 6:** the formula needs Day 7, and we don't have it. (You could look backward to Day 5 instead, and you'd get \(-0.05\) again.)
+
+**In words:** the lake is losing about 0.05 mg/L of dissolved oxygen a day.
+
+**More measurements** let you use a smaller \(h\). With hourly data you'd see the oxygen go up in daylight and down at night, which daily data misses completely.
+
+**Average or instantaneous?** Strictly, it's an average over one day. If not much happens within a day, it's a good estimate of the instantaneous rate.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Instantaneous vs. Average
@@ -640,6 +1152,34 @@ Compare these two statements:
 
 **Notes:** <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Which one has two dates in it?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Statement 1 is the average. Statement 2 is the instantaneous rate.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1** covers 2000 to 2010, so it's an average. **2** is about one day, so it's instantaneous.
+
+**What both tell you:** the glacier retreats 20 m in a typical year, but on January 1st it was only going at 3.5 m per year. If it was that slow in the middle of winter, it must have been going a lot *faster* than 20 at other times, probably in summer.
+
+**Why it matters:** someone planning for the next 50 years wants the average. Someone setting up a camp near the ice front in July wants to know what it's doing that week.
+
+**Other examples:** your average speed on I-5 compared with the speedometer, a year's rainfall compared with one storm, and average river flow compared with the flow during a flood.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -681,6 +1221,35 @@ Lets pick a specific day $a=250$ (**day 250** ≈ early Sep).
 **Notes:** <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Put the units on it. What are the units of \(D\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(D(250)\) is the hours of daylight on day 250, about 13.1. The rate is \(\frac{D(a+h) - D(a)}{h}\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**\(D(a)\)** is the number of hours of daylight on day 250:
+\[
+D(250) = 12.25 + 3.75\cos\left(\frac{2\pi}{365}(78)\right) \approx 13.1 \text{ hours}
+\]
+
+**Average rate:** \(\dfrac{D(a+h) - D(a)}{h}\), in hours per day.
+
+**Why instantaneous?** The days don't shorten at a steady pace. They hardly change in June and they change quickly in September. An average over a couple of months would blur that together.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### From Average to Instant: The Difference Quotient
@@ -691,9 +1260,9 @@ Write the average rate of change of daylight hours between day $a$ and day $a+h$
 
 | Day of Year | Daylight Hours (hrs) |
 |:-----------:|:--------------------:|
-| 250         | 13.26                |
-| 260         | 12.61                |
-| 270         | 11.96                |
+| 250         | 13.10                |
+| 260         | 12.46                |
+| 270         | 11.82                |
 
 
 $$
@@ -705,6 +1274,34 @@ $$
 
 **Notes:** <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Day 260 minus Day 250. Do you expect a positive or a negative number in September?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+About \(-0.064\) hours per day, or nearly 4 minutes less daylight every day
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+\frac{D(260) - D(250)}{10} = \frac{12.46 - 13.10}{10} = \frac{-0.64}{10} = -0.064\ \frac{\text{hours}}{\text{day}}
+\]
+
+**The numerator** is how much daylight changed over those 10 days. We lost 0.64 of an hour, about 38 minutes.
+
+**Units:** hours of daylight per day. In minutes, \(-0.064 \times 60 \approx -3.8\) minutes per day.
+
+</details>
+
+</details>
+
+</details>
+
 
 ::: promptbox
 **Step 2 — Shrink the Interval:**
@@ -718,9 +1315,9 @@ So if we use the data below we can see we are shrinking our $h$ getting it close
 
 | Day of Year | Daylight Hours (hrs) |
 |:-----------:|:---------------------:|
-| 250         | 13.259               |
-| 251         | 13.195               |
-| 252         | 13.131               |
+| 250         | 13.098               |
+| 251         | 13.035               |
+| 252         | 12.972               |
 
 Calculate the average rate of change with an $h=1$
 
@@ -729,9 +1326,9 @@ What if we shrink the interval even further and make $h=0.01$
 
 | Day of Year | Daylight Hours (hrs) |
 |:-----------:|:---------------------:|
-| 250.00      | 13.259240             |
-| 250.01      | 13.258602             |
-| 250.02      | 13.257965             |
+| 250.00      | 13.097934             |
+| 250.01      | 13.097305             |
+| 250.02      | 13.096676             |
 
 
 <div class="writein"></div>
@@ -744,21 +1341,57 @@ What if we shrink the interval even further and make $h=0.01$
 | h       | Average Rate of Change (hrs/day) |
 |:--------:|:---------------------------------:|
 | 365     | 0.000000                         |
-| 300     | 0.009487                         |
-| 200     | -0.002907                        |
-| 100     | -0.046478                        |
-| 50      | -0.062121                        |
-| 10      | -0.064676                        |
-| 1       | -0.063844                        |
-| 0.1     | -0.063732                        |
-| 0.01    | -0.063721                        |
-| 0.001   | -0.063720                        |
-| 0.00001 | -0.063720                        |
+| 300     | 0.009362                         |
+| 200     | -0.002869                        |
+| 100     | -0.045867                        |
+| 50      | -0.061303                        |
+| 10      | -0.063825                        |
+| 1       | -0.063004                        |
+| 0.1     | -0.062894                        |
+| 0.01    | -0.062883                        |
+| 0.001   | -0.062881                        |
+| 0.00001 | -0.062881                        |
 
 <div class="writein"></div>
->Technically what have found here is an **estimate** for the instantaneous rate of change at a point
+>Technically what we have found here is an **estimate** for the instantaneous rate of change at a point
 
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Same formula each time. Only \(h\) is getting smaller. What would you be dividing by if \(h\) was 0?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h = 1\) gives \(-0.063\). \(h = 0.01\) gives about \(-0.063\) as well. The rates are settling down.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**With \(h = 1\):**
+\[
+\frac{13.035 - 13.098}{1} = -0.063\ \frac{\text{hours}}{\text{day}}
+\]
+
+**With \(h = 0.01\):**
+\[
+\frac{13.097305 - 13.097934}{0.01} = \frac{-0.000629}{0.01} = -0.0629\ \frac{\text{hours}}{\text{day}}
+\]
+
+**Why not \(h = 0\)?** You'd get \(\frac{0}{0}\), which isn't a number. There's no change if you don't go anywhere.
+
+**In words:** the limit brings the two days closer and closer together and asks what number the rate is heading for.
+
+**The table:** at the top, \(h = 365\) gives exactly 0. You've gone a full year and you're back where you started, so *on average* nothing changed. That's true, and no use at all. At the bottom, the numbers stop changing at \(-0.062881\). That's our estimate of \(D'(250)\).
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -769,7 +1402,7 @@ Using the plot below, sketch:
 - The secant at day 250 with $h=365$
 - Now draw another secant with $h=300$
 - Now draw it with $h=50$
-- Finally sketch the **tangent** at $h=250$
+- Finally sketch the **tangent** at day $250$
 
 >Remember the average rate of change equation is just *rise over run* or the slope of the secant lines, so the slopes of the lines are what tell us the rate of change
 
@@ -815,6 +1448,43 @@ for (i in seq_along(h_vals)) {
 }
 ```
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Where is day \(250 + 365\)? Put a dot there, and join it to day 250.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The first one is flat. As \(h\) shrinks, the line tips over until it lies along the curve at day 250.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb3-daylight-secants, fig.cap="Secant lines from day 250 with smaller and smaller h.", fig.alt="Two years of daylight hours as a wave. Three dashed secant lines start at day 250. The one with h of 365 is flat, the one with h of 300 slopes slightly up, and the one with h of 50 slopes steeply down. A solid red tangent line at day 250 is almost the same as the line for h of 50.", echo=FALSE}
+D <- function(t) 12.25 + 3.75*cos(2*pi/365*(t - 172)); a <- 250; hs <- c(365, 300, 50); cl <- c("gray50", "#a36a00", "#1a5e3a")
+curve(D, 1, 730, n = 1000, lwd = 3, col = "#1a4b8c", xlab = "Day (t)", ylab = "Daylight (hours)", ylim = c(8, 17.5))
+for (i in 1:3) { segments(a, D(a), a + hs[i], D(a + hs[i]), lwd = 2.5, lty = 2, col = cl[i]); points(a + hs[i], D(a + hs[i]), pch = 19, col = cl[i]) }
+m <- -3.75*2*pi/365*sin(2*pi/365*(a - 172)); segments(a - 60, D(a) - 60*m, a + 70, D(a) + 70*m, lwd = 3, col = "#9a2820"); points(a, D(a), pch = 19, cex = 1.4)
+legend("top", c("h = 365", "h = 300", "h = 50", "Tangent"), col = c(cl, "#9a2820"), lwd = 3, lty = c(2, 2, 2, 1), horiz = TRUE, bty = "n", cex = 0.85)
+```
+
+| Line | Slope (hours per day) |
+|:--|:--:|
+| \(h = 365\) | 0 |
+| \(h = 300\) | 0.0094 |
+| \(h = 50\) | \(-0.0613\) |
+| Tangent | \(-0.0629\) |
+
+By \(h = 50\) you can hardly tell the secant from the tangent.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Read What the Slope Means
 
 ::: promptbox
@@ -828,6 +1498,30 @@ Using your numerical/visual estimate of $D'(a)$:
 **Notes:** <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Think about what the days are doing in March, in June and in October.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Positive: days getting longer. Negative: days getting shorter. Zero: the longest or the shortest day.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **\(D'(a) > 0\):** each day has more daylight than the one before. That's from late December to late June.
+- **\(D'(a) < 0\):** the days are getting shorter. That's from late June to late December. Day 250 is in September and we got \(-0.063\), so it fits.
+- **\(D'(a) \approx 0\):** we're at a solstice. The curve is at its top or its bottom, and the day length hardly changes for a couple of weeks.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Why Limits Matter (Wrap-Up)
@@ -839,9 +1533,31 @@ Explain—in your own words—why the **limit** is essential for defining the **
 **Notes:** <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What goes wrong if you use one day? What goes wrong if you use two?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+One day gives you \(\frac{0}{0}\). Two days gives you an average. The limit gets you the rate at a single moment.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Here's one version: "If I compare day 250 with another day, I get an average over the days in between. If I compare day 250 with itself, I get \(\frac{0}{0}\). The limit lets me bring the second day as close as I like without landing on the first, and see what the rate settles down to. For Seattle that's about \(-0.063\) hours per day."
+
+</details>
+
+</details>
+
+</details>
+
+
 ## Introducing Limit Notation
 
-We now need a way to **formalize** what happens as we “zoom in” on a function — this is where the idea of a **limit** comes in.  
+We need a way to write down what happens as we “zoom in” on a function. That's what a **limit** is for.  
 
 ---
 
@@ -863,6 +1579,34 @@ This “approaching behavior” is what we call the **limit**.
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+4.9, 4.99, 4.999... what's next?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+5 mg/L
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+\lim_{x \to 1} C(x) = 5\ \frac{\text{mg}}{\text{L}}
+\]
+
+The closer we get to 1 km, the closer the concentration gets to 5. Notice that we never measured *at* 1 km. The limit is about where the numbers are heading.
+
+These points all come from the upstream side. To be sure of the limit, we'd want to check it from the other side as well.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Symbol and Words
@@ -882,6 +1626,32 @@ The formal symbol is:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Read it out loud, left to right.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"The limit, as \(x\) approaches \(a\), of \(f(x)\)."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **The arrow** means "gets closer and closer to". It doesn't mean "equals".
+- **\(a\)** is the input value we're heading toward.
+- **\(f(x)\)** is approaching the limit. It's an output, a height on the graph.
+
+With the river, \(x \to 1\) km and \(C(x) \to 5\) mg/L.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Why Not Just Plug In?
@@ -897,6 +1667,37 @@ $$
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Try it. Put \(h = 0\) into the top and then the bottom.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+You get \(\frac{0}{0}\), which is undefined
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+\frac{f(a+0) - f(a)}{0} = \frac{f(a) - f(a)}{0} = \frac{0}{0}
+\]
+
+You can't divide by zero, so we have to do some algebra first. Once the \(h\) on the bottom has cancelled, you *can* put in \(h = 0\).
+
+For \(f(x) = x^2\) at \(a = 3\):
+\[
+\frac{(3+h)^2 - 9}{h} = \frac{6h + h^2}{h} = 6 + h \quad\rightarrow\quad 6
+\]
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### One-Sided Limits
@@ -911,6 +1712,37 @@ We can approach a point from the **left** (\(a^-\)) or from the **right** (\(a^+
 **Notes:**  
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For the second one, think of something that changes in an instant, like a gate opening.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Same: any unbroken curve. Different: a jump, like the flow below a dam when the gates open.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb3-one-sided, fig.cap="Left and right limits that agree, and ones that do not.", fig.alt="Two graphs. On the left a smooth curve passes through a point at x equals 2, approached from both sides. On the right river flow stays at 20, then jumps to 60 at time 2, with an open circle at 20 and a filled circle at 60.", echo=FALSE, fig.width=9, fig.height=3.8}
+op <- par(mfrow = c(1, 2), mar = c(4, 4, 2, 1))
+curve(1 + 0.5*x^2, 0, 4, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)", main = "Same"); points(2, 3, pch = 19, col = "#9a2820", cex = 1.4)
+plot(NA, xlim = c(0, 4), ylim = c(0, 80), xlab = "Time (hours)", ylab = "River flow", main = "Different")
+segments(0, 20, 2, 20, lwd = 3, col = "#1a4b8c"); segments(2, 60, 4, 60, lwd = 3, col = "#1a4b8c")
+points(2, 20, pch = 21, bg = "white", col = "#9a2820", cex = 1.5, lwd = 2); points(2, 60, pch = 19, col = "#9a2820", cex = 1.5)
+par(op)
+```
+
+**Different:** a dam opens its gates at 2 hours. Coming from the left, the flow is 20. Coming from the right, it's 60. They don't agree, so the limit at 2 hours doesn't exist.
+
+</details>
+
+</details>
+
+</details>
+
 
 ## From Average to Instantaneous: The Role of Limits
 
@@ -960,6 +1792,48 @@ Start with the average rate formula:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+At step 2, if \(h = b - a\), what is \(b\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(b = a + h\). Setting \(h = 0\) gives \(\frac{0}{0}\), and the limit gets around it.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.** The numerator, \(f(b) - f(a)\), is how much the output changed. The denominator, \(b - a\), is how much the input changed.
+
+**2.** \(h = b - a\), so \(b = a + h\).
+
+**3.** Swap them in:
+\[
+\frac{f(b) - f(a)}{b - a} = \frac{f(a+h) - f(a)}{h}
+\]
+It's still the average rate, because it's the same two points.
+
+```{r wb3-a-plus-h, fig.cap="The same secant line, labeled with a and h.", fig.alt="A rising curve with points at a and a plus h joined by a dashed secant line. A horizontal segment is labeled h and a vertical segment is labeled f of a plus h minus f of a.", echo=FALSE}
+f <- function(x) 1 + 0.4*x^2
+curve(f, 0, 4.6, lwd = 3, col = "#1a4b8c", xlab = "", ylab = "f(x)", xaxt = "n", yaxt = "n", ylim = c(0, 9.5))
+axis(1, c(1.5, 3.8), c("a", "a + h")); segments(1.5, f(1.5), 3.8, f(3.8), lwd = 3, lty = 2, col = "#9a2820")
+segments(1.5, f(1.5), 3.8, f(1.5), lwd = 2, col = "gray40"); segments(3.8, f(1.5), 3.8, f(3.8), lwd = 2, col = "gray40")
+points(c(1.5, 3.8), f(c(1.5, 3.8)), pch = 19, cex = 1.4, col = "#9a2820"); text(2.65, f(1.5), "h", pos = 1); text(3.8, 4, "f(a+h) - f(a)", pos = 4, xpd = TRUE, cex = 0.85)
+```
+
+**4.** With \(h = 0\) you get \(\frac{0}{0}\). The limit asks what the slope is *heading for* as \(h\) shrinks, so we never have to divide by zero.
+
+**5.** Put the limit in front and you have the derivative.
+
+</details>
+
+</details>
+
+</details>
+
+
 
 
 ::: promptbox
@@ -970,6 +1844,34 @@ Let's annotate this equation so we know what everything is and what to do with i
    \]  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+There are four things to label: the limit, the top, the bottom and the left-hand side.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+"The slope at \(a\) is what the average rate settles down to as the step \(h\) shrinks to nothing."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Piece | What it is | What to do with it |
+|:--|:--|:--|
+| \(f'(a)\) | The slope at \(x = a\) | This is what you're after |
+| \(\lim_{h \to 0}\) | Shrink the step | Do this **last** |
+| \(f(a+h)\) | The height one step further on | Replace every \(x\) with \((a+h)\) |
+| \(f(a)\) | The height where you are | Replace every \(x\) with \(a\) |
+| \(h\) on the bottom | The size of the step | Cancel it before you take the limit |
+
+</details>
+
+</details>
+
+</details>
+
 
 ## Finding the Derivative Using the Limit Definition of a Derivative
 
@@ -1006,6 +1908,36 @@ We want to find the derivative at \(x = 2\).
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Replace every \(a\) with a 2. Don't touch the \(h\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(2) = \lim_{h \to 0} \frac{(2+h)^2 - 2^2}{h}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Start with \(a = 2\):
+\[
+f'(2) = \lim_{h \to 0} \frac{f(2+h) - f(2)}{h}
+\]
+
+The rule is "square whatever is in the brackets", so:
+\[
+f'(2) = \lim_{h \to 0} \frac{(2+h)^2 - (2)^2}{h}
+\]
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 2: Expand the Numerator
@@ -1026,6 +1958,33 @@ f(2+h) - f(2)
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\((2+h)^2\) is \((2+h)(2+h)\). There should be three terms.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(4h + h^2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(f(2+h) = (2+h)(2+h) = 4 + 4h + h^2\)
+2. \(f(2) = 4\)
+3. \((4 + 4h + h^2) - 4\)
+4. \(4h + h^2\)
+
+The numbers without an \(h\) should always cancel here. If they don't, go back and look for a mistake.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 3: Simplify the Difference Quotient
@@ -1045,6 +2004,30 @@ Now substitute your numerator back into:
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What do both terms on the top have in common?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(4 + h\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(\dfrac{4h + h^2}{h} = \dfrac{h(4 + h)}{h}\)
+2. The \(h\) cancels and leaves \(4 + h\).
+3. It's helpful because the \(h\) on the bottom was the problem. With that gone, we can put in \(h = 0\).
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Step 4: Take the Limit
@@ -1060,6 +2043,32 @@ Finally, take the limit as \(h \to 0\).
 <div class="writein"></div>
 >You've found the **derivative at a point** $a=2$
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Now you can put in \(h = 0\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(2) = 4\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(2) = \lim_{h \to 0} (4 + h) = 4 + 0 = 4
+\]
+
+The tangent line at \((2, 4)\) has a slope of 4. At that point the function goes up by 4 for every 1 across.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -1083,10 +2092,36 @@ f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}
 >You've now found the **derivative function**
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's the same algebra with an \(x\) where the 2 was.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 2x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = \lim_{h \to 0} \frac{(x+h)^2 - x^2}{h} = \lim_{h \to 0} \frac{x^2 + 2xh + h^2 - x^2}{h} = \lim_{h \to 0} \frac{h(2x + h)}{h} = \lim_{h \to 0} (2x + h) = 2x
+\]
+
+Check it at \(x = 2\): \(f'(2) = 2(2) = 4\). That's what we got before. Now we have the slope at *every* point, without doing it all again.
+
+</details>
+
+</details>
+
+</details>
+
+
 ## Workbook: More Practice with the Limit Definition
 
 Now let’s apply the same step-by-step process to two new functions.  
-Work carefully through each scaffold — the algebra will get trickier, but the structure is the same.
+Work through it one step at a time. The algebra gets trickier, but the steps are the same.
 
 ---
 
@@ -1110,6 +2145,31 @@ f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Everything inside the brackets gets cubed.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(a) = \lim_{h \to 0} \frac{(a+h)^3 - a^3}{h}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(f(a+h) = (a+h)^3\) and \(f(a) = a^3\), so:
+\[
+f'(a) = \lim_{h \to 0} \frac{(a+h)^3 - a^3}{h}
+\]
+
+</details>
+
+</details>
+
+</details>
+
+
 #### Step 2: Expand
 ::: promptbox
 **Activity:**  
@@ -1120,6 +2180,37 @@ f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Do \((a+h)^2\) first, then multiply by one more \((a+h)\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(3a^2h + 3ah^2 + h^3\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+(a+h)^3 = (a+h)(a^2 + 2ah + h^2) = a^3 + 3a^2h + 3ah^2 + h^3
+\]
+
+Subtract \(a^3\):
+\[
+3a^2h + 3ah^2 + h^3
+\]
+
+Every term that's left has an \(h\) in it. That's a good sign.
+
+</details>
+
+</details>
+
+</details>
+
 
 #### Step 3: Simplify the Fraction
 ::: promptbox
@@ -1132,6 +2223,30 @@ f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Take one \(h\) out of each term.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(3a^2 + 3ah + h^2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+\frac{3a^2h + 3ah^2 + h^3}{h} = \frac{h(3a^2 + 3ah + h^2)}{h} = 3a^2 + 3ah + h^2
+\]
+
+</details>
+
+</details>
+
+</details>
+
+
 #### Step 4: Take the Limit
 ::: promptbox
 **Activity:**  
@@ -1143,6 +2258,32 @@ f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Which terms still have an \(h\) in them?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(a) = 3a^2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(a) = \lim_{h \to 0} (3a^2 + 3ah + h^2) = 3a^2 + 0 + 0 = 3a^2
+\]
+
+**What it means:** \(3a^2\) is never negative, so \(x^3\) never goes down. At \(a = 0\) the slope is 0 and the curve is flat for an instant. At \(a = 2\) the slope is \(3(4) = 12\), which is steep.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Step 5: Generalize
 ::: promptbox
 **Activity:**  
@@ -1152,6 +2293,32 @@ What is the derivative function?
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Where you wrote \(a\), write \(x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 3x^2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = \lim_{h \to 0} \frac{(x+h)^3 - x^3}{h} = \lim_{h \to 0} (3x^2 + 3xh + h^2) = 3x^2
+\]
+
+We've now got \(x^2 \rightarrow 2x\) and \(x^3 \rightarrow 3x^2\). Can you guess \(x^4\)? That pattern is the Power Rule, and it's coming up in the next chapter.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -1174,6 +2341,32 @@ f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+There are two \(x\)'s in this function. Both of them get replaced.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(a) = \lim_{h \to 0} \frac{[3(a+h)^2 + 7(a+h)] - [3a^2 + 7a]}{h}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(a) = \lim_{h \to 0} \frac{\left[3(a+h)^2 + 7(a+h)\right] - \left[3a^2 + 7a\right]}{h}
+\]
+
+Keep the brackets around \(3a^2 + 7a\). The minus sign belongs to both terms.
+
+</details>
+
+</details>
+
+</details>
+
+
 #### Step 2: Expand
 ::: promptbox
 **Activity:**  
@@ -1184,6 +2377,35 @@ f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Square first, then multiply by 3.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(6ah + 3h^2 + 7h\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+3(a^2 + 2ah + h^2) + 7a + 7h = 3a^2 + 6ah + 3h^2 + 7a + 7h
+\]
+
+Subtract \(3a^2 + 7a\):
+\[
+6ah + 3h^2 + 7h
+\]
+
+</details>
+
+</details>
+
+</details>
+
 
 #### Step 3: Simplify the Fraction
 ::: promptbox
@@ -1196,6 +2418,30 @@ f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+All three terms have an \(h\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(6a + 3h + 7\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+\frac{h(6a + 3h + 7)}{h} = 6a + 3h + 7
+\]
+
+</details>
+
+</details>
+
+</details>
+
+
 #### Step 4: Take the Limit
 ::: promptbox
 **Activity:**  
@@ -1207,6 +2453,33 @@ f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Only one term still has an \(h\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(a) = 6a + 7\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(a) = \lim_{h \to 0} (6a + 3h + 7) = 6a + 7
+\]
+Write it with an \(x\) and it's \(f'(x) = 6x + 7\).
+
+**Each term does its own thing.** The \(3x^2\) became \(6x\) and the \(7x\) became 7. They didn't get in each other's way, so you can take the derivative one term at a time.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Step 5: Generalize
 ::: promptbox
 **Activity:**  
@@ -1217,6 +2490,30 @@ What is the derivative function?
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You've done the hard part already.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 6x + 7\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = \lim_{h \to 0} \frac{\left[3(x+h)^2 + 7(x+h)\right] - \left[3x^2 + 7x\right]}{h} = \lim_{h \to 0} (6x + 3h + 7) = 6x + 7
+\]
+
+</details>
+
+</details>
+
+</details>
+
 
 ### Example 3: Environmental Application — Glacier Retreat
 
@@ -1240,12 +2537,52 @@ We want to compute the **instantaneous rate of change** of glacier area at \(t =
 6. Take the limit as \(h \to 0\).  
 
 **Discussion:**  
+
 - What does the sign of \(G'(10)\) tell you about the glacier at that time?  
 - How would you explain your result to a policymaker?  
 
 **Notes:**  
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Find \(G(10)\) first. You should see that number cancel later.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(G'(10) = -4\ \frac{\text{km}^2}{\text{year}}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.** \(G'(10) = \lim_{h \to 0} \dfrac{G(10+h) - G(10)}{h}\)
+
+**2.**
+\[
+G(10+h) = 100 - 2(10+h) - 0.1(10+h)^2 = 100 - 20 - 2h - 0.1(100 + 20h + h^2) = 70 - 4h - 0.1h^2
+\]
+
+**3.** \(G(10) = 100 - 20 - 10 = 70\), so \(G(10+h) - G(10) = -4h - 0.1h^2\)
+
+**4.** \(\dfrac{-4h - 0.1h^2}{h}\)
+
+**5.** \(-4 - 0.1h\)
+
+**6.** \(G'(10) = -4\ \dfrac{\text{km}^2}{\text{year}}\)
+
+**The sign:** negative, so the glacier is shrinking.
+
+**To a policymaker:** "In 2010 the glacier covered 70 km², and it was losing about 4 km² a year. That's twice as fast as in 2000." (At \(t = 0\) the rate was \(-2\).)
+
+</details>
+
+</details>
+
+</details>
+
 
 
 ::: promptbox
@@ -1257,6 +2594,31 @@ Find an expression for the derivative function \(f'(x)\), using the limit defini
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's a straight line. What do you already know about its slope?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 7\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f'(x) = \lim_{h \to 0} \frac{7(x+h) - 7x}{h} = \lim_{h \to 0} \frac{7h}{h} = \lim_{h \to 0} 7 = 7
+\]
+The slope of \(y = 7x\) is 7 everywhere.
+
+</details>
+
+</details>
+
+</details>
+
+
 
 ::: promptbox
 **Practice**
@@ -1267,6 +2629,41 @@ Find an expression for the derivative function \(f'(x)\), using the limit defini
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The \(+2\) shows up in both \(f(x+h)\) and \(f(x)\). What happens to it?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 6x + 6\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f(x+h) = 3(x^2 + 2xh + h^2) + 6x + 6h + 2 = 3x^2 + 6xh + 3h^2 + 6x + 6h + 2
+\]
+
+Subtract \(f(x) = 3x^2 + 6x + 2\):
+\[
+6xh + 3h^2 + 6h
+\]
+
+Divide by \(h\) and take the limit:
+\[
+f'(x) = \lim_{h \to 0} (6x + 3h + 6) = 6x + 6
+\]
+The 2 cancelled. Shifting a graph up or down doesn't change its slope.
+
+</details>
+
+</details>
+
+</details>
+
+
 ::: promptbox
 **Practice**
 
@@ -1275,6 +2672,32 @@ Given \(f(x)=27\)
 Find an expression for the derivative function \(f'(x)\), using the limit definition of the derivative.
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's \(f(x+h)\) if there's no \(x\) to replace?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 0\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+There's no \(x\) in the rule, so \(f(x+h) = 27\) as well:
+\[
+f'(x) = \lim_{h \to 0} \frac{27 - 27}{h} = \lim_{h \to 0} \frac{0}{h} = 0
+\]
+It's a flat line, so the slope is zero.
+
+</details>
+
+</details>
+
+</details>
+
 
 ::: promptbox
 **Hard problem (because of the algebra)**
@@ -1285,6 +2708,47 @@ Find an expression for the derivative function \(f'(x)\), using the limit defini
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Get the two fractions over a common denominator, \(x(x+h)\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = -\frac{1}{x^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Set it up:**
+\[
+f'(x) = \lim_{h \to 0} \frac{\dfrac{1}{x+h} - \dfrac{1}{x}}{h}
+\]
+
+**Combine the top:**
+\[
+\frac{1}{x+h} - \frac{1}{x} = \frac{x - (x+h)}{x(x+h)} = \frac{-h}{x(x+h)}
+\]
+
+**Divide by \(h\).** That's the same as multiplying by \(\frac{1}{h}\):
+\[
+\frac{-h}{x(x+h)} \cdot \frac{1}{h} = \frac{-1}{x(x+h)}
+\]
+
+**Take the limit:**
+\[
+f'(x) = \lim_{h \to 0} \frac{-1}{x(x+h)} = -\frac{1}{x^2}
+\]
+Watch the minus sign when you subtract \((x+h)\). That's where this one goes wrong.
+
+</details>
+
+</details>
+
+</details>
+
+
 ::: promptbox
 **Estimate vs Calculate**
 
@@ -1293,6 +2757,33 @@ Given \(f(x)=e^x\)
 Estimate, using the limit definition of the derivative, \(f'(1)\).
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Pick a small \(h\), like 0.001, and get your calculator out.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+About 2.72
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+With \(h = 0.001\):
+\[
+f'(1) \approx \frac{e^{1.001} - e^{1}}{0.001} \approx \frac{2.721001 - 2.718282}{0.001} \approx 2.72
+\]
+
+That looks a lot like \(e\) itself, which is 2.718... The slope of \(e^x\) at \(x = 1\) is the same as its height. We'll see soon that this works at every point.
+
+</details>
+
+</details>
+
+</details>
+
 
 
 ## Workbook: When Does a Derivative Exist?  
@@ -1334,6 +2825,31 @@ How is this related to the idea of a function being **continuous** and **smooth*
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If you zoomed in on the graph, what would it look like?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It has one clear slope at that point. It must be continuous there, and have no sharp turn.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+"Differentiable at a point" means the function has a single, finite slope there. If you zoom in far enough, the graph looks like a straight line that isn't vertical.
+
+- **Continuous:** the graph has to be there, with no break. If there's a gap, there's nothing to put a tangent on.
+- **Smooth:** the slope on the left has to match the slope on the right. At a corner they don't, so you can't choose one.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Continuity: The Foundation for Differentiability
@@ -1358,6 +2874,30 @@ What happens to continuity there?
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What makes a fraction undefined?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f(x) = \frac{1}{x}\) at \(x = 0\). It isn't continuous there.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(f(0) = \frac{1}{0}\) doesn't exist. The first condition fails, so the function can't be continuous at \(x = 0\), and you don't need to check the other two.
+
+A gentler example is \(f(x) = \frac{x^2 - 1}{x - 1}\) at \(x = 1\). It's just the line \(x + 1\) with one point missing.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 **2. The limit exists as \(x \to a\)**
@@ -1376,6 +2916,34 @@ How does this affect continuity?
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Think of a price or a flow that changes in a single step.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Any jump. The limit doesn't exist there, so the function isn't continuous.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+f(x) = \begin{cases} 1 & x < 2 \\ 5 & x \geq 2 \end{cases}
+\]
+
+From the left it's heading for 1. From the right it's heading for 5. They don't agree, so \(\lim_{x \to 2} f(x)\) does not exist, and the function isn't continuous at \(x = 2\).
+
+It doesn't matter that \(f(2) = 5\) is defined. You need all three conditions.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -1515,10 +3083,49 @@ par(op)
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+An open circle is a hole. A filled dot is the actual value. A dashed vertical line is an asymptote.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Panels 1, 2 and 7 are continuous. The other six aren't, and Panels 8 and 9 have more than one problem.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Tasks A and B:**
+
+| Panel | Continuous? | Discontinuity points | Type(s) | Reason |
+|:-:|:-:|:-:|:--|:--|
+| 1 | Yes | None | | A parabola with no breaks |
+| 2 | Yes | None | | It has a corner, but no break |
+| 3 | No | \(x = 1\) | Removable | It's heading for 2, but the dot is at 3 |
+| 4 | No | \(x = 0\) | Jump | 1 on the left, \(-1\) on the right |
+| 5 | No | \(x = 0\) | Infinite | It goes to \(-\infty\) on the left and \(+\infty\) on the right |
+| 6 | No | \(x = 0\) | Oscillation | It bounces between \(-1\) and 1 and never settles |
+| 7 | Yes | None | | The hole at \(x = 1\) has been filled in |
+| 8 | No | \(x = 1\) | Jump, and a mismatched value | 2 on the left, 4 on the right, and the dot is at 0 |
+| 9 | No | \(x = 1\) and \(x = 2\) | Removable at 1, infinite at 2 | It's heading for \(-1\) at \(x = 1\) but the dot is at 0, and there's an asymptote at 2 |
+
+**Task C:** 1, 2 and 7. You can draw them without lifting your pen. Panel 2 has a sharp corner, which matters for the derivative, but not for continuity.
+
+**Extension:** set the value equal to the limit. Panel 3: \(f(1) = 2\). Panel 9: \(f(1) = -1\). You can't fix Panel 8 this way, because the left and right sides don't agree.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 **Summary:**  
 A function is continuous at \(x=a\) if:
+
 1. \(f(a)\) exists,  
 2. \(\lim_{x\to a} f(x)\) exists, and  
 3. \(\lim_{x\to a} f(x) = f(a)\).
@@ -1529,7 +3136,7 @@ A function is continuous at \(x=a\) if:
 
 Continuity alone is **not enough** for differentiability.  
 A function can be continuous but still have sharp corners, cusps, or vertical tangents where the slope suddenly changes or becomes infinite.  
-To take a derivative, the function must also be **smooth** — meaning its slope changes gradually.
+To take a derivative, the function must also be **smooth**, so its slope changes gradually.
 
 ---
 
@@ -1551,6 +3158,36 @@ List or sketch examples of what *fails* to be smooth.
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Run your finger along the curve. Where would you have to stop and change direction?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Smooth curves have no breaks, corners, cusps or vertical sections
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Smooth:** one unbroken curve that bends gradually.
+
+**Not smooth:**
+
+- a **break** (a hole or a jump)
+- a **corner**, like \(|x|\) at 0
+- a **cusp**, a sharp point where both sides go vertical, like \(\sqrt{|x|}\) at 0
+- a **vertical tangent**, like \(\sqrt[3]{x}\) at 0
+- something that **wiggles** faster and faster, like \(x\sin(1/x)\) near 0
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -1630,11 +3267,36 @@ par(op)
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+All four are continuous at 0. So you're only checking the slopes.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Only A
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **A, \(x^2\): smooth.** The slope is 0 at \(x = 0\) from both sides.
+- **B, \(|x|\): not smooth.** The slope is \(-1\) on the left and \(+1\) on the right.
+- **C, \(x^{1/3}\): not smooth.** The curve goes vertical at 0, so the slope is infinite.
+- **D, \(x\sin(1/x)\): not smooth.** The slope from 0 to a nearby point is \(\frac{h\sin(1/h)}{h} = \sin(1/h)\). That keeps bouncing between \(-1\) and 1 as \(h\) shrinks, so it never settles on a number.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### **Why Smoothness Matters**
 
-Smoothness tells us that the system changes **gradually**, without abrupt shifts.  
+If a function is smooth, the system is changing **gradually**.  
 In environmental modeling, this matters because:
 
 - Temperature, population, or nutrient levels that change *smoothly* can be modeled with differential equations.  
@@ -1692,6 +3354,30 @@ What feature prevents the derivative from existing?
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The V shape is the easy one. Can you think of one from the environment?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f(x) = |x|\) at \(x = 0\). The corner is the problem.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(|x|\) has no break at 0, so it's continuous. But the slope is \(-1\) on the left and \(+1\) on the right, so there's no single slope at 0.
+
+**An environmental one:** the water level in a tank that's filling at 2 cm per minute until someone closes the tap. The level doesn't jump, so it's continuous. The rate goes from 2 to 0 in an instant, so there's a corner.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ## Common Ways Differentiability Fails
@@ -1711,6 +3397,7 @@ What feature prevents the derivative from existing?
 In each panel below, decide whether the function is **differentiable at \(x=0\)**.
 
 Use the following **criteria** to test:
+
 1. Is the function **defined** at \(x=0\)?  
 2. Is the function **continuous** at \(x=0\)?  
 3. Do the **left-hand and right-hand slopes** (derivatives) agree and are they **finite**?  
@@ -1759,6 +3446,35 @@ par(op)
 ```
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+All four are defined and continuous at 0. The last two columns are where you'll find the differences.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Panels 1 and 4 are differentiable at \(x = 0\). Panels 2 and 3 aren't.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+| Panel | Function | Defined? | Continuous? | Slopes equal and finite? | Differentiable? |
+|:-:|:--|:-:|:-:|:--|:-:|
+| 1 | \(e^{-x^2}\) | Yes | Yes | Yes, 0 on both sides | **Yes** |
+| 2 | \(\sqrt{|x|}\) | Yes | Yes | No, \(-\infty\) on the left and \(+\infty\) on the right | **No** |
+| 3 | \(x + |x|\) | Yes | Yes | No, 0 on the left and 2 on the right | **No** |
+| 4 | \(\sin(x^2)\) | Yes | Yes | Yes, 0 on both sides | **Yes** |
+
+For Panel 3, take it one side at a time. If \(x\) is negative, \(x + |x| = 0\), which is flat. If \(x\) is positive, it's \(2x\), with a slope of 2.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ## Environmental Examples
@@ -1767,7 +3483,7 @@ par(op)
 |-----------|------------------|---------------------------|
 | **Dam outlet temperature step** | Sudden jump between upstream and downstream water | Derivative does **not** exist (discontinuous) |
 | **Piecewise linear rating curve** | Continuous but with a sharp corner | Derivative does **not** exist at the corner |
-| **Sharp flood peak** | Slope becomes extremely steep | Derivative may tend to \(\infty\), so does **not** exist |
+| **Sharp flood peak** | The rise turns straight into a fall, with a sharp tip | Derivative does **not** exist at the tip |
 | **Smooth glacier retreat curve** | Continuous and smooth change in slope | Differentiable |
 
 ---
@@ -1784,7 +3500,7 @@ Focus on identifying:
 
 ---
 
-```{r piecewise-linear-discontinuous, fig.cap="Piecewise linear function with discontinuities at junctions.", fig.alt="Graph of a piecewise linear function made of three line segments over the interval from negative 5 to 5. The left segment decreases and ends with a closed point at x equals negative 2. The middle segment increases gently and begins with an open circle at x equals negative 2, then ends with a closed point at x equals 1. The right segment decreases and begins with an open circle at x equals 1. The open and closed circles show jump discontinuities at the transition points.", echo=FALSE, message=FALSE, warning=FALSE}
+```{r piecewise-linear-discontinuous, fig.cap="Piecewise linear function with a jump and a corner.", fig.alt="Graph of a function made of three straight pieces from negative 5 to 5. The first falls from 4 to 1 and ends at x equals negative 2. The second starts lower, at negative 0.5, so there is a jump, and rises to 1 at x equals 1. The third starts from that same point and falls to negative 3, so there is a corner at x equals 1.", echo=FALSE, message=FALSE, warning=FALSE}
 x1 <- seq(-5, -2, length.out = 50)
 x2 <- seq(-2, 1, length.out = 50)
 x3 <- seq(1, 5, length.out = 50)
@@ -1804,10 +3520,39 @@ abline(h=0,v=0,col="gray80")
 points(-2, -(-2)-1, pch=16, col="steelblue")      # closed
 points(-2, 0.5*(-2)+0.5, pch=1, col="steelblue")  # open
 points(1, 0.5*1+0.5, pch=16, col="steelblue")     # closed
-points(1, -1+2, pch=1, col="steelblue")           # open
 
 ```
-```{r wavy-function-continuous, fig.cap="Smooth continuous function with changing slope and curvature.", fig.alt="Graph of a smooth continuous function over the interval from negative 5 to 5. The curve rises and falls multiple times, showing regions of increasing and decreasing behavior and changing concavity. There are no breaks, holes, or jumps in the graph, illustrating a function that is continuous everywhere on the interval.", echo=FALSE, message=FALSE, warning=FALSE}
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Each piece is a straight line. What does the slope of a straight line look like when you graph it?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Three flat pieces: \(-1\), then \(0.5\), then \(-1\), with gaps at \(x = -2\) and \(x = 1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Read the slope of each piece with rise over run: \(-1\) on the left, \(\frac{1}{2}\) in the middle and \(-1\) on the right.
+
+```{r wb3-deriv-piecewise, fig.cap="The derivative of the piecewise linear function.", fig.alt="Three horizontal segments: at negative 1 from x of negative 5 to negative 2, at 0.5 from negative 2 to 1, and at negative 1 from 1 to 5. Open circles mark the ends at x of negative 2 and 1.", echo=FALSE}
+plot(NA, xlim = c(-5, 5), ylim = c(-2, 2), xlab = "x", ylab = "f'(x)"); abline(h = 0, v = 0, col = "gray80")
+segments(c(-5, -2, 1), c(-1, 0.5, -1), c(-2, 1, 5), c(-1, 0.5, -1), lwd = 3, col = "#9a2820")
+points(c(-2, -2, 1, 1), c(-1, 0.5, 0.5, -1), pch = 21, bg = "white", col = "#9a2820", cex = 1.4, lwd = 2)
+```
+
+There's no derivative at \(x = -2\), because of the jump. There's none at \(x = 1\) either, because of the corner. The pieces do meet there, but the slope changes from \(0.5\) to \(-1\).
+
+</details>
+
+</details>
+
+</details>
+
+```{r wavy-function-continuous, fig.cap="Smooth continuous function with changing slope and curvature.", fig.alt="Graph of a smooth continuous function from negative 5 to 5. It climbs steeply from the left, levels off at a small hill near x equals 1, dips slightly to a low near x equals 3, then climbs again. There are no breaks.", echo=FALSE, message=FALSE, warning=FALSE}
 x <- seq(-5,5,length.out=300)
 y <- 0.3*x^3 - x^2 + 2*sin(x)
 plot(x, y, type="l", lwd=2, col="darkorange",
@@ -1816,6 +3561,39 @@ plot(x, y, type="l", lwd=2, col="darkorange",
 abline(h=0, v=0, col="gray80")
 
 ```
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Find the two flat spots, one at the top of the small hill and one at the bottom of the dip. The derivative is zero at both.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Large and positive on the left, zero near \(x = 1\), slightly negative until about \(x = 3\), then positive again
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb3-deriv-wavy, fig.cap="The derivative of the wavy function.", fig.alt="A curve that starts at about 33 at x of negative 5, falls and crosses zero near x of 1, dips just below zero, crosses zero again near x of 3, and rises to about 13 at x of 5.", echo=FALSE}
+curve(0.9*x^2 - 2*x + 2*cos(x), -5, 5, n = 300, lwd = 3, col = "#9a2820", xlab = "x", ylab = "f'(x)"); abline(h = 0, v = 0, col = "gray80")
+points(c(0.989, 2.960), c(0, 0), pch = 19, cex = 1.4)
+```
+
+- **Left side:** \(f\) is climbing steeply, so \(f'\) is large and positive. It's getting less steep, so \(f'\) is falling.
+- **Near \(x = 1\):** the top of the small hill, so \(f' = 0\).
+- **Between 1 and 3:** \(f\) is going down gently, so \(f'\) is a bit below zero.
+- **Near \(x = 3\):** the bottom of the dip, so \(f' = 0\) again.
+- **After that:** climbing, and getting steeper.
+
+It's smooth everywhere, so there are no gaps.
+
+</details>
+
+</details>
+
+</details>
+
 
 ```{r sine-function-basic, fig.cap="Sine function over multiple periods showing periodic behavior.", fig.alt="Graph of the sine function from x equals 0 to x equals 4 pi. The curve oscillates smoothly above and below the x-axis, forming repeating peaks and troughs. The function crosses the x-axis at regular intervals, illustrating its periodic nature.", echo=FALSE, message=FALSE, warning=FALSE}
 x <- seq(0, 4*pi, length.out=300)
@@ -1826,7 +3604,39 @@ plot(x, y, type="l", lwd=2, col="seagreen",
 abline(h=0, v=0, col="gray80")
 ```
 
-```{r mixed-function-smooth-transition, fig.cap="Piecewise function showing both discontinuities and a smooth transition.", fig.alt="Graph of a piecewise function from negative 4 to 4 composed of three types of behavior. A decreasing line segment ends at x equals negative 2 with a closed point, while a horizontal segment begins there with an open circle, indicating a jump discontinuity. At x equals 0, the constant segment ends with a closed point and a quadratic curve begins with an open circle, showing another discontinuity. At x equals 2, the quadratic curve transitions smoothly into an increasing line with a shared closed point, indicating continuity and matching slope at that junction.", echo=FALSE, message=FALSE, warning=FALSE}
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Mark the peaks and troughs first. Then ask how steep it is when it crosses the axis.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's the cosine graph
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb3-deriv-sine, fig.cap="Sine and its derivative.", fig.alt="Sine as a dashed blue wave and its derivative as a solid red wave from 0 to 4 pi. The red wave starts at 1 and is zero wherever the blue wave has a peak or a trough.", echo=FALSE}
+curve(sin(x), 0, 4*pi, n = 300, lwd = 2, lty = 2, col = "#1a4b8c", xlab = "x", ylab = "", ylim = c(-1.2, 1.5), xaxt = "n"); axis(1, (0:4)*pi, c("0", expression(pi), expression(2*pi), expression(3*pi), expression(4*pi)))
+curve(cos(x), 0, 4*pi, n = 300, lwd = 3, col = "#9a2820", add = TRUE); abline(h = 0, col = "gray70")
+legend("top", c("f(x) = sin(x)", "f'(x)"), col = c("#1a4b8c", "#9a2820"), lwd = 3, lty = c(2, 1), horiz = TRUE, bty = "n")
+```
+
+- At each peak and trough of sine, the slope is 0.
+- At \(x = 0\), sine is at its steepest going up, so the slope is 1.
+- At \(x = \pi\), it's at its steepest going down, so the slope is \(-1\).
+
+Join those up and you have \(\cos(x)\).
+
+</details>
+
+</details>
+
+</details>
+
+
+```{r mixed-function-smooth-transition, fig.cap="Piecewise function showing both discontinuities and a smooth transition.", fig.alt="Graph of a function made of four pieces from negative 4 to 4. A line rises from negative 2 to 2 and meets a flat section at x equals negative 2, making a corner. The flat section ends at x equals 0, where the graph jumps down to 0 and becomes a parabola. At x equals 2 the parabola joins a straight line of the same slope, so that join is smooth.", echo=FALSE, message=FALSE, warning=FALSE}
 # Regions
 x0 <- seq(-4, -2, length.out=100)
 x1 <- seq(-2, 0, length.out=100)
@@ -1834,7 +3644,7 @@ x2 <- seq(0, 2, length.out=100)
 x3 <- seq(2, 4, length.out=100)
 
 # Function definitions
-y0 <- 2*x0 + 6                 # linear (decreasing)
+y0 <- 2*x0 + 6                 # linear (increasing)
 y1 <- rep(2, length(x1))       # constant section
 y2 <- x2^2                     # quadratic from 0 to 2
 y2_end <- tail(y2, 1)
@@ -1852,15 +3662,47 @@ abline(h=0,v=0,col="gray80")
 
 # Junction markers
 points(-2, 2*(-2)+6, pch=16, col="purple")   # closed
-points(-2, 2, pch=1, col="purple")           # open
 points(0, 2, pch=16, col="purple")           # closed
 points(0, 0^2, pch=1, col="purple")          # open
 points(2, y2_end, pch=16, col="purple")      # smooth join
 
 ```
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-```{r complex-smooth-piecewise, fig.cap="Piecewise function combining multiple smooth curve types with discontinuities at transitions.", fig.alt="Graph of a piecewise function over the interval from negative 4 to 4 with three curved sections. The left section is a downward-opening quadratic that ends at x equals negative 1 with a closed point. The middle section is a smooth oscillating curve that begins at x equals negative 1 with an open circle and ends at x equals 1.5 with a closed point. The right section is a cubic curve that begins at x equals 1.5 with an open circle. Open and closed circles indicate jump discontinuities at the transition points.", echo=FALSE, message=FALSE, warning=FALSE}
+Four regions, so do them one at a time. What's the slope of \(x^2\) at 0, and what is it at 2?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+2, then 0, then a line rising from 0 to 4, then 4. No derivative at \(x = -2\) or \(x = 0\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb3-deriv-mixed, fig.cap="The derivative of the mixed function.", fig.alt="A horizontal segment at 2 from x of negative 4 to negative 2, a horizontal segment at 0 from negative 2 to 0, a straight line rising from 0 to 4 between x of 0 and 2, then a horizontal segment at 4 from 2 to 4. Open circles mark gaps at negative 2 and 0.", echo=FALSE}
+plot(NA, xlim = c(-4, 4), ylim = c(-1, 5), xlab = "x", ylab = "f'(x)"); abline(h = 0, v = 0, col = "gray80")
+segments(c(-4, -2, 0, 2), c(2, 0, 0, 4), c(-2, 0, 2, 4), c(2, 0, 4, 4), lwd = 3, col = "#9a2820")
+points(c(-2, -2, 0), c(2, 0, 0), pch = 21, bg = "white", col = "#9a2820", cex = 1.4, lwd = 2)
+```
+
+- **\(-4\) to \(-2\):** a straight line with slope 2.
+- **\(-2\) to 0:** flat, so 0.
+- **0 to 2:** this is \(x^2\), and we found that its derivative is \(2x\). It goes from 0 up to 4.
+- **2 to 4:** a straight line with slope 4.
+
+At \(x = -2\) there's a corner, and at \(x = 0\) there's a jump, so there's no derivative at either. At \(x = 2\) the slope is 4 from both sides, so that join is smooth and there's no gap.
+
+</details>
+
+</details>
+
+</details>
+
+
+
+```{r complex-smooth-piecewise, fig.cap="Piecewise function combining multiple smooth curve types with discontinuities at transitions.", fig.alt="Graph of a function made of three curved pieces from negative 4 to 4. The first falls from 3 to negative 1.5 at x equals negative 1, where it meets the second in a sharp corner. The second rises in a wave to about 1.5 at x equals 1.5. The third starts higher, at 2, and drifts gently down.", echo=FALSE, message=FALSE, warning=FALSE}
 
 x1 <- seq(-4,-1,length.out=100)
 x2 <- seq(-1,1.5,length.out=100)
@@ -1878,12 +3720,45 @@ lines(x3,y3,lwd=2,col="darkred")
 abline(h=0,v=0,col="gray80")
 
 # Open/closed markers for transitions
-points(-1, -0.5*(-1+4)^2 + 1, pch=16, col="darkred")
+points(-1, -0.5*(-1+4)^2 + 3, pch=16, col="darkred")
 points(-1, sin(1.5*(-1)) + 0.5*(-1), pch=1, col="darkred")
 points(1.5, sin(1.5*1.5) + 0.5*1.5, pch=16, col="darkred")
 points(1.5, 0.1*(1.5-1.5)^3 - 0.4*(1.5-1.5)^2 + 2, pch=1, col="darkred")
 
 ```
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Take it one piece at a time. For each piece, is it going up or down, and is it getting steeper?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Negative and falling, then a positive hump, then slightly negative. No derivative at \(x = -1\) or \(x = 1.5\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb3-deriv-complex, fig.cap="The derivative of the three-piece function.", fig.alt="Three separate pieces. From x of negative 4 to negative 1 a straight line falls from 0 to negative 3. From negative 1 to 1.5 a hump rises from about 0.6 to 2 and falls to about negative 0.4. From 1.5 to 4 a shallow dip stays just below zero. Open circles mark the ends.", echo=FALSE}
+g <- function(x) 1.5*cos(1.5*x) + 0.5; k <- function(x) 0.3*(x - 1.5)^2 - 0.8*(x - 1.5)
+plot(NA, xlim = c(-4, 4), ylim = c(-3.2, 2.5), xlab = "x", ylab = "f'(x)"); abline(h = 0, v = 0, col = "gray80")
+segments(-4, 0, -1, -3, lwd = 3, col = "#9a2820"); curve(g, -1, 1.5, add = TRUE, lwd = 3, col = "#9a2820"); curve(k, 1.5, 4, add = TRUE, lwd = 3, col = "#9a2820")
+points(c(-1, -1, 1.5, 1.5), c(-3, g(-1), g(1.5), 0), pch = 21, bg = "white", col = "#9a2820", cex = 1.4, lwd = 2)
+```
+
+- **Left piece:** starts flat and falls more and more steeply, so \(f'\) starts at 0 and goes down to \(-3\).
+- **Middle piece:** climbs, steepest at \(x = 0\) with a slope of 2, then just tips over before \(x = 1.5\).
+- **Right piece:** starts flat, drifts down, and levels off again. \(f'\) is a shallow dip below zero.
+
+At \(x = -1\) the slope switches from \(-3\) to about \(0.6\), and at \(x = 1.5\) there's a jump. No derivative at either one.
+
+</details>
+
+</details>
+
+</details>
+
 
 ::: promptbox
 **Recipe of Plotting Derivatives**
@@ -1895,6 +3770,38 @@ points(1.5, 0.1*(1.5-1.5)^3 - 0.4*(1.5-1.5)^2 + 2, pch=1, col="darkred")
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What did you do *first* on each of the last five graphs?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Mark the zeros, mark the breaks and corners, then fill in the slopes from left to right
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**What are we plotting?** The *slope* of the original at each \(x\). The height of the original doesn't matter.
+
+**Steps:**
+
+1. Find the peaks, troughs and flat bits. Put a zero under each one.
+2. Find any jumps, corners or vertical bits. Leave a gap there.
+3. In between, is the original going up or down? Going up means the derivative is above the axis.
+4. Find where it's steepest. The derivative is furthest from zero there.
+5. Join it up.
+
+**Checks:** straight lines should give flat lines. Wherever your derivative is positive, the original should be going up. And ask if the original gets steeper or flatter as you move right.
+
+</details>
+
+</details>
+
+</details>
+
+
 ::: promptbox
 **More Limit Definition Practice**
 
@@ -1903,8 +3810,8 @@ Given the quadratic equation:
 \( f(x) = 3x^2 + x \).
 
 1. Find the derivative function using the limit definition of the derivative
-2. What is the derivative at x=0, \(f'x(0)\)?
-3. What does the mean graphically?
+2. What is the derivative at x=0, \(f'(0)\)?
+3. What does this mean graphically?
 4. Can you find the equation for the tangent line at x=0?
 These equations might help with thinking about the equation of the tangent.
 \[
@@ -1915,6 +3822,45 @@ y = mx+b
 \]
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You've already done \(3x^2 + 7x\) in Example 2. What changes?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 6x + 1\) and \(f'(0) = 1\). The tangent line at \(x = 0\) is \(y = x\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.**
+\[
+f'(x) = \lim_{h \to 0} \frac{\left[3(x+h)^2 + (x+h)\right] - \left[3x^2 + x\right]}{h} = \lim_{h \to 0} \frac{6xh + 3h^2 + h}{h} = \lim_{h \to 0}(6x + 3h + 1) = 6x + 1
+\]
+
+**2.** \(f'(0) = 6(0) + 1 = 1\)
+
+**3.** At \(x = 0\) the graph is going up with a slope of 1.
+
+**4.** The point is \((0, f(0)) = (0, 0)\) and the slope is 1:
+\[
+y - 0 = 1(x - 0) \quad\Rightarrow\quad y = x
+\]
+
+```{r wb3-tangent-at-zero, fig.cap="The curve and its tangent at x = 0.", fig.alt="The parabola 3x squared plus x with the straight line y equals x touching it at the origin.", echo=FALSE}
+curve(3*x^2 + x, -1, 1, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "y"); abline(0, 1, lwd = 3, lty = 2, col = "#9a2820"); points(0, 0, pch = 19, cex = 1.4)
+legend("topleft", c("f(x)", "Tangent, y = x"), col = c("#1a4b8c", "#9a2820"), lwd = 3, lty = c(1, 2), bty = "n")
+```
+
+</details>
+
+</details>
+
+</details>
+
 
 ::: promptbox
 **Testing a Limit**
@@ -1938,6 +3884,39 @@ f(x) = \frac{x^2 + 1}{x - 1}
 3. Is this function differentiable everywhere?
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Always try plugging in first. If you get a number, you're done.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The first limit is 5. The second doesn't exist. It isn't differentiable at \(x = 1\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.** Plug in: \(\dfrac{2^2 + 1}{2 - 1} = \dfrac{5}{1} = 5\)
+
+**2.** Plugging in gives \(\frac{2}{0}\). The top is heading for 2 and the bottom for 0, so it blows up. Check both sides:
+
+- \(x = 0.99\): \(\dfrac{1.98}{-0.01} \approx -198\)
+- \(x = 1.01\): \(\dfrac{2.02}{0.01} \approx 202\)
+
+It goes to \(-\infty\) on the left and \(+\infty\) on the right, so the limit **does not exist**.
+
+This isn't like \(\frac{0}{0}\), where some algebra can rescue you. A number over zero is an asymptote.
+
+**3.** No. It isn't even defined at \(x = 1\), so it can't be differentiable there. It's fine everywhere else.
+
+</details>
+
+</details>
+
+</details>
+
 
 
 ::: promptbox
@@ -1965,6 +3944,46 @@ where $x$ is the distance downstream in km and $T$ is temperature in °C.
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What is \(e^0\)? And what happens to \(e^{-0.1x}\) when \(x\) is huge?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+8°C at the dam, 12°C far downstream. It changes fastest right at the dam, and \(T'\) is positive and decreasing.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.** \(T(0) = 8 + 4(1 - e^0) = 8 + 4(1 - 1) = 8\)°C
+
+**2.** \(e^{-0.1x}\) shrinks to 0, so \(T \to 8 + 4(1 - 0) = 12\)°C.
+
+**3.** Near the dam. Compare two stretches of 1 km:
+\[
+T(1) - T(0) \approx 8.38 - 8 = 0.38\text{°C} \qquad T(21) - T(20) \approx 11.51 - 11.46 = 0.05\text{°C}
+\]
+
+**4.** \(T'\) is **positive**, because the water is always warming. It's **decreasing**, because it warms more and more slowly.
+
+```{r wb3-dam-temp, fig.cap="Stream temperature below the dam and how fast it changes.", fig.alt="Two graphs against distance downstream from 0 to 50 kilometers. Temperature rises from 8 degrees and levels off at 12. Its derivative starts at 0.4 degrees per kilometer and falls toward zero.", echo=FALSE, fig.width=9, fig.height=3.8}
+op <- par(mfrow = c(1, 2), mar = c(4, 4, 1, 1))
+curve(8 + 4*(1 - exp(-0.1*x)), 0, 50, lwd = 3, col = "#1a4b8c", ylim = c(7.5, 12.5), xlab = "Distance (km)", ylab = "Temperature (\u00B0C)"); abline(h = 12, lty = 2, col = "gray50")
+curve(0.4*exp(-0.1*x), 0, 50, lwd = 3, col = "#9a2820", ylim = c(0, 0.45), xlab = "Distance (km)", ylab = "Rate (\u00B0C per km)")
+par(op)
+```
+
+**5.** Right at the dam, \(x = 0\), at about 0.4°C per km. Fish that need cold water will find it near the dam. A few kilometers downstream it's a different river, so the species you find there can change over quite a short distance.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Wrapping Up: What Is a Derivative?
@@ -1983,6 +4002,30 @@ In your own words, complete these sentences:
 3. One environmental system where derivatives matter is... because...
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look back at what you wrote in the self-check at the start of the chapter.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A derivative tells us how fast something is changing at one point. The average is over an interval. The instantaneous rate is at a moment.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. "A derivative tells us **how fast something is changing at one point, and in which direction**."
+2. "The difference is that **an average rate uses two points and an instantaneous rate uses one. The limit gets you from the first to the second**."
+3. "One system where derivatives matter is **a river in flood**, because **how fast it's rising tells you how long you have to get people out**."
+
+</details>
+
+</details>
+
+</details>
+
 
 
 

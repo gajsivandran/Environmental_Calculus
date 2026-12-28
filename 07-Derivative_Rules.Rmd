@@ -1,10 +1,10 @@
 # Derivative Rules
 
-Calculus is a powerful tool for analyzing change—but calculating derivatives from first principles using the limit definition can be time-consuming. Thankfully, mathematicians have developed **rules** that make the process faster, more intuitive, and easier to apply to real-world problems.
+Now you know how to find a derivative with the limit definition. It works, but it takes ages. Luckily there are **rules** that get you to the same answer in one or two lines.
 
-In this chapter, you’ll learn how to use these rules to quickly find derivatives of functions you’re likely to encounter in environmental science—whether you're modeling the growth of a forest, the spread of an invasive species, or the rate at which pollutants enter a river.
+In this chapter you'll use those rules on the kinds of functions you'll see in environmental science: a growing forest, a spreading invasive species, or a pollutant getting into a river.
 
-We’ll focus on developing your comfort with:
+We'll work on:
 
 - **Recognizing patterns** in how functions are built
 - **Reading mathematical expressions** like a set of instructions
@@ -16,15 +16,15 @@ By the end of this chapter, you’ll be able to:
 - Apply the **product**, **quotient**, and **chain rule** to more complex functions  
 - Interpret what each rule tells you about **how and why a system is changing**
 
-> *Remember: Derivatives aren't just algebra tricks—they're windows into the behavior of systems over time.*
+> *Keep asking what the derivative is telling you about the system. The algebra is only how you get there.*
 
 ---
 
 ## Reading Mathematical Expressions Like a Set of Instructions
 
-Many students struggle with math not because they don’t understand the underlying concepts, but because they see mathematical expressions as mysterious symbols on a page rather than what they truly are: a sequence of instructions. Each symbol and operator is like a verb telling you what to *do* next. For example, the “+” sign isn’t just a mark—it literally means “add these numbers together.” A derivative symbol, rather than being abstract, is simply an instruction to “find how fast this quantity is changing.”  
+A mathematical expression is a list of instructions. Each symbol tells you to *do* something. The “+” sign means “add these together.” A derivative symbol means “find how fast this is changing.”  
 
-When you begin to think of math as a set of steps or commands, it becomes less about memorization and more about following a recipe or a set of directions. This shift in perspective can transform math from something intimidating into something procedural and logical, where each step flows naturally from the last. Just as reading a musical score tells a musician which notes to play and when, reading a mathematical expression tells us which operations to perform and in what order.  
+Read it like a recipe and you don't have to memorize so much. Start at the beginning, do what it says, then do the next thing. A musician does the same with sheet music: each note says what to play and when.  
 
 
 
@@ -38,7 +38,7 @@ $$
 f(x) = 3x^2 - 5x + 2
 $$
 
-This is not just a formula—it’s a **set of steps**:
+Read it as a **set of steps**:
 
 1. Take the input \( x \)
 2. Square it: \( x^2 \)
@@ -47,7 +47,7 @@ This is not just a formula—it’s a **set of steps**:
 5. Subtract: \( 3x^2 - 5x \)
 6. Add 2
 
-You don’t need to memorize the formula—you just need to **follow the steps**.
+**Follow the steps** in order and you'll get the right number.
 
 ---
 
@@ -62,16 +62,16 @@ They **tell you what to do** with each piece of the function.
 | \( - \) | Subtract one quantity from another |
 | \( \times \) | Multiply |
 | \( \div \) or fraction bar | Divide |
-| \( ^ \) | Raise to a power |
+| \( x^n \) | Raise to a power |
 | \( \sqrt{\cdot} \) | Take the square root |
 
-Each operator builds on the last. When reading from left to right, **use parentheses to help clarify what happens first**.
+The order matters, so **use parentheses to show what happens first**.
 
 ---
 
 ### Why This Matters for Derivatives
 
-To take a derivative, you must examine **how a function is constructed**. That’s because:
+Before you take a derivative, look at **how the function is built**. Is it a sum? A product? One function inside another? That tells you which rule to use.
 
 - Each term contributes to the overall rate of change
 - Derivative rules apply to specific structures (e.g. products, chains, powers)
@@ -85,7 +85,7 @@ The better you can “read” an expression, the easier it becomes to:
 ---
 
 ::: activity
-**Activity: Reading the Math — What Is the Function Telling You?**
+**Activity: Reading the Math. What Is the Function Telling You?**
 
 In environmental science, mathematical models describe how systems change over time. To understand those models, we need to learn how to *read equations like a story*.
 
@@ -95,7 +95,7 @@ $$
 P(t) = 100e^{0.05t} - 20t
 $$
 
-This expression might describe fish population growth that is limited by fishing, pollution, or resource depletion.
+This could be a fish population that grows on its own, but is fished at a steady rate.
 
 ---
 
@@ -134,9 +134,55 @@ In your own words, describe what each part of the function is doing. Try complet
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Put in \(t = 0\), then \(t = 1\) and \(t = 5\). Which of the two terms is winning?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Exponential growth minus a steady loss. The population shrinks from the start, and reaches zero after about 7 years.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1. Structure:** two terms. A growing one, with a second one taken away from it.
+
+**2. \(100e^{0.05t}\):** exponential growth. The 100 is where the population starts, because \(e^0 = 1\). The \(0.05\) means it would grow at about 5% a year if nothing else was going on.
+
+**3. \(-20t\):** a straight line going down. It takes away 20 thousand fish every year, whatever the size of the population. A fishing quota would do that.
+
+**4. Big picture:** don't guess, try some numbers.
+
+| \(t\) (years) | \(100e^{0.05t}\) | \(20t\) | \(P(t)\) |
+|:--:|:--:|:--:|:--:|
+| 0 | 100 | 0 | 100 |
+| 1 | 105 | 20 | 85 |
+| 5 | 128 | 100 | 28 |
+| 7 | 142 | 140 | 2 |
+
+At the start it grows by about 5 thousand a year and loses 20 thousand. It's in decline from day one, and it hits zero just after year 7. Exponentials do win in the end, but this one is too slow to save the fish.
+
+```{r fish-harvest-story, fig.cap="Growth, harvest and what is left.", fig.alt="Graph of fish in thousands against years from 0 to 8. A dashed growth curve rises slowly from 100. A dashed straight line for total harvest rises from 0 and crosses it just after year 7. The solid population curve falls from 100 to zero at that same time.", echo=FALSE}
+curve(100*exp(0.05*x), 0, 8, lwd = 2, lty = 2, col = "#1a5e3a", ylim = c(0, 190), xlab = "Time (years)", ylab = "Fish (thousands)")
+curve(20*x, 0, 8, lwd = 2, lty = 2, col = "#9a2820", add = TRUE)
+curve(100*exp(0.05*x) - 20*x, 0, 7.148, lwd = 3, col = "#1a4b8c", add = TRUE); points(7.148, 0, pch = 19, cex = 1.4, col = "#1a4b8c")
+legend("top", c("Growth", "Total harvest", "Population"), col = c("#1a5e3a", "#9a2820", "#1a4b8c"), lwd = 3, lty = c(2, 2, 1), horiz = TRUE, bty = "n", cex = 0.9)
+```
+
+**In a sentence:** "The term \(100e^{0.05t}\) tells me that the population is **growing by about 5% a year**, while the term \(-20t\) tells me that **20 thousand fish are taken out every year**."
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Why This Matters
 
-Being able to **read a function** is just as important as being able to solve it. By understanding how the structure reflects environmental processes, you'll be better prepared to:
+If you can **read a function**, you'll be able to:
 
 - Apply the correct derivative rules
 - Interpret changes in real systems
@@ -160,7 +206,7 @@ $$
 
 Then:
 
-- $T(t)$ tells the relationship between temperature an time
+- $T(t)$ tells the relationship between temperature and time
 - \( T'(t) \) tells you the rate of change in temperature at any moment.
 - \( \frac{dT}{dt} \) is the same thing, just written in a form that highlights that we're differentiating temperature with respect to time.
 
@@ -202,6 +248,36 @@ Reading the math:
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Sine goes between \(-1\) and \(1\). So what are the highest and lowest temperatures?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Highest is 20°C at \(t = 6\), where the rate is zero. It warms fastest at \(t = 0\), when it's 18°C.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Taking \(t\) in hours:
+
+**The story of \(T(t)\):** "The lake averages 18°C. It goes 2 degrees above that and 2 degrees below it, once every 24 hours." The 24 comes from \(\frac{2\pi}{\pi/12} = 24\).
+
+**The story of \(T'(t)\):** "It starts at its fastest, slows to zero when the lake is at its warmest, then turns negative as the lake cools."
+
+**Highest temperature:** at \(t = 6\), \(\sin\left(\frac{\pi}{2}\right) = 1\), so \(T = 20\)°C. The rate is \(\frac{\pi}{6}\cos\left(\frac{\pi}{2}\right) = 0\). That makes sense, because at the top it has stopped warming and hasn't started cooling.
+
+**Highest rate:** at \(t = 0\) (and again at 24), \(\cos(0) = 1\), so \(T' = \frac{\pi}{6} \approx 0.52\)°C per hour. The temperature is 18°C, right in the middle. The curve is steepest halfway between the bottom and the top.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Reflect and Connect
@@ -233,6 +309,32 @@ legend("bottomright", legend = c("f(x)", "f'(x)"),
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Pick an \(x\), look at the *slope* of the black line, then look at the *height* of the red one.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The height of the red line is the slope of the black one. It's zero at \(x \approx \pm 1.29\), and lowest at \(x = 0\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**The relationship:** red is the derivative of black. Where red is positive, black is going up. Where red is negative, black is going down.
+
+**Where red is zero:** \(3x^2 - 5 = 0\), so \(x = \pm\sqrt{\frac{5}{3}} \approx \pm 1.29\). The black line has a peak at \(-1.29\) and a valley at \(1.29\).
+
+**Concavity:** black switches from bending down to bending up at \(x = 0\). That's where red is at its lowest, at \(-5\). The slope has stopped falling and is about to start rising.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 
@@ -240,9 +342,9 @@ legend("bottomright", legend = c("f(x)", "f'(x)"),
 ::: activity
 **Activity: Reading and Writing Derivatives**
 
-Understanding notation is like learning to read a map: it helps you navigate and communicate mathematical ideas clearly. With practice, it becomes second nature!
+You need to be able to go from words to notation and back again. Let's practice.
 
-Understanding derivative notation helps you interpret, communicate, and solve real-world problems. In this activity, you'll practice converting between different forms and interpreting real-world scenarios.
+Here's a sentence from a biologist. Turn it into math.
 
 ---
 
@@ -268,17 +370,45 @@ The population \( P \) of a coastal bird species is changing over time. A biolog
 - Why might a conservationist want to know the *rate* at which a population is changing, not just its size?
 
 
-By the end of this activity, you should feel more confident identifying, interpreting, and converting derivative notation—skills that will help throughout this chapter.
-
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+"Rate of change in population" is a derivative. "Proportional to the square of the time" is \(k\) times something.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{dP}{dt} = kt^2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. **Input:** \(t\), the time since the conservation effort began, in years. **Output:** \(P\), the number of birds.
+2. "Rate of change in population" is \(\frac{dP}{dt}\), or \(P'(t)\), in birds per year.
+3. Proportional to \(t^2\) means equal to \(k\) times \(t^2\):
+\[
+\frac{dP}{dt} = kt^2
+\]
+Going by units, \(k\) must be in birds per year³.
+
+**Why the rate matters:** 500 birds could be good news or bad news. If it's 500 and rising, the effort is working. If it's 500 and falling by 80 a year, you have about 6 years to do something else.
+
+</details>
+
+</details>
+
+</details>
+
 
 ## Introduction to Basic Derivative Rules
 
-Now that you understand what a derivative is and how it connects to rates of change, we can start building your toolkit for taking derivatives quickly and confidently. 
+You know what a derivative is. Now let's build the toolkit for finding them quickly.
 
-The following table summarizes the most commonly used **basic derivative rules**. These rules allow us to differentiate many types of functions without going back to the limit definition each time.
+These are the **basic derivative rules**.
 
-Keep this table handy—it’s your go-to reference for tackling many of the problems you’ll encounter in calculus and environmental modeling.
+Keep this table handy. You'll use it for the rest of the course.
 
 | Rule                    | Formula                                        | Example                              |
 |:-------------------------:|:-----------------------------------------------:|:--------------------------------------:|
@@ -294,7 +424,7 @@ Keep this table handy—it’s your go-to reference for tackling many of the pro
 
 ### The Constant Rule
 
-The **Constant Rule** tells us how to take the derivative of a constant. A constant doesn’t change, so its rate of change is zero. This makes sense because the derivative measures how quickly a function’s output changes as the input changes. If the function is always the same number, then no matter what value of \(x\) you plug in, the result doesn’t move—it’s perfectly flat.  
+A constant doesn't change, so its rate of change is zero. It doesn’t matter what value of \(x\) you plug in. You always get the same number back.  
 
 **Rule:**  
 
@@ -310,9 +440,9 @@ f'(x) = 0
 You can visualize this by graphing a constant function, such as \(f(x) = 4\). The graph is a horizontal line. Since the slope of a horizontal line is zero everywhere, the derivative is also zero everywhere.  
 
 ### Environmental Interpretation 
-This rule may seem simple, but it matters in real-world modeling. For example, suppose you measure the background level of a pollutant in a lake that remains steady over time (say, \(2\) parts per million). Because this concentration is constant, its rate of change with respect to time is zero. Similarly, a flat baseline temperature in a climate dataset or a fixed conservation quota can be represented as a constant function whose derivative is always zero.  
+Say you measure a pollutant in a lake and it stays at \(2\) parts per million all year. Its rate of change with time is zero.  
 
-The Constant Rule reminds us that when nothing changes, the mathematics reflects that stillness directly: no change means no slope, and thus a derivative of zero.Graphically, we can see this by the fact than a tangent line anywhere on the function would be 'flat' with a slope of zero.  
+On a graph, the tangent line anywhere on a constant function is flat, so the slope is zero.  
 
 ```{r constant-rule-plot-fixed, fig.cap="Constant function and its derivative.", fig.alt="Graph showing a constant function f(x) equals 4 and its derivative f prime of x equals 0 over the interval from negative 5 to 5. The function is shown as a horizontal line at y equals 4. The derivative is shown as a dashed horizontal line at y equals 0. The figure illustrates that a constant function has zero rate of change everywhere.", echo=FALSE, fig.width=6, fig.height=4}
 
@@ -341,22 +471,9 @@ legend("topright",
        lwd = 2, lty = c(1, 2))
 ```
 
-The **Constant Rule** tells us how to take the derivative of a constant. A constant doesn't change, so its rate of change is zero.
-
-**Rule:**
-
-If  
-$$
-f(x) = c
-$$  
-where \( c \) is a constant (like 3, 5, or 100), then  
-$$
-f'(x) = 0
-$$
-
 #### Environmental Example
 
-Imagine you're measuring the temperature in a perfectly climate-controlled greenhouse. If the temperature stays at 25°C all day, the rate of temperature change at any point is zero—it's constant. So the derivative is:
+Imagine a greenhouse with perfect climate control. If it stays at 25°C all day, the rate of change of temperature is zero at every moment. So the derivative is:
 
 $$
 \frac{d}{dt}(25) = 0
@@ -386,7 +503,7 @@ $$
 
 #### Takeaway
 
-If a function doesn’t change—like a flat line on a graph—its slope and rate of change are both zero. So anytime you're taking the derivative of a constant value, the result is always:
+If a function doesn’t change, its slope is zero. So the derivative of a constant is always:
 
 $$
 \boxed{0}
@@ -396,21 +513,49 @@ $$
 
 **1. A lake's baseline phosphorus concentration is 12 µg/L regardless of time. If we write this as $P(t) = 12$, what is $P'(t)$?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Is there a \(t\) in the function?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(P'(t) = 0\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $P'(t) = 0$
 
-A constant function has zero rate of change — the phosphorus level isn't increasing or decreasing. The derivative of any constant is always zero.
+A constant doesn't change. The phosphorus isn't going up or down, so its rate of change is zero.
+
+</details>
+
+</details>
 
 </details>
 
 **2. True or false: If $f'(x) = 0$ for all $x$, then $f(x)$ must equal zero.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-**False.** $f'(x) = 0$ means the function is *constant*, but that constant could be any value — not necessarily zero. For example, $f(x) = 42$ has $f'(x) = 0$.
+Think of a flat line. Does it have to sit on the \(x\)-axis?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+False
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**False.** $f'(x) = 0$ means the function is *constant*, but that constant could be any number. For example, $f(x) = 42$ has $f'(x) = 0$.
+
+</details>
+
+</details>
 
 </details>
 
@@ -418,7 +563,7 @@ A constant function has zero rate of change — the phosphorus level isn't incre
 
 ### The Power Rule
 
-The **Power Rule** is one of the most important and widely used rules in calculus. It tells us how to differentiate expressions involving powers of \(x\). Because so many functions in environmental science (and beyond) can be expressed as polynomials, this rule becomes one of the most frequently applied tools in your calculus toolkit.  
+This is the one you'll use the most. It tells us what to do with powers of \(x\), and that covers every polynomial.  
 
 **Rule:**  
 
@@ -431,7 +576,7 @@ where \( n \) is any real number, then
 f'(x) = n x^{n - 1}
 \]  
 
-The idea is straightforward: bring the exponent down in front as a multiplier, and then reduce the exponent by one. This simple pattern makes it easy to quickly compute derivatives of terms like \(x^2\), \(x^3\), or even fractional and negative powers such as \(x^{1/2}\) or \(x^{-3}\).  
+Bring the exponent down to the front, then take one off the exponent. It works for \(x^2\) and \(x^3\), and for fractions and negatives like \(x^{1/2}\) and \(x^{-3}\).  
 
 **Examples:**  
 
@@ -441,16 +586,16 @@ The idea is straightforward: bring the exponent down in front as a multiplier, a
 - \( \frac{d}{dx}(\sqrt{x}) = \frac{1}{2}x^{-1/2} \)  
 
 **Why it matters:**  
-Most polynomials, which are just sums of power functions (like \(3x^4 - 2x^2 + 7\)), can be differentiated term by term using the Power Rule. This makes them some of the easiest functions to work with in calculus.  
+A polynomial like \(3x^4 - 2x^2 + 7\) is a sum of powers, so you can do it one term at a time.  
 
 **Environmental interpretation:**  
-The Power Rule shows up when modeling physical quantities that scale with area or volume. For example:
+You'll see powers whenever something scales with area or volume. For example:
 
 - The cross-sectional **area of a circular tree trunk** is proportional to \(r^2\). If the radius of the trunk is changing over time, the rate of change of area can be found using the Power Rule.  
 - The **volume of a sphere** (like a balloon or water droplet) depends on \(r^3\). Differentiating with respect to time gives the rate at which volume changes as the radius grows or shrinks.  
 - In **allometric scaling** (relationships between body size and metabolism), power functions often describe how one ecological trait depends on another, and their rates of change can be quickly found using this rule.  
 
-By mastering the Power Rule, you gain a quick way to move from expressions of size or shape to expressions of *change*—a central theme in applying calculus to environmental science.  
+In each case the Power Rule takes you from *how big* to *how fast it's changing*.  
 
 
 ---
@@ -465,7 +610,7 @@ Here's how different powers of \( x \) behave and how their derivatives affect t
 | 1             | \( x^1 = x \)                 | Linear (straight line) | \( 1 \)                     | Flat line at 1          |
 | 2             | \( x^2 \)                     | Quadratic (parabola)   | \( 2x \)                    | Linear                   |
 | 3             | \( x^3 \)                     | Cubic curve            | \( 3x^2 \)                  | Parabola                 |
-| 4             | \( x^4 \)                     | Quartic (W-shape)      | \( 4x^3 \)                  | Cubic curve              |
+| 4             | \( x^4 \)                     | Quartic (U-shape, flatter at the bottom)      | \( 4x^3 \)                  | Cubic curve              |
 
 > **Note**: The derivative of a polynomial is always another polynomial of one degree lower.
 
@@ -485,7 +630,7 @@ $$
 H'(t) = 2t
 $$
 
-This means the tree grows faster as time increases—something we often observe in early growth stages of many plants.
+So the tree grows faster as it gets older. A young tree does that. An old one doesn't, so don't push this model too far.
 
 ---
 
@@ -514,10 +659,10 @@ Let
 $$
 V(t) = t^3
 $$  
-Where V(t) represents the volume of glacial melt water over time. To find the rate of melt is we would use the power law with $n=3$  
+Where V(t) represents the volume of glacial melt water over time. To find the rate of melt we use the power rule with $n=3$  
 $$
 V'(t) = nt^{n-1} \\
-V'(t) = n(3)t^{3-1} \\
+V'(t) = (3)t^{3-1} \\
 V'(t) = 3t^2
 $$
 
@@ -545,12 +690,47 @@ $$
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\sqrt{x} = x^{1/2}\). What's \(\frac{1}{2} - 1\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{dy}{dx} = \frac{1}{2\sqrt{x}}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+y = x^{1/2} \quad\Rightarrow\quad \frac{dy}{dx} = \frac{1}{2}x^{-1/2} = \frac{1}{2\sqrt{x}}
+\]
+At \(x = 4\) the slope is \(\frac{1}{4}\). At \(x = 100\) it's \(\frac{1}{20}\). The square root curve gets flatter and flatter, but it never stops going up.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Concept Check: The Power Rule {-}
 
 **1. Find the derivative of $f(x) = x^5$.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Bring the power down, then take one off it.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 5x^4\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$f'(x) = 5x^4$$
 
@@ -558,21 +738,51 @@ Using the power rule: bring the exponent down as a coefficient and reduce the ex
 
 </details>
 
+</details>
+
+</details>
+
 **2. The volume of a spherical raindrop is $V(r) = \frac{4}{3}\pi r^3$. Find $\frac{dV}{dr}$. What does this derivative represent physically?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\frac{4}{3}\pi\) is just a number, so it comes along for the ride.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{dV}{dr} = 4\pi r^2\), the surface area of the drop
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$\frac{dV}{dr} = 4\pi r^2$$
 
-This is the rate at which volume changes with respect to radius. Notice it equals the surface area of the sphere — as the radius increases, the volume grows at a rate proportional to the surface area.
+This is how fast the volume changes as the radius grows. It's the same as the surface area of the sphere.
+
+Think of adding a very thin layer of water to the outside. The new volume is the surface area times the thickness of that layer.
+
+</details>
+
+</details>
 
 </details>
 
 **3. Rewrite $\frac{1}{x^3}$ using a negative exponent and then differentiate.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Moving \(x^3\) to the top changes the sign of its power. One less than \(-3\) is \(-4\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(-3x^{-4} = -\frac{3}{x^4}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$\frac{1}{x^3} = x^{-3}$$
 
@@ -580,13 +790,17 @@ $$\frac{d}{dx}\left(x^{-3}\right) = -3x^{-4} = -\frac{3}{x^4}$$
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### The Constant Multiple Rule
 
-The **Constant Multiple Rule** tells us that when a function is multiplied by a constant, we can find the derivative by simply multiplying the derivative of the function by that constant.  
+If a function is multiplied by a number, leave the number alone and take the derivative of the rest.  
 
-This rule may feel obvious once you see it, but it’s surprisingly powerful. It tells us that constants don’t change the *shape* of the function’s derivative—they only *scale* it up or down. The slope patterns all stay the same, just stretched or compressed vertically.  
+Multiplying by a constant stretches the graph, so it stretches all the slopes by the same amount.  
 
 ---
 
@@ -611,15 +825,15 @@ We can also write this using the derivative operator \( \frac{d}{dx} \):
 \frac{d}{dx} \left[ c \cdot g(x) \right] = c \cdot \frac{d}{dx} \left[ g(x) \right]
 \]
 
-This shows that the operator \( \frac{d}{dx} \) "passes through" the constant—it only acts on the function part \( g(x) \), not on the constant.  
+The \( \frac{d}{dx} \) walks straight past the constant and only acts on \( g(x) \).  
 
-> This works because constants don’t change as \(x\) changes, so they don’t contribute to the rate of change. Instead, they simply scale the rate of change of the underlying function.
+> The constant doesn't depend on \(x\), so there's nothing to differentiate. It only scales the answer.
 
 ---
 
 ### Environmental Interpretation
 
-The Constant Multiple Rule is especially important in environmental modeling, where constants often represent scaling factors such as efficiency, conversion rates, or unit adjustments. These constants don’t alter *how* a system changes, only the *magnitude* of that change.  
+In a model, the constant is often a conversion factor or an efficiency. It changes *how much*, but it doesn't change the pattern.  
 
 Suppose the **CO₂ uptake** by a certain plant species is modeled by:
 
@@ -638,7 +852,7 @@ Applying the Constant Multiple Rule:
 U'(t) = c \cdot g'(t) = (0.3)(2t) = 0.6t
 \]
 
-This result tells us that the CO₂ uptake rate increases linearly with time. The coefficient \(0.6\) is simply the constant scaling the underlying process.  
+So the uptake rate goes up in a straight line, by 0.6 for each unit of time.  
 
 ---
 
@@ -704,8 +918,18 @@ The constant just **comes along for the ride**. Differentiate the function as us
 
 **1. A glacier retreats according to $L(t) = 200 - 1.5t^2$ meters, where $t$ is years. Find $L'(t)$ and interpret it.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The 200 is a constant. What's its derivative?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(L'(t) = -3t\) meters per year. It's shrinking, and it's getting faster.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$L'(t) = -3t$$
 
@@ -713,10 +937,24 @@ The retreat rate is $-3t$ meters per year. The negative sign tells us the glacie
 
 </details>
 
+</details>
+
+</details>
+
 **2. If $f(x) = 7x^4$, what is $f'(x)$?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Leave the 7 alone and use the Power Rule on \(x^4\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x) = 28x^3\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$f'(x) = 7 \cdot 4x^3 = 28x^3$$
 
@@ -724,19 +962,23 @@ The constant 7 stays as a multiplier, and we apply the power rule to $x^4$.
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### The Sum and Difference Rules
 
-The **Sum and Difference Rules** tell us that the derivative of a sum or difference is simply the sum or difference of the derivatives. In other words, differentiation distributes over addition and subtraction. This is powerful because it means we can take a complicated expression, break it into smaller, more manageable parts, and then handle each piece on its own before recombining the results.  
+If you're adding or subtracting a few terms, take the derivative of each one, then put them back together with the same signs.  
 
 For example, suppose we want to differentiate  
 \[
 f(x) = 3x^2 + \sin(x) - e^x.
 \]  
-Instead of treating the entire function as a single, tangled object, we can separate it into three parts: \(3x^2\), \(\sin(x)\), and \(-e^x\). We find the derivative of each term individually (\(6x\), \(\cos(x)\), and \(-e^x\), respectively) and then add them back together. The process mirrors how scientists often analyze complex environmental systems—by breaking them into components that are easier to study before piecing them back together into a whole.  
+It has three parts: \(3x^2\), \(\sin(x)\) and \(-e^x\). Their derivatives are \(6x\), \(\cos(x)\) and \(-e^x\). Add them up and you're done: \(6x + \cos(x) - e^x\).  
 
-In environmental contexts, this rule shows up naturally. Imagine a model of a river’s flow rate that combines multiple factors: snowmelt, rainfall, and groundwater inputs. Each of these factors may follow its own mathematical relationship with time. By using the Sum Rule, we can calculate the overall rate of change in river flow by adding the individual rates of change of snowmelt, rainfall, and groundwater. This makes the mathematics not only simpler but also more meaningful, because it aligns with how we understand real-world systems as combinations of interacting parts.  
+Think of a river fed by snowmelt, rain and groundwater. If snowmelt is adding 3 m³/s more each day, rain 2 more, and groundwater none, the river is going up by 5 m³/s each day. You add the rates.  
 
 
 ---
@@ -783,13 +1025,13 @@ $$
 U_T'(t) = \frac{d}{dt}(0.2t^2 + 0.5t +t^3) 
 $$
 
-Using the sum derivative rule we could re-write the about expression as the sum of three derivatives:
+Using the sum derivative rule we could re-write the above expression as the sum of three derivatives:
 
 $$
 U_T'(t) = \frac{d}{dt}(0.2t^2) + \frac{d}{dt}(0.5t) + \frac{d}{dt}(t^3) 
 $$
 
-One it is in this form we apply the rules we let he math tell us what to do. The above expression is saying "the rate of uptake is the sum of three derivatives". Remember $\frac{d}{dt}$ is an operator telling us to 'take the derivative of' what ever comes next.
+Once it is in this form we apply the rules and let the math tell us what to do. The above expression is saying "the rate of uptake is the sum of three derivatives". Remember $\frac{d}{dt}$ is an operator telling us to 'take the derivative of' what ever comes next.
 
 
 \begin{aligned}
@@ -858,19 +1100,43 @@ Apply known derivative rules to each term, then combine them.
 
 **1. Temperature decreases with elevation according to $T(h) = 25 - 0.0065h$, where $h$ is meters above sea level. Find $T'(h)$ and state its units.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's a straight line, so what's the slope?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(T'(h) = -0.0065\) °C per meter
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$T'(h) = -0.0065$$
 
-The units are **°C per meter**. This is the atmospheric lapse rate — temperature drops by 0.0065°C for every meter of elevation gained. Because $T(h)$ is linear, the derivative is constant.
+The units are **°C per meter**. This is the lapse rate again: it gets 0.0065°C colder for every meter you climb. It's a straight line, so the rate is the same everywhere.
+
+</details>
+
+</details>
 
 </details>
 
 **2. Find the derivative of $g(x) = 3x^4 - 2x^2 + 5x - 9$.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Four terms, one at a time. One of them disappears.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(g'(x) = 12x^3 - 4x + 5\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$g'(x) = 12x^3 - 4x + 5$$
 
@@ -878,14 +1144,32 @@ Apply the power rule to each term separately, and remember: the derivative of a 
 
 </details>
 
+</details>
+
+</details>
+
 **3. A simplified cost model for reforestation is $C(n) = 50n + 0.02n^2$, where $n$ is the number of seedlings. Find $C'(n)$ and explain what it represents.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(0.02n^2\) becomes \(0.04n\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(C'(n) = 50 + 0.04n\), roughly the cost of one more seedling
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$C'(n) = 50 + 0.04n$$
 
-This is the **marginal cost** — the cost of planting one additional seedling. Notice it increases with $n$: the more seedlings you plant, the more expensive each additional one becomes (perhaps due to labor, logistics, or site preparation).
+This is the **marginal cost**, which is roughly what it costs to plant one more seedling. It goes up with $n$, so each extra seedling costs a bit more than the last one.
+
+</details>
+
+</details>
 
 </details>
 
@@ -893,7 +1177,7 @@ This is the **marginal cost** — the cost of planting one additional seedling. 
 
 ### The Exponential Rule
 
-One of the most remarkable functions in all of calculus is the **natural exponential function (e)**:
+Here's my favorite function, the **natural exponential**:
 
 \[
 f(x) = e^x
@@ -905,13 +1189,13 @@ This function is unique because its **rate of change is equal to its value** at 
 \frac{d}{dx} (e^x) = e^x
 \]
 
-This means that the tangent line at any point on the graph has a slope equal to the height of the curve at that point. No other elementary function has this “self-replicating” property.  
+The slope at any point is the same as the height at that point. At a height of 5, the slope is 5. Apart from multiples of itself, no other function does this.  
 
 - If the function’s value is small, its slope is small.  
 - If the function’s value is large, its slope is large.  
 - Growth and steepness always keep pace with each other.  
 
-This is why \(e^x\) is so central in calculus: it perfectly embodies the idea of *proportional change*.  
+The more you have, the faster it grows. That's why \(e^x\) turns up everywhere.  
 
 ```{r exp-clean-2point2s, fig.cap="Exponential function with tangent lines at two points.", fig.alt="Graph of the exponential function y equals e to the x over the interval from negative 2 to 2. Two tangent line segments are drawn, one at x equals 0 and one at x equals 1. At each point, the tangent line touches the curve and has the same slope as the function. The labels show that the value of the function equals the value of its derivative at each point, illustrating that the derivative of e to the x is itself. The tangent lines closely match the curve near their points of contact but diverge as x moves away.", echo=FALSE, fig.width=7, fig.height=5}
 
@@ -980,7 +1264,7 @@ legend("topleft",
 
 ### Environmental Interpretation
 
-Exponential functions appear frequently in environmental science because many natural processes change *at a rate proportional to their current size or amount*. This “proportional change” is what gives rise to exponential growth or decay.  
+You get an exponential whenever something changes *in proportion to how much there is*.  
 
 Some common examples include:  
 
@@ -996,22 +1280,49 @@ Some common examples include:
 - **Atmospheric processes**  
   Exponential decay is also used to model how pollutants or greenhouse gases diminish in the atmosphere over time through processes like chemical breakdown or absorption.  
 
-These examples highlight why exponential functions are so central to environmental science: they provide a first-order approximation of how systems evolve when the rate of change depends directly on the current state. Later, more complex models (e.g., logistic growth or coupled differential equations) can capture limits and interactions, but exponential functions form the foundation.  
+None of these can go on forever. Later we'll use the logistic model, which adds a limit.  
 
 
 ---
 
 ### Key Insight
 
-The exponential function grows faster and faster, but always in proportion to how large it already is. This self-replicating property makes it powerful—and dangerous—in real-world systems.
+The exponential grows faster and faster, always in proportion to how big it already is. That's great for your savings and terrible if it's an invasive species.
 
 ::: activity
 
 **Discussion Prompt**
 
-Can you think of natural exponential processes that are of concern>
+Can you think of natural exponential processes that are of concern?
 
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look for something where the more you have, the faster you get more.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Invasive species, disease outbreaks, algal blooms and debt with interest
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **An invasive plant:** more plants make more seeds.
+- **A disease outbreak:** more sick people infect more people.
+- **An algal bloom:** every cell divides.
+- **Debt:** you pay interest on the interest.
+
+What makes them a worry is how small they look at first. If a weed doubles every week and covers the whole pond at week 10, it only covers half of it at week 9.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -1035,35 +1346,77 @@ Can you think of natural exponential processes that are of concern>
 
 **1. A bacteria population grows as $N(t) = 500e^{0.1t}$. Find $N'(t)$ and calculate the growth rate at $t = 10$ hours.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The derivative of \(0.1t\) comes out the front.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(N'(t) = 50e^{0.1t}\), and \(N'(10) \approx 136\) bacteria per hour
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$N'(t) = 500 \cdot 0.1 \cdot e^{0.1t} = 50e^{0.1t}$$
 
 At $t = 10$:
 $$N'(10) = 50e^{1} \approx 50(2.718) \approx 136 \text{ bacteria per hour}$$
 
-Notice that the growth rate itself is growing — this is the hallmark of exponential growth.
+The growth rate is growing as well. At $t = 0$ it was only 50 per hour.
+
+</details>
+
+</details>
 
 </details>
 
 **2. True or false: The derivative of $e^x$ is $xe^{x-1}$.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-**False.** That would be applying the *power rule*, which is for $x^n$, not $e^x$. The derivative of $e^x$ is $e^x$ — the exponential function is its own derivative. This is one of the most remarkable facts in calculus.
+Where's the \(x\): in the base or in the exponent?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+False. It's \(e^x\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**False.** That's the *power rule*, which is for $x^n$, where the $x$ is on the bottom. Here the $x$ is in the exponent. The derivative of $e^x$ is $e^x$.
+
+</details>
+
+</details>
 
 </details>
 
 **3. Radioactive decay is modeled by $A(t) = A_0 e^{-0.03t}$. Without computing, will $A'(t)$ be positive or negative? What does that mean?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-$A'(t)$ will be **negative** because the exponent $-0.03t$ makes the function *decrease* over time. The derivative tells us the substance is decaying — losing mass over time.
+Look at the sign in the exponent.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Negative. There's less and less of it.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+$A'(t)$ will be **negative**. The exponent is negative, so the function goes *down*. The substance is decaying.
 
 Specifically: $A'(t) = -0.03 A_0 e^{-0.03t}$. The negative coefficient confirms the decreasing trend.
+
+</details>
+
+</details>
 
 </details>
 
@@ -1073,7 +1426,7 @@ Specifically: $A'(t) = -0.03 A_0 e^{-0.03t}$. The negative coefficient confirms 
 
 The natural logarithm function \( \ln(x) \) is the **inverse** of the exponential function \( e^x \). While the exponential function grows at a rate proportional to its current size, the logarithm grows more and more slowly as \( x \) increases.  
 
-This slowing growth makes the logarithm especially useful in environmental models where **diminishing returns** or **slowing growth** are observed—for example, nutrient absorption in plants, the effect of adding fertilizer to soil, or population responses as they approach a carrying capacity.  
+That's useful when the first bit makes a big difference and each extra bit makes less. Fertilizer is like that. The first bag helps a lot, and the tenth hardly at all.  
 
 #### Inverse Functions
 
@@ -1083,9 +1436,9 @@ If a function takes you from input → output, the inverse takes you from that o
 Think of it like this:  
 
 - Multiplying by 2 and then dividing by 2 get you back where you started.  
-- Exponentials and logarithms work the same way—\(e^x\) and \(\ln(x)\) undo each other.  
+- Exponentials and logarithms work the same way. \(e^x\) and \(\ln(x)\) undo each other.  
 
-So, an inverse function is just a mathematical “reverse button.”  
+So an inverse function is a “reverse button.”  
 
 ---
 
@@ -1099,7 +1452,7 @@ So, an inverse function is just a mathematical “reverse button.”
 \frac{d}{dx} \ln(x) = \frac{1}{x}
 \]
 
-This formula tells us that as \(x\) grows, the slope decreases. For very large \(x\), the slope approaches zero—indicating almost no change.
+As \(x\) gets bigger, the slope gets smaller. For very large \(x\) the curve is almost flat, but it never stops going up.
 
 ---
 
@@ -1133,7 +1486,7 @@ The logarithmic rule is useful for modeling processes where growth slows over ti
 - **Nutrient absorption:** Plants absorb nutrients quickly when soil is depleted, but the uptake rate slows as the soil becomes saturated.  
 - **Population growth toward carrying capacity:** While early growth may look exponential, the long-term response often involves slowing growth that logarithms help describe.  
 
-In each case, the logarithm captures the idea that the “marginal returns” diminish as the system grows larger.  
+In each case, you get less and less back for each extra unit you put in.  
 
 ---
 
@@ -1149,8 +1502,18 @@ In each case, the logarithm captures the idea that the “marginal returns” di
 
 **1. Find $\frac{d}{dx}[\ln(x)]$. If $x$ represents concentration in mg/L, what are the units of the derivative?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Units of the top over units of the bottom. A log has no units.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{1}{x}\), with units of L/mg
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$\frac{d}{dx}[\ln(x)] = \frac{1}{x}$$
 
@@ -1158,10 +1521,24 @@ If $x$ is in mg/L, then the derivative has units of $\frac{1}{\text{mg/L}}$, or 
 
 </details>
 
+</details>
+
+</details>
+
 **2. The pH of a solution is defined as $\text{pH} = -\log_{10}[H^+]$. If we write this using natural log, $\text{pH} = -\frac{\ln[H^+]}{\ln 10}$, what is $\frac{d(\text{pH})}{d[H^+]}$?**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\ln 10\) is a constant, so \(-\frac{1}{\ln 10}\) comes along for the ride.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(-\frac{1}{[H^+]\ln 10}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 $$\frac{d(\text{pH})}{d[H^+]} = -\frac{1}{\ln(10)} \cdot \frac{1}{[H^+]}$$
 
@@ -1169,25 +1546,29 @@ The derivative is always negative, which makes sense: as hydrogen ion concentrat
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ## Product, Quotient, and Chain Rule
 
-So far, we've explored basic derivative rules for individual terms—constants, powers, exponentials, and logarithms. But what happens when functions are **combined**?
+So far we've done one piece at a time: constants, powers, exponentials and logs. But what happens when functions are **combined**?
 
-In real-world environmental systems, variables are rarely isolated. Instead, they interact:
+In a real system, that happens all the time:
 
 - A **pollution level** might depend on **population size × emission rate**
 - A **species population** might grow based on **a changing habitat and food supply**
 - A **rate of nutrient absorption** might be modeled by a **composite function** like \( \ln(e^{kt}) \)
 
-In these situations, we need a new set of rules to differentiate **combined functions**:
+For these we need three more rules:
 
 - The **Product Rule**: for multiplying two functions
 - The **Quotient Rule**: for dividing two functions
 - The **Chain Rule**: for nested (composite) functions
 
-These rules help us break down complex expressions into manageable parts, and they are essential for modeling dynamic, interconnected systems in environmental science.
+Your job is to look at a function and decide which one you need.
 
 ---
 
@@ -1227,7 +1608,7 @@ To find how fast emissions are growing, we use the **product rule**:
 C'(t) = P'(t) \cdot E(t) + P(t) \cdot E'(t)
 \]
 
-This lets us understand whether total emissions are rising due to more people, more emissions per person, or both.
+So you can see how much of the rise is from more people, and how much is from each person emitting more.
 
 ---
 
@@ -1284,7 +1665,7 @@ This lets us account for how growth indirectly changes with time due to temperat
 
 ## The Product Rule
 
-In calculus, the **Product Rule** is used to take the derivative of a product of two functions. If a quantity depends on **two changing functions multiplied together**, we can’t simply take the derivative of each part independently. We need a rule that accounts for how both parts change together.
+Use the **Product Rule** when **two functions are multiplied together** and both of them are changing. You can't just take the two derivatives and multiply them. (Try it with \(x \cdot x\). You'd get 1, and we know the answer is \(2x\).)
 
 The rule is written as:
 \[
@@ -1307,6 +1688,7 @@ Think of a **rectangle** whose sides change with \(x\): width \(= f(x)\), height
 The **area** is \(A(x) = f(x)\,g(x)\).
 
 When \(x\) increases a tiny amount, both sides change a tiny bit. The area increases due to:
+
 1) the width changing while the height is held (momentarily) fixed, **plus**
 2) the height changing while the width is held (momentarily) fixed.
 
@@ -1324,28 +1706,66 @@ A'(x) = f(x)g'(x) + f'(x)g(x).
 ::: activity
 **Quick Activity: Visualizing the Product Rule with Area**
 
-Imagine a square whose side length depends on \(x\). At some moment, its sides have length \(f(x)\) and \(g(x)\). The *area* is:
+Imagine a rectangle whose sides depend on \(x\). At some moment, its sides have length \(f(x)\) and \(g(x)\). The *area* is:
 
 \[
 A(x) = f(x) \cdot g(x)
 \]
 
-Now suppose \(x\) increases by a tiny amount. Both sides of the square grow a little bit, which means new *thin strips of area* get added around the edges.
+Now suppose \(x\) increases by a tiny amount. Both sides of the rectangle grow a little bit, which means new *thin strips of area* get added around the edges.
 
 **Instructions:**
+
 1. *Draw a rectangle* on your paper. Label the horizontal side \(f(x)\) and the vertical side \(g(x)\).  
 2. *Increase both sides slightly*: imagine the new side lengths are \(f(x) + \Delta f\) and \(g(x) + \Delta g\).  
 3. *Shade in the new area* that gets added:
 
    - A *horizontal strip* of area: \(f(x)\cdot \Delta g\)  
    - A *vertical strip* of area: \(g(x)\cdot \Delta f\)  
-   - (Ignore the tiny corner piece \(\Delta f \cdot \Delta g\)—it’s very small compared to the strips.)  
+   - (Ignore the tiny corner piece \(\Delta f \cdot \Delta g\). It’s very small compared to the strips.)  
 4. *Identify each piece*: which strip corresponds to \(f(x)\,g'(x)\), and which to \(f'(x)\,g(x)\)?  
 5. *Connect back*: notice that the *total new area* is just the sum of those strips, which is exactly the *Product Rule*.
 
 **Discussion Prompt**  
 Why do we get two separate terms instead of one? What would happen if we only counted one strip?  
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The strip along the top is as wide as the rectangle. How tall is it?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The strip \(f\cdot\Delta g\) gives \(f(x)g'(x)\), and the strip \(g\cdot\Delta f\) gives \(f'(x)g(x)\). Both sides grew, so there are two terms.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r product-rule-strips, fig.cap="A rectangle that grows on two sides.", fig.alt="A blue rectangle labeled f times g. A green strip along the top is labeled f times delta g. A red strip along the right side is labeled g times delta f. A tiny gray corner is labeled ignore.", echo=FALSE, fig.height=4.5}
+op <- par(mar = c(3, 3, 1, 1)); plot(NA, xlim = c(0, 7.4), ylim = c(0, 5), axes = FALSE, xlab = "", ylab = "", asp = 1)
+rect(0, 0, 5, 3.4, col = "#dbe6f4", border = "#1a4b8c", lwd = 2); rect(0, 3.4, 5, 4.1, col = "#cfe6d8", border = "#1a5e3a", lwd = 2)
+rect(5, 0, 5.8, 3.4, col = "#f3d5d2", border = "#9a2820", lwd = 2); rect(5, 3.4, 5.8, 4.1, col = "gray85", border = "gray40")
+text(2.5, 1.7, expression(f %.% g), cex = 1.4); text(2.5, 3.75, expression(f %.% Delta*g), cex = 1.2); text(5.4, 1.7, expression(g %.% Delta*f), cex = 1.2, srt = 90)
+text(6.4, 3.75, "ignore", cex = 0.9); text(2.5, -0.35, "f", cex = 1.2, xpd = TRUE); text(-0.3, 1.7, "g", cex = 1.2, xpd = TRUE); par(op)
+```
+
+**Which strip is which?** Divide each strip by \(\Delta x\):
+
+- \(f \cdot \Delta g\) becomes \(f(x)\,g'(x)\). The height changed.
+- \(g \cdot \Delta f\) becomes \(f'(x)\,g(x)\). The width changed.
+
+**Why two terms?** The rectangle grew in two directions, so there are two strips. If you only counted one, you'd be saying the other side hadn't moved.
+
+**With numbers:** a 5 by 3 rectangle grows to 5.1 by 3.1. The strips add \(5(0.1) + 3(0.1) = 0.8\). The real change is \(15.81 - 15 = 0.81\). The missing 0.01 is the corner.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -1401,12 +1821,12 @@ Differentiate \( f(x) = (2x^2)(\ln x) \).
 
 - The Product Rule ensures both changing parts of the product are accounted for.  
 - Each derivative rule (Power, Logarithm, Constant Multiple) can appear inside a Product Rule problem.  
-- Simplification at the end often reveals a cleaner structure—in this case, notice how both terms share a factor of \(x\):  
+- Tidy up at the end. Here both terms have a factor of \(x\):  
   \[
   f'(x) = x(2 + 4\ln x).
   \]
 
-Factoring can make the expression easier to interpret, especially if you’ll use it later in optimization or modeling.
+Factoring like this makes it much easier to find where the derivative is zero, and we'll be doing a lot of that soon.
 
 
 ---
@@ -1473,6 +1893,7 @@ When using \(f\) and \(g\) notation, the Product Rule formula is straightforward
 ### Environmental Example
 
 Suppose total forest **biomass** \(B(t)\) is the product of:
+
 - **Tree density** \(D(t) = 50e^{0.02t}\)  
   (number of trees per hectare, growing approximately exponentially),  
 - **Average tree mass** \(M(t) = 100 + 5\sin t\)  
@@ -1527,12 +1948,12 @@ B(t) = D(t)\,M(t).
 - **Second term:** \(e^{0.02t}(100 + 5\sin t)\)  
   captures the effect of **increasing density**. Even if individual trees aren’t changing much, adding more trees steadily increases total biomass.  
 
-Together, these terms highlight how **two biological processes interact**: population expansion and seasonal changes in individual growth. The Product Rule ensures both are accounted for simultaneously.  
+You need both terms. The forest gains biomass because there are more trees, and because each tree is changing.  
 
 ---
 
 **Big Idea:**  
-The Product Rule isn’t just an abstract formula—it matches how environmental systems behave. Complex outcomes often come from **two simpler factors interacting**, and calculus gives us a precise way to measure those interactions.
+When two things are changing at once, you need a term for each one.
 
 ---
 
@@ -1546,9 +1967,9 @@ The Product Rule isn’t just an abstract formula—it matches how environmental
 
 ### Common Pitfalls & Quick Checks
 
-- **Wrong pattern:** \((uv)' \neq u'v'\) — you must **add** the two terms \(u\,v' + u'\,v\).
+- **Wrong pattern:** \((uv)' \neq u'v'\). You must **add** the two terms \(u\,v' + u'\,v\).
 - **Units check:** If \(u\) has units A and \(v\) has units B, then each term in \(u\,v' + u'\,v\) has units A·B per unit \(x.\) Mismatched units can reveal algebra slips.
-- **Symmetry check:** Swapping \(u\) and \(v\) leaves \(u\,v' + u'\,v\) unchanged—good sanity check.
+- **Symmetry check:** if you swap \(u\) and \(v\), \(u\,v' + u'\,v\) doesn't change. So it doesn't matter which one you call \(u\).
 
 ---
 
@@ -1560,6 +1981,42 @@ The Product Rule isn’t just an abstract formula—it matches how environmental
 3) Environmental: If river discharge \(Q(t) = A(t)\,v(t)\) with cross-sectional area \(A\) and velocity \(v\), write \(Q'(t)\) and explain each term in words.
 
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+All three are products. For 2, both terms will have an \(e^x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1) \(x^2(3\ln x + 1)\)  2) \(e^x(1+x)^2\)  3) \(Q' = A'v + Av'\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1)**
+\[
+f'(x) = (3x^2)(\ln x) + (x^3)\left(\frac{1}{x}\right) = 3x^2\ln x + x^2 = x^2(3\ln x + 1)
+\]
+
+**2)**
+\[
+g'(x) = (2x)e^x + (1+x^2)e^x = e^x(1 + 2x + x^2) = e^x(1+x)^2
+\]
+
+**3)**
+\[
+Q'(t) = A'(t)\,v(t) + A(t)\,v'(t)
+\]
+The first term is the extra flow because the river is getting deeper or wider. The second is the extra flow because the water is moving faster. In a flood you get both.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -1582,24 +2039,48 @@ The Product Rule isn’t just an abstract formula—it matches how environmental
 - c) $f(x) = (2x+1)(x^3 - 4)$
 - d) $f(x) = 5 \ln(x)$
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Are there two pieces *multiplied* together, and do they both have an \(x\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+b) and c)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **b)** and **c)** require the product rule.
 
-- a) is just a constant multiple of a power — use the constant multiple rule
+- a) is just a constant times a power, so use the constant multiple rule
 - b) is a product of two *different types* of functions ($x^2$ and $e^x$)
 - c) is a product of two polynomial expressions
-- d) is just a constant multiple of $\ln(x)$ — use the constant multiple rule
+- d) is just a constant times $\ln(x)$, so use the constant multiple rule
 
 **The key question:** are there two separate functions being *multiplied* together, where both depend on $x$?
 
 </details>
 
+</details>
+
+</details>
+
 **2. Biomass accumulation in a forest can be modeled as $B(t) = t^2 \cdot e^{-0.1t}$ (growth times natural decay). Find $B'(t)$ using the product rule.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(u = t^2\) and \(v = e^{-0.1t}\). You'll need the Chain Rule for \(v'\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(B'(t) = e^{-0.1t}(2t - 0.1t^2)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Let $u = t^2$ and $v = e^{-0.1t}$.
 
@@ -1613,11 +2094,15 @@ Setting this to zero: $t(2 - 0.1t) = 0$, giving $t = 0$ or $t = 20$. So biomass 
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ## The Quotient Rule
 
-In calculus, the **Quotient Rule** is used to take the derivative of a **quotient of two functions**. If a quantity depends on one function **divided by** another, we need a rule that tells us how to account for both the numerator and the denominator changing at the same time.
+Use the **Quotient Rule** when one function is **divided by** another and both of them are changing.
 
 The rule is written as:
 
@@ -1631,13 +2116,13 @@ You may also see this written using **\( u \)** and **\( v \)** notation:
 \frac{d}{dx} \left( \frac{u}{v} \right) = \frac{v \cdot u' - u \cdot v'}{v^2}
 \]
 
-Here, \( u \) and \( v \) are **dummy variables**—stand-ins for the numerator and denominator functions. They're useful for understanding the structure of the rule, but in real problems, you’ll work with named expressions like \( f(x) \), \( C(t) \), or \( B(t) \).
+\( u \) is the top and \( v \) is the bottom. That's all they mean.
 
 ---
 
 ### Why Does the Rule Work?
 
-When dividing two functions, both the top and bottom are changing—and that affects the overall rate of change. The **Quotient Rule** carefully balances these changes:
+If the top grows, the fraction goes up. If the bottom grows, the fraction goes down. That's where the minus sign comes from:
 
 - It starts with the derivative of the **top** times the **bottom**
 - Then subtracts the **top** times the derivative of the **bottom**
@@ -1703,7 +2188,7 @@ f(x) = \frac{2x^2 + 3}{x + 1}.
 ---
 
 ### Key Idea  
-The Quotient Rule accounts for the fact that **both numerator and denominator are changing**. The subtraction ensures we capture the effect of the denominator’s change correctly. Forgetting the subtraction is one of the most common student mistakes.  
+The top and the bottom are **both changing**, and they pull in opposite directions. So don't lose the minus sign, and get the order right.  
 
 
 ### Example 2: Environmental Application
@@ -1746,7 +2231,7 @@ Let’s find the rate of change \( C'(t) \), step by step.
    C'(t) = \frac{10000 + 200\cos(t) + 1000\sin(t) + 200t\sin(t)}{(500 + 10\cos(t))^2}
    \]
 
-This expression tells you how quickly the concentration is changing over time—factoring in both the growing nutrient load and seasonal fluctuations in water volume.
+It's not pretty, but you can put in any \(t\) and find out how fast the concentration is changing.
 
 ---
 
@@ -1757,13 +2242,13 @@ This expression tells you how quickly the concentration is changing over time—
 > Remember:
 > - Differentiate the **top and bottom** separately
 > - Apply the rule: \( \frac{v \cdot u' - u \cdot v'}{v^2} \)
-> - Keep track of signs—subtraction matters!
+> - Keep track of the minus sign!
 > - This rule tells you **exactly what to do** in a structured, step-by-step way.
 
 
 ## The Chain Rule
 
-In calculus, the **Chain Rule** is used when you're taking the derivative of a **composite function**—that is, one function **nested** inside another. This happens all the time in environmental modeling, where one variable depends on another that itself is changing.
+Use the **Chain Rule** when one function is **inside** another. In environmental science that's all the time: metabolism depends on temperature, and temperature depends on time.
 
 The Chain Rule is written as:
 
@@ -1783,7 +2268,7 @@ Here, \( y = f(u) \) and \( u = g(x) \), so you’re taking the derivative of th
 
 ### Composite Functions (Plain English)
 
-Before you apply the Chain Rule, it’s helpful to get a clear sense of what a **composite function** is in everyday terms.  
+First, what's a **composite function**?  
 
 - A composite function is when **one function feeds into another**.  
 - Think of it like a pipeline: the output of the first function becomes the input of the second.  
@@ -1795,7 +2280,7 @@ Examples in words:
 
 So instead of two functions side by side (product) or one divided by another (quotient), a composite is one function **wrapped inside** another.  
 
-**Plain English rule:** When you differentiate a composite, you have to respect the layers. Start with the **outside layer**, then peel back and multiply by the derivative of the **inside layer**. It’s like peeling an onion, one layer at a time.
+**In plain English:** work from the outside in. Take the derivative of the **outside layer** and leave the inside alone. Then multiply by the derivative of the **inside layer**. It's like peeling an onion, one layer at a time.
 
 
 ### Why Does the Rule Work?
@@ -1817,6 +2302,7 @@ Let’s introduce some symbols:
 - Let \(t\) = time (in hours).  
 
 Try this:
+
 - What is C a function of? Write the expression
 - What is s a function of? Write the expression
 - Can you combine these two functions as a *composite* function?
@@ -1844,8 +2330,50 @@ This is the *Chain Rule* in action: the overall rate is the product of the two l
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
->The Chain Rule is just formalizing the idea of a “rate of a rate.” If you know **how fast one thing changes with another**, and **how that second thing changes with time**, you can multiply the two to find the total rate of change.
+Distance from camp depends on how far along the trail you are. How far along the trail you are depends on the time.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(C(s)\) and \(s(t)\) combine to \(C(s(t))\), and you multiply the two rates
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Step 2:**
+
+- \(C\) is a function of \(s\): \(C(s)\)
+- \(s\) is a function of \(t\): \(s(t)\)
+- Together: \(C(s(t))\)
+
+**Step 3:**
+
+1. \(\frac{dC}{ds}\) is how much further from camp you get for each mile of trail.
+2. \(\frac{ds}{dt}\) is your walking speed, in miles of trail per hour.
+
+**Step 4, with numbers:** you walk 3 miles of trail per hour, and the trail winds so much that each mile only takes you 0.6 miles further from camp:
+\[
+\frac{dC}{dt} = 0.6 \times 3 = 1.8\ \frac{\text{miles}}{\text{hour}}
+\]
+
+**Step 5:**
+
+- **Why multiply?** You get 0.6 miles *for each* of the 3 miles. Check the units as well: \(\frac{\text{miles from camp}}{\text{mile of trail}} \times \frac{\text{miles of trail}}{\text{hour}}\). The miles of trail cancel. If you added them, nothing would cancel.
+- **Straight or winding?** On a dead straight trail, \(\frac{dC}{ds} = 1\), and you get away from camp at your walking speed. On a loop trail it turns negative as you head back.
+- **Why we need it:** time never touches \(C\) directly. It changes \(s\), and \(s\) changes \(C\).
+
+</details>
+
+</details>
+
+</details>
+
+
+
+>If you know **how fast one thing changes with another**, and **how fast that second thing changes with time**, multiply the two.
 
 
 
@@ -1973,7 +2501,7 @@ We want to differentiate \(M(t)\) with respect to time \(t\) to see **how quickl
      \frac{dM}{du} = 0.2e^{0.2u}
      \]  
      
-> This says that metabolism increases at a rate proportional to its current level—classic exponential growth.  
+> The warmer it is, the faster metabolism goes up with each extra degree. That's exponential growth.  
 
    - Inner derivative:  
      \[
@@ -2002,7 +2530,7 @@ We want to differentiate \(M(t)\) with respect to time \(t\) to see **how quickl
    M'(t) = e^{2 + \sin(t)} \cdot \cos(t).\\
    \]
 
-> Notice how cleanly the constants combine—the factor of \(0.2\) and the \(5\) become a neat multiplier of \(1\).  
+> The \(0.2\) and the \(5\) multiply to give \(1\), so they disappear.  
 > The result shows metabolism change is driven by both the **direction of temperature change** (sign of \(\cos t\)) and the **magnitude of metabolism** (the exponential).
 
 ---
@@ -2013,7 +2541,7 @@ We want to differentiate \(M(t)\) with respect to time \(t\) to see **how quickl
 - When \(\cos(t) < 0\): temperature is falling, so metabolism is decreasing.  
 - When \(\cos(t) = 0\): temperature is at its peak or trough, so metabolism is momentarily changing at rate zero (flat slope).  
 
-This matches ecological intuition: metabolism accelerates most when temperature is changing quickly, and stabilizes when temperature is near extremes.  
+So metabolism changes the most while the temperature is changing quickly, and settles down near the warmest and coldest times.  
 
 ---
 
@@ -2025,7 +2553,7 @@ This example shows why the **Chain Rule is essential in environmental modeling**
 
 ### Summary
 
-> The **Chain Rule** is used when one function is **inside another**—a composite function.  
+> Use the **Chain Rule** when one function is **inside another** (a composite function).  
 >
 > - Step 1: Identify the **outer function** and the **inner function**.  
 > - Step 2: Differentiate each one.  
@@ -2042,8 +2570,18 @@ This example shows why the **Chain Rule is essential in environmental modeling**
 
 **1. Identify the "outer" and "inner" functions in $f(x) = e^{-0.03x^2}$.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If you were putting in a number, what would you work out first? That's the inside.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Outer: \(e\) to the power of something. Inner: \(-0.03x^2\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 - **Outer function:** $e^{(\cdot)}$ (the exponential)
 - **Inner function:** $-0.03x^2$ (what's plugged into the exponential)
@@ -2054,23 +2592,51 @@ $$f'(x) = e^{-0.03x^2} \cdot (-0.06x) = -0.06x \, e^{-0.03x^2}$$
 
 </details>
 
+</details>
+
+</details>
+
 **2. Dissolved oxygen in a lake follows $D(t) = \ln(t^2 + 1)$. Find $D'(t)$.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One over the inside, times the derivative of the inside.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(D'(t) = \frac{2t}{t^2+1}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 The outer function is $\ln(\cdot)$ and the inner is $t^2 + 1$.
 
 $$D'(t) = \frac{1}{t^2 + 1} \cdot 2t = \frac{2t}{t^2 + 1}$$
 
-At $t = 0$, $D'(0) = 0$ \u2014 the dissolved oxygen isn't changing. For $t > 0$, $D'(t) > 0$ \u2014 DO is increasing, but at a decreasing rate.
+At $t = 0$, $D'(0) = 0$, so the dissolved oxygen isn't changing. For $t > 0$, $D'(t) > 0$, so DO is increasing. The rate is fastest at $t = 1$ and slows down after that.
+
+</details>
+
+</details>
 
 </details>
 
 **3. True or false: $\frac{d}{dx}[\ln(5x)] = \frac{1}{5x}$.**
 
-<details>
-<summary><strong>Click to reveal answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Is the inside just \(x\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+False. It's \(\frac{1}{x}\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **False.** By the chain rule:
 $$\frac{d}{dx}[\ln(5x)] = \frac{1}{5x} \cdot 5 = \frac{1}{x}$$
@@ -2079,13 +2645,17 @@ The $5$ from the derivative of the inner function cancels the $5$ in the denomin
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ## Implicit Differentiation
 
-In calculus, **Implicit Differentiation** is used when a function is **not given explicitly** as \( y = f(x) \), but rather when \( x \) and \( y \) are **entangled** in an equation.  
+Sometimes you can't get \( y \) on its own. The \( x \) and the \( y \) are **tangled up** in the same equation. That's when you use **Implicit Differentiation**.  
 
-This happens often in environmental systems—where variables are linked through physical laws or conservation relationships rather than simple functions.
+It comes up when variables are tied together by a physical law, and nobody hands you a neat \( y = \) something.
 
 The key idea:  
 When differentiating an equation involving both \(x\) and \(y\), **treat \(y\) as a function of \(x\)** (even if you can’t solve for it directly), and apply the **Chain Rule** whenever you differentiate a term involving \(y\).  
@@ -2110,9 +2680,9 @@ Still, we can find the slope of the curve \(\frac{dy}{dx}\) by **differentiating
 
 ### Why Does It Work?
 
-Imagine you’re measuring **depth** and **temperature** at a point in a lake. The two are linked by complex physical processes—**pressure increases with depth**, **light penetration decreases**, and **mixing layers** between warm surface water and cool bottom water shift with the weather. Because of all these intertwined effects, there’s no simple formula like \(T = f(D)\) that perfectly describes temperature as a function of depth.  
+Say you're measuring **depth** and **temperature** in a lake. The two are linked by sunlight, mixing and the weather, so there's no simple formula like \(T = f(D)\).  
 
-Yet, we know that **a small change in depth causes a small change in temperature**—perhaps a few tenths of a degree per meter depending on the thermocline. Even if we can’t explicitly solve for \(T(D)\), we can still ask: *how fast does temperature change with depth right here?*
+We still know that **a small change in depth gives you a small change in temperature**. So we can ask: *how fast does the temperature change with depth, right here?*
 
 To find that rate, we take the **derivative of the relationship itself**, even if \(T\) and \(D\) appear together in an equation like  
 \[
@@ -2120,11 +2690,11 @@ F(D, T) = 0.
 \]  
 When we differentiate both sides with respect to \(D\), we apply the Chain Rule to any term involving \(T\), because \(T\) changes as \(D\) changes.  
 
-This is exactly what **implicit differentiation** does—it formalizes how we compute **slopes and sensitivities** in systems where variables are intertwined by physical laws rather than expressed as neat functions. It lets us answer questions like,
+That's **implicit differentiation**. It answers questions like,
 
 > “If I go 1 m deeper, how much colder does the water get?”  
 
-without ever needing to untangle \(T\) as a direct function of \(D\).
+and you never have to get \(T\) on its own.
 
 
 ---
@@ -2187,15 +2757,15 @@ So:
 ::: activity
 **The Contour Map Analogy**
 
-Imagine standing on a **topographic map** — the kind that shows lines of equal elevation, called **contours**.  
-Each line represents all the points \((x, y)\) where the **elevation** \(E(x, y)\) is the same — for example, \(E(x, y) = 25\) meters.
+Imagine standing on a **topographic map**, the kind that shows lines of equal elevation, called **contours**.  
+Each line joins all the points \((x, y)\) with the same **elevation** \(E(x, y)\). For example, \(E(x, y) = 25\) meters.
 
 That’s an **implicit relationship** between \(x\) and \(y\):  
 you don’t have elevation written as “\(y = f(x)\)” or “\(x = f(y)\)”.  
 Instead, both variables are connected through the condition that elevation stays constant.
 
 Now imagine walking **along** one of those contour lines.  
-If you take a small step eastward (a change in \(x\)), you’ll also need to move slightly north or south (a change in \(y\)) to **stay on the same contour** — that is, to keep the elevation \(E(x, y)\) constant.
+If you take a small step east (a change in \(x\)), you’ll also have to move a little north or south (a change in \(y\)) to **stay on the same contour**.
 
 That small “north/south adjustment” per unit “eastward step” is exactly what  
 \[
@@ -2209,7 +2779,7 @@ So, just like tracing a contour line:
 
 - \(E(x, y)\) is the fixed relationship (like \(x^2 + y^2 = 25\)).
 - As you move in \(x\), \(y\) must adjust to stay on that curve.
-- The **ratio** of those small changes — \(\frac{dy}{dx}\) — is what **implicit differentiation** gives you.
+- The **ratio** of those small changes is \(\frac{dy}{dx}\). That's what **implicit differentiation** gives you.
 
 ```{r contour-energy-map, fig.cap="Contour map of E(x, y) = x^2 + y^2.", fig.alt="Contour plot of the function E(x, y) equals x squared plus y squared over a square region from negative 5 to 5 in both directions. The contours are concentric circles centered at the origin, with increasing values moving outward. Labeled contour levels include 1, 4, 9, 16, and 25. A point at coordinates (3, 4) is marked and labeled E equals 25, showing that all points on the same circle have the same function value. The figure illustrates how contour lines represent constant values of a function in two variables.", echo=FALSE}
 
@@ -2238,7 +2808,7 @@ text(3, 4, "E = 25", pos = 4, col = "tomato")
 
 ---
 
-> **Takeaway:** Implicit differentiation is like walking along a contour line —  
+> **Takeaway:** implicit differentiation is like walking along a contour line.  
 > you can’t separate \(x\) and \(y\), but you can still describe how one must change to keep the relationship balanced.
 
 ---
@@ -2305,8 +2875,7 @@ k[(L - 100) + (T - 5)\frac{dL}{dT}] = 0
 
 ### Key Takeaway
 
-Implicit differentiation extends the Chain Rule to relationships that **can’t be untangled** into a single function.  
-It’s the calculus tool for understanding how interconnected variables co-adjust—essential for studying **feedbacks** and **constraints** in environmental systems.
+You don't have to untangle an equation to find its slope. Differentiate everything, and remember that \(y\) depends on \(x\).
 
 
 
@@ -2317,12 +2886,11 @@ It’s the calculus tool for understanding how interconnected variables co-adjus
 
 ### Skill Drills — Build Comfort Through Repetition
 
-When you first learned multiplication tables, you didn’t stop after doing one or two — you practiced until you could recall them without thinking.  
-Derivatives work the same way. The goal here isn’t to memorize answers, but to **train your brain to recognize patterns and apply the right rule automatically**.  
+You learned your times tables by doing them over and over, until you didn't have to think. Derivatives are the same.  
 
-The faster and more confidently you can work with the **basic derivative rules** — constant, power, constant multiple, sum/difference, exponentials, logarithms, and simple trigonometric derivatives — the more mental bandwidth you’ll have later for tackling bigger problems involving multiple rules, chain rule, or real-world applications.  
+If you can do the **basic rules** without thinking, you'll have your brain free for the hard parts later.  
 
-These problems are your **reps in the derivative gym**. Work through them steadily, write each step, and check your answers. Over time, your speed and accuracy will improve without you even noticing.
+These are your **reps in the derivative gym**. Do a few, check them, then do a few more.
 
 ---
 
@@ -2380,110 +2948,114 @@ Differentiate each function using only the **basic derivative rules** (no produc
 49. \( J(t) = 2\sin t - 0.5\tan t \)  
 50. \( K(x) = e^{x} + \ln x - x^{4} \)
 
-<details>
-<summary><strong>Click to reveal solutions</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-Below are the derivatives of each function, computed using only **basic derivative rules**.
+Write roots and fractions as powers first. For something like \(e^{-5x}\), the \(-5\) comes out the front.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
 1. \( f'(x) = 0 \)
-
 2. \( g'(x) = 5x^4 \)
-
 3. \( h'(x) = 6x^{-3} \)
-
 4. \( p'(t) = \dfrac{1}{2}t^{-1/2} \)
-
 5. \( q'(s) = -3s^{-4} \)
-
 6. \( r'(x) = 28x^6 - 5 \)
-
 7. \( m'(y) = -2y^3 + 14y \)
-
 8. \( n'(z) = 12e^{z} \)
-
 9. \( k'(x) = -5e^{-5x} \)
-
 10. \( P'(t) = \dfrac{1}{t} \)
-
 11. \( Q'(r) = \dfrac{5}{r} - 2 \)
-
 12. \( R'(\theta) = \cos\theta \)
-
 13. \( S'(\theta) = -\sin\theta \)
-
 14. \( T'(x) = -\sec^2 x \)
-
 15. \( U'(s) = 3s^{-2/3} + 2s^{-3/2} \)
-
 16. \( V'(t) = 18e^{3t} \)
-
 17. \( W'(x) = 0.4x^3 - 0.75x^{-4} \)
-
 18. \( X'(y) = 2\cos y + 3\sin y \)
-
 19. \( Y'(x) = 4e^{x} + \dfrac{1}{x} \)
-
 20. \( Z'(\theta) = 10\theta - 7\cos\theta + e^{\theta} \)
-
 21. \( f'(x) = 0 \)
-
 22. \( g'(x) = 15 \)
-
 23. \( h'(t) = 10t^9 \)
-
 24. \( p'(s) = 16s^{-5} \)
-
 25. \( q'(y) = \dfrac{1}{3}y^{-2/3} \)
-
 26. \( r'(x) = -35x^{-6} \)
-
 27. \( m'(z) = \dfrac{1}{2}z^{-1/2} + \dfrac{1}{2}z^{-3/2} \)
-
 28. \( n'(t) = 4t^7 - 9t^2 + 2 \)
-
 29. \( k'(x) = \dfrac{3}{2}x^{-7} + 18x \)
-
 30. \( P'(t) = 100e^{t} \)
-
 31. \( Q'(r) = -0.2e^{-0.2r} \)
-
 32. \( R'(\theta) = \dfrac{1}{\theta} \)
-
 33. \( S'(x) = -\dfrac{6}{x} + 8 \)
-
 34. \( T'(t) = \cos t \)
-
 35. \( U'(\theta) = \sin\theta \)
-
 36. \( V'(x) = 12\sec^2 x \)
-
 37. \( W'(s) = \dfrac{3}{4}s^{-1/4} - \dfrac{8}{3}s^{-5/3} \)
-
 38. \( X'(t) = -1.5t^4 - 10t^{-5} \)
-
 39. \( Y'(y) = 63e^{7y} \)
-
 40. \( Z'(x) = -4e^{-4x} + 5e^{5x} \)
-
 41. \( A'(u) = 2\cos u - 3\sin u \)
-
 42. \( B'(\theta) = -\cos\theta + \sin\theta \)
-
 43. \( C'(x) = 63x^8 - 3x^{-10} \)
-
 44. \( D'(t) = -16e^{2t} - 5e^{-t} \)
-
 45. \( E'(s) = \dfrac{1}{s} - 4e^{s} \)
-
 46. \( F'(y) = \dfrac{3}{2}y^{-1/2} - 10y^{3/2} \)
-
 47. \( G'(x) = \dfrac{7}{3}x^{4/3} + \dfrac{35}{3}x^{-10/3} \)
-
 48. \( H'(z) = 0.05z^4 - 60z^{-6} \)
-
 49. \( J'(t) = 2\cos t - 0.5\sec^2 t \)
-
 50. \( K'(x) = e^{x} + \dfrac{1}{x} - 4x^3 \)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Every one of these is one of the patterns below. If you missed one, find its pattern.
+
+**No \(x\) at all** (1, 21): the answer is 0.
+
+**Plain powers** (2, 6, 22, 23, 28): bring the power down, take one off.
+\[
+r(x) = 4x^7 - 5x + 2 \quad\Rightarrow\quad r'(x) = 4 \cdot 7x^6 - 5 + 0 = 28x^6 - 5
+\]
+
+**Roots** (4, 25, 27, 46): write them as powers first.
+\[
+q(y) = \sqrt[3]{y} = y^{1/3} \quad\Rightarrow\quad q'(y) = \tfrac{1}{3}y^{1/3 - 1} = \tfrac{1}{3}y^{-2/3}
+\]
+
+**Something over a power** (5, 26): move it to the top and change the sign of the power.
+\[
+r(x) = \frac{7}{x^5} = 7x^{-5} \quad\Rightarrow\quad r'(x) = 7(-5)x^{-6} = -35x^{-6}
+\]
+
+**Negative powers** (3, 17, 24, 29, 38, 43, 47, 48): one less than \(-3\) is \(-4\). Two minus signs make a plus.
+\[
+h(x) = -3x^{-2} \quad\Rightarrow\quad h'(x) = (-3)(-2)x^{-3} = 6x^{-3}
+\]
+
+**Fractional powers** (15, 37): watch the subtraction, \(\frac{3}{4} - 1 = -\frac{1}{4}\).
+\[
+W(s) = s^{3/4} + 4s^{-2/3} \quad\Rightarrow\quad W'(s) = \tfrac{3}{4}s^{-1/4} - \tfrac{8}{3}s^{-5/3}
+\]
+
+**\(e^x\)** (8, 19, 20, 30, 45, 50): it stays the same.
+
+**\(e^{kx}\)** (9, 16, 31, 39, 40, 44): it stays the same, and the \(k\) comes out the front.
+\[
+V(t) = 6e^{3t} - 10 \quad\Rightarrow\quad V'(t) = 6 \cdot 3e^{3t} - 0 = 18e^{3t}
+\]
+
+**\(\ln x\)** (10, 11, 32, 33): it becomes \(\frac{1}{x}\).
+
+**Trig** (12, 13, 14, 18, 34, 35, 36, 41, 42, 49): sine gives cosine, cosine gives *minus* sine, tangent gives \(\sec^2\).
+\[
+X(y) = 2\sin y - 3\cos y \quad\Rightarrow\quad X'(y) = 2\cos y - 3(-\sin y) = 2\cos y + 3\sin y
+\]
+
+</details>
+
+</details>
 
 </details>
 
@@ -2492,7 +3064,7 @@ Below are the derivatives of each function, computed using only **basic derivati
 ## Practice: Product & Quotient Rules 
 
 Up until now, we’ve only differentiated expressions built from **single terms** or **simple sums**.  
-But in real problems, functions are often **multiplied** or **divided** — and the basic power, exponential, or trig rules aren’t enough.  
+In real problems, functions are often **multiplied** or **divided**, and the basic rules aren't enough.  
 
 That’s where the **product rule** and **quotient rule** come in:  
 
@@ -2505,9 +3077,10 @@ That’s where the **product rule** and **quotient rule** come in:
 \]  
 
 **Tips for success:**  
+
 1. Identify which rule applies by looking at the *top level* of the function: product or quotient.  
 2. Differentiate **one part at a time**, keeping the other part unchanged.  
-3. Use parentheses generously — they protect you from sign and order mistakes.  
+3. Use lots of parentheses. They keep the signs where they belong.  
 
 ---
 
@@ -2535,8 +3108,37 @@ Differentiate each function. Apply the product or quotient rule as needed. Use o
 19. \( U(y) = \dfrac{\sin y + y^2}{\cos y} \)  
 20. \( V(x) = \dfrac{x e^{x}}{x-5} \)
 
-<details>
-<summary><strong>Click to reveal solutions</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For each one, write down \(u\), \(v\), \(u\)′ and \(v\)′ before you put anything together. If the bottom is a power or an exponential, you can move it to the top and use the Product Rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(f'(x) = (3x^2)(x^2-5) + (x^3+2)(2x)\)
+2. \(g'(t) = 4t^3 e^{t} + t^4 e^{t}\)
+3. \(h'(x) = \cos x \ln x + \frac{\sin x}{x}\)
+4. \(p'(z) = (-6z^{-3})(z^4+1) + (3z^{-2}-5)(4z^3)\)
+5. \(q'(t) = \frac{(3t^2)(t^2-1) - (t^3+4)(2t)}{(t^2-1)^2}\)
+6. \(r'(x) = x^{-4} - 3(\ln x)x^{-4}\)
+7. \(s'(\theta) = \cos\theta e^{-\theta} - \sin\theta e^{-\theta}\)
+8. \(u'(y) = (2y)e^{-2y} - 2(y^2+1)e^{-2y}\)
+9. \(v'(x) = (e^x+1)x^{-1/2} - \frac12(e^x+x)x^{-3/2}\)
+10. \(w'(t) = \frac{-\sin t(1+t^2) - 2t\cos t}{(1+t^2)^2}\)
+11. \(m'(x) = (10x-4)x^{-3} - 3(5x^2-4x+1)x^{-4}\)
+12. \(n'(t) = \frac{(e^t + te^t)(t^2+1) - 2t^2e^t}{(t^2+1)^2}\)
+13. \(k'(y) = (3y^2+2)\sin y + (y^3+2y)\cos y\)
+14. \(P'(r) = -\frac{\ln r}{r^2}\)
+15. \(Q'(\theta) = -2\sin(2\theta)\theta^{-4} - 4\cos(2\theta)\theta^{-5}\)
+16. \(R'(z) = (5z^4-1)e^{-z} - (z^5-z)e^{-z}\)
+17. \(S'(x) = (2x)e^{-3x} - 3(x^2+1)e^{-3x}\)
+18. \(T'(t) = (-4t^{-2}+2t)\ln t + \frac{4}{t^2} + t\)
+19. \(U'(y) = \frac{(\cos y + 2y)\cos y + (\sin y + y^2)\sin y}{\cos^2 y}\)
+20. \(V'(x) = \frac{(e^x + xe^x)(x-5) - xe^x}{(x-5)^2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 ---
 
@@ -2706,11 +3308,15 @@ V'(x) = \frac{(e^x + xe^x)(x-5) - xe^x}{(x-5)^2}
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ## Practice: Chain Rule Practice
 
-Sometimes a function isn’t just one clean layer — it’s a function **inside** another function.  
+Sometimes there's a function **inside** another function.  
 That’s when you use the **chain rule**. It tells us:  
 
 \[
@@ -2718,13 +3324,15 @@ That’s when you use the **chain rule**. It tells us:
 \]  
 
 Think of it as peeling an onion:  
+
 1. Differentiate the **outer function** first (leave the inside unchanged).  
 2. Multiply by the derivative of the **inner function**.  
 
 **Tips for success:**  
+
 - Always **identify the inner and outer function** before you start.  
-- Parentheses are your friend — they keep track of what’s “inside.”  
-- Don’t forget the inner derivative — that’s the most common mistake!  
+- Parentheses are your friend. They keep track of what’s “inside.”  
+- Don’t forget the inner derivative!  
 
 ---
 
@@ -2742,8 +3350,27 @@ Differentiate each function using the chain rule. Apply other basic rules inside
 9. \( v(z) = e^{\sin z} \)  
 10. \( w(r) = \ln\!\big(\sqrt{r^2+9}\big) \)
 
-<details>
-<summary><strong>Click to reveal solutions</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Cover the inside with your finger. What is the derivative of what you can still see? Then multiply by the derivative of what is under your finger.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(f'(x) = 15(3x+2)^4\)
+2. \(g'(t) = \frac{5t}{\sqrt{5t^2-4}}\)
+3. \(h'(z) = \frac{12z^2 - 1}{4z^3 - z}\)
+4. \(p'(y) = e^{2y-y^2}(2 - 2y)\)
+5. \(q'(\theta) = 7\cos(7\theta - 3)\)
+6. \(r'(x) = -\sin(x^4+1)\cdot 4x^3\)
+7. \(s'(t) = 5\sec^2(5t)\)
+8. \(u'(x) = \frac{2x+4}{3(x^2+4x-1)^{2/3}}\)
+9. \(v'(z) = e^{\sin z}\cos z\)
+10. \(w'(r) = \frac{r}{r^2+9}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 ---
 
@@ -2837,19 +3464,23 @@ w'(r) = \frac{r}{r^2+9}
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ## Practice: Mixed Rules — Putting It All Together
 
-So far, you’ve practiced each rule on its own:  
+You've practiced each rule on its own:  
 
 - **Basic rules** for powers, exponentials, logs, and trig.  
 - **Product and quotient rules** for multiplication and division.  
 - **Chain rule** for nested functions.  
 
-But real functions — especially in environmental science models — rarely come neatly packaged for a single rule. You might have to use the **product rule** on the outside and the **chain rule** inside, or start with the **quotient rule** and then use a basic rule on each term.  
+Now you have to choose. You might need the **product rule** on the outside and the **chain rule** inside, or the **quotient rule** first and then a basic rule on each piece.  
 
-This section helps you get comfortable **choosing and combining** rules. The goal isn’t speed — it’s knowing how to break the problem down into manageable steps.
+Don't rush. Work out what's on the outside, then deal with one layer at a time.
 
 ---
 
@@ -2867,8 +3498,27 @@ Differentiate each function. Identify **which rules** you are using at each step
 9. \( v(r) = (r^2-4)^{-3} \cdot e^{-r} \)  
 10. \( w(z) = \dfrac{e^{\sin z} + z^2}{\sqrt{\tan z}} \)
 
-<details>
-<summary><strong>Click to reveal solutions (with rules identified)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What would you do *last* if you were working it out with numbers? That operation is your first rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(f'(x) = e^{3x^2}\big(2x + 6x(x^2+1)\big)\)
+2. \(g'(t) = \frac{\frac{2t}{1+t^2}t^3 - \ln(1+t^2)(3t^2)}{t^6}\)
+3. \(h'(z) = -2e^{-2z}\sin(z^2) + e^{-2z}\cos(z^2)(2z)\)
+4. \(p'(y) = \frac{5e^{5y}(y^2+4)^{1/2} - e^{5y}\left(\frac12\right)(y^2+4)^{-1/2}(2y)} {y^2+4}\)
+5. \(q'(\theta) = \cos\theta\cos(2\theta) + \sin\theta(-2\sin(2\theta))\)
+6. \(r'(x) = \frac{3x^2e^{x^2} - (x^3+1)e^{x^2}(2x)}{e^{2x^2}}\)
+7. \(s'(t) = 4(t^2+3t+1)^3(2t+3)\ln t + \frac{(t^2+3t+1)^4}{t}\)
+8. \(u'(x) = \frac{3\cos(3x)\ln(x^2+1) - \sin(3x)\left(\frac{2x}{x^2+1}\right)} {[\ln(x^2+1)]^2}\)
+9. \(v'(r) = -6r(r^2-4)^{-4}e^{-r} - (r^2-4)^{-3}e^{-r}\)
+10. \(w'(z) = \frac{(e^{\sin z}\cos z + 2z)(\tan z)^{1/2} - (e^{\sin z}+z^2)\left(\frac12\right)(\tan z)^{-1/2}\sec^2 z} {\tan z}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 ---
 
@@ -2967,7 +3617,7 @@ Let
 \( v = \ln t \Rightarrow v' = \tfrac1t \)
 
 \[
-s'(t) = u'v + uv'
+s'(t) = u'v + uv' = 4(t^2+3t+1)^3(2t+3)\ln t + \frac{(t^2+3t+1)^4}{t}
 \]
 
 ---
@@ -2993,7 +3643,7 @@ Let
 \( v = e^{-r} \Rightarrow v' = -e^{-r} \)
 
 \[
-v'(r) = u'v + uv'
+v'(r) = u'v + uv' = -6r(r^2-4)^{-4}e^{-r} - (r^2-4)^{-3}e^{-r}
 \]
 
 ---
@@ -3015,16 +3665,20 @@ w'(z) =
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ## Practice: Implicit Differentiation
 
-Sometimes equations involve both \(x\) and \(y\) mixed together — not neatly written as \(y = f(x)\).  
+Sometimes \(x\) and \(y\) are mixed together, and you can't write it neatly as \(y = f(x)\).  
 That’s when you use **implicit differentiation**. It allows you to find \(\frac{dy}{dx}\) even when you can’t easily solve for \(y\).
 
 The idea is simple:  
 Differentiate **both sides** of the equation with respect to \(x\), treating \(y\) as a function of \(x\).  
-Whenever you take the derivative of a term involving \(y\), multiply by \(\frac{dy}{dx}\) — because \(y\) changes as \(x\) changes.
+Whenever you take the derivative of a term with a \(y\) in it, multiply by \(\frac{dy}{dx}\), because \(y\) changes as \(x\) changes.
 
 \[
 \text{If } y = y(x), \quad \frac{d}{dx}[y^n] = n y^{n-1} \frac{dy}{dx}
@@ -3037,7 +3691,7 @@ Think of it like a **ripple effect**: when \(x\) changes, \(y\) changes too, and
 - Differentiate **both sides** of the equation with respect to \(x\).  
 - Every time you take the derivative of a \(y\)-term, **multiply by \(\frac{dy}{dx}\)**.  
 - After differentiating, **collect all terms with \(\frac{dy}{dx}\)** on one side and solve for it.  
-- Keep parentheses clear — they’ll help you organize the equation.
+- Keep your parentheses clear.
 
 ---
 
@@ -3052,13 +3706,32 @@ Solve for \(\frac{dy}{dx}\) where possible.
 5. \( e^{x+y} = x^2 \)  
 6. \( \ln(x^2 + y^2) = 3x \)  
 7. \( x^2y + xy^2 = 10 \)  
-8. \( \cos(y) = x^2 + 1 \)  
+8. \( \cos(y) = x^2 - 1 \)  
 9. \( y^2 + e^y = x \)  
 10. \( x^2 + xy + y^2 = 7 \)
 
 
-<details>
-<summary><strong>Click to reveal solutions (implicit differentiation)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Each time you take the derivative of a \(y\), multiply by \(\frac{dy}{dx}\). Where \(x\) and \(y\) are multiplied, you need the Product Rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(\frac{dy}{dx} = -\frac{x}{y}\)
+2. \(\frac{dy}{dx} = -\frac{y}{x}\)
+3. \(\frac{dy}{dx} = \frac{9y - 3x^2}{3y^2 - 9x}\)
+4. \(\frac{dy}{dx} = \frac{1 - y\cos(xy)}{x\cos(xy)}\)
+5. \(\frac{dy}{dx} = \frac{2x}{e^{x+y}} - 1\)
+6. \(\frac{dy}{dx} = \frac{3(x^2+y^2) - 2x}{2y}\)
+7. \(\frac{dy}{dx} = -\frac{2xy + y^2}{x^2 + 2xy}\)
+8. \(\frac{dy}{dx} = -\frac{2x}{\sin(y)}\)
+9. \(\frac{dy}{dx} = \frac{1}{2y + e^y}\)
+10. \(\frac{dy}{dx} = -\frac{2x + y}{x + 2y}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 ---
 
@@ -3175,7 +3848,7 @@ Solve:
 
 ---
 
- 8. \( \cos(y) = x^2 + 1 \)
+ 8. \( \cos(y) = x^2 - 1 \)
 
 Differentiate:
 \[
@@ -3229,6 +3902,10 @@ Solve:
 
 </details>
 
+</details>
+
+</details>
+
 
 ----
 
@@ -3241,15 +3918,14 @@ Solve:
 
 ## Practice: Applications — Derivatives in Environmental Models
 
-The functions you’ll encounter in environmental science are often built from multiple mathematical pieces:  
+Real models are built from several pieces:  
 
 - Seasonal variation (**trig**)  
 - Long-term trends (**polynomials, exponentials**)  
 - Constraints (**rational functions**)  
 - Response curves (**logistic models**)  
 
-These rarely fit into a single derivative rule — instead, they combine product, quotient, and chain rules.  
-In each of these problems, focus on **interpreting the derivative** in terms of the situation after you compute it.
+So you'll need more than one rule. Once you have the derivative, **tell me what it means**.
 
 ---
 
@@ -3269,6 +3945,46 @@ N(t) = \frac{80}{1 + 5e^{-0.4t}}
 - Find \(N'(t)\).  
 - Explain what the sign of \(N'(t)\) indicates about nutrient removal over time.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write it as \(80(1 + 5e^{-0.4t})^{-1}\) and use the Chain Rule. For the story, sketch the S-shape first.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(N'(t) = \frac{160e^{-0.4t}}{(1+5e^{-0.4t})^2}\). It's always positive, so \(N\) keeps going up.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**(a)** \(t\) is time (say years). \(N\) is the nutrient uptake, in whatever units it was measured in.
+
+**(b)**
+\[
+N'(t) = 80(-1)(1+5e^{-0.4t})^{-2}\big(5(-0.4)e^{-0.4t}\big) = \frac{160\,e^{-0.4t}}{(1+5e^{-0.4t})^2}
+\]
+
+**(c)** Everything in there is positive, so uptake is always increasing. How fast it increases changes:
+
+- At \(t = 0\) the rate is \(\frac{160}{36} \approx 4.4\).
+- It's fastest when \(N\) is half of its maximum, 40. That's at \(t = \frac{\ln 5}{0.4} \approx 4\), with a rate of 8.
+- After that it slows, as \(N\) levels off at 80.
+
+```{r nutrient-uptake-rate, fig.cap="Nutrient uptake and its rate.", fig.alt="Two graphs against time from 0 to 15. Uptake is an S-shaped curve that starts near 13 and levels off at 80. Its rate starts at about 4.4, rises to a peak of 8 near t equals 4, and falls toward zero.", echo=FALSE, fig.width=9, fig.height=3.6}
+op <- par(mfrow = c(1, 2), mar = c(4, 4, 1, 1)); N <- function(t) 80/(1 + 5*exp(-0.4*t))
+curve(N, 0, 15, lwd = 3, col = "#1a4b8c", ylim = c(0, 85), xlab = "t", ylab = "N(t)"); abline(v = log(5)/0.4, lty = 3)
+curve(160*exp(-0.4*x)/(1 + 5*exp(-0.4*x))^2, 0, 15, lwd = 3, col = "#9a2820", ylim = c(0, 9), xlab = "t", ylab = "N'(t)"); abline(v = log(5)/0.4, lty = 3)
+par(op)
+```
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 **2. Atmospheric Pollutant Decline (trend × decay)**  
@@ -3278,6 +3994,39 @@ M(t) = (200 - 3t)\,e^{-0.05t}
 
 - Find \(M'(t)\).  
 - Interpret \(M'(50)\) (tonnes/day) after 50 days.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Product Rule. Factor out the exponential before you put in \(t = 50\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(M'(t) = e^{-0.05t}\big(-3 - 0.05(200-3t)\big)\), and \(M'(50) \approx -0.45\) tonnes per day
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**(a)** \(t\) is in days and \(M\) is in tonnes.
+
+**(b)** \(u = 200 - 3t\) and \(v = e^{-0.05t}\):
+\[
+M'(t) = -3e^{-0.05t} + (200-3t)(-0.05e^{-0.05t}) = e^{-0.05t}\big(-3 - 0.05(200-3t)\big)
+\]
+
+**(c)**
+\[
+M'(50) = e^{-2.5}\big(-3 - 0.05(50)\big) = 0.0821 \times (-5.5) \approx -0.45\ \frac{\text{tonnes}}{\text{day}}
+\]
+On day 50 the pollutant is dropping by about 0.45 tonnes a day. On day 0 it was dropping by 13 tonnes a day, so the cleanup has slowed right down.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -3289,6 +4038,39 @@ H(t) = \frac{100 + 4t}{\sqrt{t+1}}
 - Find \(H'(t)\).  
 - Interpret \(H'(10)\) for dam release planning.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write it as \((100 + 4t)(t+1)^{-1/2}\). That turns it into a product.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(H'(t) = \frac{4(t+1) - \frac{1}{2}(100+4t)}{(t+1)^{3/2}}\), and \(H'(10) \approx -0.71\) meters per day
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**(a)** Take \(t\) in days and \(H\) in meters.
+
+**(b)**
+\[
+H'(t) = 4(t+1)^{-1/2} + (100+4t)\left(-\tfrac{1}{2}\right)(t+1)^{-3/2} = \frac{4(t+1) - \tfrac12(100+4t)}{(t+1)^{3/2}}
+\]
+
+**(c)**
+\[
+H'(10) = \frac{44 - 70}{11^{3/2}} = \frac{-26}{36.5} \approx -0.71\ \frac{\text{m}}{\text{day}}
+\]
+On day 10 the water is dropping by about 0.7 m a day. The operator already has a falling reservoir, so it's a poor time to release more unless they have to.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 **4. Tree Growth with Resource Limitation (saturating growth)**  
@@ -3298,6 +4080,35 @@ h(t) = 25\left(1 - e^{-0.2t}\right)
 
 - Find \(h'(t)\).  
 - Describe how \(h'(t)\) evolves as the tree matures.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Expand it to \(25 - 25e^{-0.2t}\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h'(t) = 5e^{-0.2t}\). It starts at 5 and fades toward zero.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**(a)** \(t\) is in years and \(h\) is in meters.
+
+**(b)**
+\[
+h'(t) = -25(-0.2)e^{-0.2t} = 5e^{-0.2t}
+\]
+
+**(c)** The new tree grows at 5 m per year. By year 10 it's \(5e^{-2} \approx 0.7\) m per year, and by year 20 it's under 0.1. The rate is never negative, so the tree never shrinks. It gets closer and closer to 25 m.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -3309,156 +4120,43 @@ Q(t) = \big(120 + 18\sin\!\tfrac{2\pi t}{12}\big)\,e^{-0.03t}
 - Find \(Q'(t)\).  
 - Explain how the seasonal term vs. the decay term influence \(Q'(t)\) in the short run and long run.
 
-<details>
-<summary><strong>Click to reveal solutions (rates of change in context)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
----
+Product Rule on the outside. \(\frac{2\pi}{12} = \frac{\pi}{6}\), and \(18 \times \frac{\pi}{6} = 3\pi\).
 
- **1. Wetland Nutrient Uptake (logistic response)**  
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-**(a) Variables & units**  
+\(Q'(t) = e^{-0.03t}\left[3\pi\cos\left(\frac{\pi t}{6}\right) - 0.03\left(120 + 18\sin\left(\frac{\pi t}{6}\right)\right)\right]\)
 
-- \( t \): time (e.g., years)  
-- \( N(t) \): nutrient uptake or removal (units consistent with concentration or mass)
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
-**(b) Differentiate**
+**(a)** \(t\) is in months and \(Q\) is in m³/s.
 
+**(b)** \(u = 120 + 18\sin\left(\frac{\pi t}{6}\right)\), so \(u' = 3\pi\cos\left(\frac{\pi t}{6}\right)\). And \(v = e^{-0.03t}\), so \(v' = -0.03e^{-0.03t}\):
 \[
-N(t) = \frac{80}{1 + 5e^{-0.4t}} = 80(1+5e^{-0.4t})^{-1}
+Q'(t) = e^{-0.03t}\left[3\pi\cos\left(\tfrac{\pi t}{6}\right) - 0.03\left(120 + 18\sin\left(\tfrac{\pi t}{6}\right)\right)\right]
 \]
 
-Using the chain rule:
-\[
-N'(t) = 80(-1)(1+5e^{-0.4t})^{-2}\big(5(-0.4)e^{-0.4t}\big)
-\]
+**(c)** Compare the two parts in the square bracket. The seasonal part swings between about \(-9.4\) and \(+9.4\). The decay part is always around \(-3.6\).
 
-\[
-\boxed{N'(t) = \frac{160\,e^{-0.4t}}{(1+5e^{-0.4t})^2}}
-\]
+- **Short run:** the seasons win. The flow goes up and down each year, because 9.4 is bigger than 3.6.
+- **Long run:** the \(e^{-0.03t}\) out the front shrinks everything. Both the average flow and the size of the swings fade away.
 
-**(c) Interpretation**  
-
-- \(N'(t) > 0\) for all \(t\), so nutrient uptake is always increasing.  
-- The rate is largest early on and decreases over time, meaning wetlands remove nutrients rapidly at first, then slow as saturation is approached.
-
----
-
- **2. Atmospheric Pollutant Decline (trend × decay)**  
-
-**(a) Variables & units**  
-
-- \( t \): time (days)  
-- \( M(t) \): pollutant mass (tonnes)
-
-**(b) Differentiate** (product rule)
-
-Let  
-\( u = 200 - 3t \Rightarrow u' = -3 \)  
-\( v = e^{-0.05t} \Rightarrow v' = -0.05e^{-0.05t} \)
-
-\[
-M'(t) = -3e^{-0.05t} + (200-3t)(-0.05e^{-0.05t})
-\]
-
-\[
-\boxed{M'(t) = e^{-0.05t}\big(-3 - 0.05(200-3t)\big)}
-\]
-
-**(c) Interpretation of \(M'(50)\)**  
-
-- Units: tonnes/day  
-- A negative value indicates pollutant mass is decreasing at day 50.  
-- The magnitude tells how fast atmospheric cleanup or decay is occurring at that moment.
-
----
-
- **3. Reservoir Water Level (quotient with root)**  
-
-**(a) Variables & units**  
-
-- \( t \): time (days)  
-- \( H(t) \): water level (meters)
-
-**(b) Differentiate**
-
-Rewrite:
-\[
-H(t) = (100+4t)(t+1)^{-1/2}
-\]
-
-Product rule:
-\[
-H'(t) = 4(t+1)^{-1/2} + (100+4t)\left(-\tfrac12\right)(t+1)^{-3/2}
-\]
-
-\[
-\boxed{H'(t) = \frac{4(t+1) - \tfrac12(100+4t)}{(t+1)^{3/2}}}
-\]
-
-**(c) Interpretation of \(H'(10)\)**  
-
-- Units: meters/day  
-- Indicates whether water level is rising or falling around day 10.  
-- Useful for dam operators to anticipate release or storage adjustments.
-
----
-
- **4. Tree Growth with Resource Limitation (saturating growth)**  
-
-**(a) Variables & units**  
-
-- \( t \): time (years)  
-- \( h(t) \): tree height (meters)
-
-**(b) Differentiate**
-
-\[
-h'(t) = 25(0.2)e^{-0.2t}
-\]
-
-\[
-\boxed{h'(t) = 5e^{-0.2t}}
-\]
-
-**(c) Interpretation**  
-
-- Growth rate is highest early in life.  
-- As \(t\) increases, \(h'(t)\to 0\), meaning the tree approaches maximum height and growth slows due to resource limits.
-
----
-
- **5. Seasonal River Inflow (single trig component)**  
-
-**(a) Variables & units**  
-
-- \( t \): time (months)  
-- \( Q(t) \): river inflow (m³/s)
-
-**(b) Differentiate** (product + chain rules)
-
-Let  
-\( u = 120 + 18\sin\!\left(\tfrac{2\pi t}{12}\right) \)  
-\( u' = 18\cos\!\left(\tfrac{2\pi t}{12}\right)\left(\tfrac{\pi}{6}\right) \)  
-\( v = e^{-0.03t} \Rightarrow v' = -0.03e^{-0.03t} \)
-
-\[
-\boxed{
-Q'(t) =
-e^{-0.03t}
-\left[
-3\pi\cos\!\left(\tfrac{2\pi t}{12}\right)
--0.03\big(120+18\sin\!\tfrac{2\pi t}{12}\big)
-\right]
-}
-\]
-
-**(c) Interpretation**  
-
-- **Short run:** seasonal sine term dominates, causing oscillations in inflow rate.  
-- **Long run:** exponential decay dominates, reducing overall inflow trends despite seasonal cycles.
-
----
+```{r seasonal-inflow, fig.cap="Seasonal inflow that fades over ten years.", fig.alt="River inflow against months from 0 to 120. The curve swings up and down once a year around a dashed line that decays from 120 toward zero, and the swings get smaller.", echo=FALSE}
+curve((120 + 18*sin(pi*x/6))*exp(-0.03*x), 0, 120, n = 600, lwd = 3, col = "#1a4b8c", xlab = "Time (months)", ylab = "Inflow (cubic meters per second)", ylim = c(0, 145))
+curve(120*exp(-0.03*x), 0, 120, lwd = 2, lty = 2, col = "#9a2820", add = TRUE)
+```
 
 </details>
+
+</details>
+
+</details>
+
+
+
 
 ---

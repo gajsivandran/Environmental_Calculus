@@ -8,9 +8,9 @@ By the end of this chapter, you will be able to:
 - Track **units** through computations and check results for reasonableness.  
 - Build and evaluate a simple model for an environmental variable as a function of **time** and **elevation**.  
 
-It may have been a while since you last used some of your pre-calculus knowledge. Don’t worry if certain topics feel unfamiliar—we’ll walk through each concept with context and practice.  
+It may have been a while since you last did any pre-calculus. Don’t worry if some of this feels unfamiliar. We’ll work through it together.  
 
-This chapter is designed to help you **review and refresh** the foundational math skills that will support your success in this course. Think of it as a **toolbox**: later chapters will point to specific tools you’ll need to solve real problems, and those are the ideal moments to revisit them. Concepts stick best when learned in context—so come back to this chapter anytime you need a quick refresher.  
+This is your **toolbox**. Later chapters will send you back here when you need a particular tool, so don’t feel you have to master it all today. Try each question first. If you’re stuck, open the hint, then the answer, then the worked solution.
 
 ---
 
@@ -34,7 +34,7 @@ To get the most out of this course, you should feel reasonably comfortable with:
 - Understanding and converting units  
 - Reading and setting up word problems  
 
-If these topics feel rusty, that’s perfectly normal. This chapter is here to get you back up to speed—and to remind you that you already have more tools than you might think.  
+If you’re rusty, that’s normal. That’s what this chapter is for.  
 
 ---
 
@@ -165,7 +165,7 @@ Functions describe how one quantity depends on another. We can show this relatio
 - Tables  
 - Equations  
 
-Each representation tells the story differently. Some make patterns clear, others make calculations easy.
+They all tell the same story. A graph makes the pattern easy to see, and an equation makes it easy to calculate.
 
 ---
 
@@ -180,6 +180,7 @@ Describe how the air temperature has changed in the last 24 hours. Try using **e
 - Suggest a simple equation.  
 
 Then reflect:  
+
 - What are the pros/cons of each method?  
 - What do you gain or lose when switching representations?  
 
@@ -187,6 +188,47 @@ Then reflect:
 
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You need a time and a temperature for a few points in the day. Your phone's weather app will show you the last 24 hours.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Your numbers will be your own. All four versions should tell the same story.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Here's a made-up day.
+
+**Words:** "It was coldest just before sunrise, warmed up until mid-afternoon, then cooled down again."
+
+**Table:**
+
+| Hour | 0 | 6 | 12 | 15 | 18 | 24 |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| Temperature (°C) | 7 | 5 | 11 | 13 | 11 | 7 |
+
+**Graph:**
+
+```{r wb-24h-temp, fig.cap="A made-up 24 hours of air temperature.", fig.alt="Line graph of air temperature against hour of the day. It falls from 7 degrees at midnight to 5 at 6 AM, rises to 13 at 3 PM, and falls back to 7 at midnight.", echo=FALSE}
+plot(c(0, 6, 12, 15, 18, 24), c(7, 5, 11, 13, 11, 7), type = "o", pch = 19, lwd = 3, col = "#1a4b8c",
+     xlab = "Hour of the day", ylab = "Temperature (\u00B0C)")
+```
+
+**Equation:** it goes up and down once a day, so a cosine is a good start. Something like \(T(t) = 9 - 4\cos\left(\frac{\pi (t - 4)}{12}\right)\).
+
+**Pros and cons:** words are quick but vague. A table is exact, but only at the times you measured. A graph shows the pattern at a glance, but it's hard to read off an exact value. An equation gives you a value at any time, but it smooths over the clouds and the rain shower at lunchtime.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -203,6 +245,48 @@ Air temperature usually drops as you climb a mountain (the “lapse rate”).
 
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Put the lapse rate into °C per meter first. Is the temperature going up or down as you climb?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+About \(-10.5\)°C at the summit. The slope is the drop in temperature for each meter you climb.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Words:** "It gets 6.5°C colder for every 1000 m you climb."
+
+**Equation:** the drop per meter is \(\frac{6.5}{1000} = 0.0065\ \frac{\text{°C}}{\text{m}}\), so:
+\[
+T(h) = 18 - 0.0065h
+\]
+
+**Summit of Mount Rainier:**
+\[
+T(4392) = 18 - 0.0065(4392) = 18 - 28.5 = -10.5\text{°C}
+\]
+
+**Table:**
+
+| Elevation (m) | 0 | 1000 | 2000 | 3000 | 4392 |
+|:--|:--:|:--:|:--:|:--:|:--:|
+| Temperature (°C) | 18 | 11.5 | 5 | \(-1.5\) | \(-10.5\) |
+
+**Graph:** a straight line sloping down.
+
+**The slope**, \(-0.0065\), is the change in temperature for each meter you go up. It's negative because it's getting colder. Pack a jacket.
+
+</details>
+
+</details>
+
+</details>
+
 
 ## Functions and Their Representations
 
@@ -226,6 +310,38 @@ They can be written in many forms, but always represent a relationship.
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Think of a vending machine. What do you put in, what does it do, and what do you get?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f(x)\) is the output you get when you put \(x\) into the function \(f\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**In words:** "take \(x\), apply the rule called \(f\), and this is what comes out."
+
+Take \(f(x) = 2x + 3\):
+
+- **Input:** \(x\)
+- **Rule:** multiply by 2, then add 3
+- **Output:** \(f(x)\)
+
+**A real-world example:** the price of gas. The input is the number of gallons, the rule is multiply by the price per gallon, and the output is what you pay.
+
+Watch out: \(f(x)\) does **not** mean \(f\) times \(x\).
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Meaningful Names
@@ -245,6 +361,36 @@ Let's look at two functions:
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Put 10 into both of them. Did anything change?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The math and the results are identical. Only the second one tells you what it's about.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Differences:** only the letters. The rule is the same in both: multiply by 0.2 and add 3.
+
+**Interpretation:** with \(T(d)\) you can guess it's temperature and distance. With \(f(x)\) you'd have to ask.
+
+**Results:** no change at all. For an input of 10:
+\[
+f(10) = 0.2(10) + 3 = 5 \qquad T(10) = 0.2(10) + 3 = 5
+\]
+The second one lets you say "10 km from the shore it's 5°C".
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Multiple Inputs
@@ -261,6 +407,38 @@ Think of an environmental process that depends on more than one variable.
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Pick something you know. What are the two things that would change it the most?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+One example: streamflow as a function of rainfall and soil wetness, \(Q(R, w)\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Here's one from hydrology:
+\[
+Q(R, w) = a \cdot R \cdot w
+\]
+
+- \(Q\) is streamflow, the output.
+- \(R\) is how much rain fell, an input.
+- \(w\) is how wet the soil already was, an input.
+- \(a\) is a **parameter**. It's a number that belongs to this watershed, and it doesn't change from storm to storm.
+
+**What I left out:** the slope of the land, the vegetation, the season. They matter, but for comparing storms in the *same* watershed they stay more or less the same, so I can ignore them.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Activity: Growth of a Tree
 ::: promptbox
 **Prompt:**  
@@ -275,6 +453,30 @@ In a group, discuss the factors that control the growth of a tree.
 
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What does a tree need? What gets in its way?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+There's no single number. A simple model might start with \(\text{Growth} = f(\text{light}, \text{water})\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+You could easily list ten: light, water, CO₂, nutrients, temperature, soil depth, competition, pests, disease and fire.
+
+For a simple first model, pick the ones that change the most in your forest. In a dense stand where the rain is reliable, I'd start with light. In a dry forest I'd start with water. Then I'd test the model, and only add another variable if it kept getting things wrong.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -298,6 +500,42 @@ Reflect:
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write the daily cycle first, with \(t\) in it. Then take off the lapse rate times \(h\). For the second reflection question, ask whether \(h\) is anywhere near the cosine.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(T(t,h) = 10 - 5\cos\left(\frac{\pi t}{12}\right) - 0.0065h\). The difference is 13°C at every hour, and the daily range doesn't change with elevation.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Daily cycle at sea level:** average of 10°C, swinging 5°C either side, coldest at midnight:
+\[
+T(t) = 10 - 5\cos\left(\frac{\pi t}{12}\right)
+\]
+
+**Add the lapse rate:**
+\[
+T(t,h) = 10 - 5\cos\left(\frac{\pi t}{12}\right) - 0.0065h
+\]
+
+**When is the difference greatest?** It never changes. The \(t\) part is the same at both elevations, so it cancels and leaves \(0.0065 \times 2000 = 13\)°C all day.
+
+**Daily range:** also no change. It's 10°C from coldest to warmest at every elevation. Climbing slides the whole curve down.
+
+**Which is stronger?** Time can change the temperature by 10°C at most. Elevation matches that at \(\frac{10}{0.0065} \approx 1540\) m. Climb higher than that and elevation is the stronger one.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Activity: Telling the Story of a Complex Equation
 ::: promptbox
 **Practice:**  
@@ -308,6 +546,7 @@ A(t, I, T) = A_{\max} \cdot \frac{I}{I + K} \cdot e^{-0.01(T - 25)^2} \cdot (1 -
 \]
 
 Where:  
+
 - \(A(t, I, T)\) = photosynthesis rate (µmol CO₂ m⁻² s⁻¹)  
 - \(A_{\max}\) = maximum photosynthesis capacity  
 - \(I\) = light intensity (µmol photons m⁻² s⁻¹)  
@@ -325,9 +564,53 @@ Where:
 **Notes:**  
 
 <div class="writein tall"></div>
-> Seeing math as a complex story rather than symbols is a key to building mathematical literacy 
+> If you can read an equation like a story, you can read most of the equations in your field 
 
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Cover up all but one piece at a time. For each piece, ask what happens when its variable is small, and when it's big.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(A_{\max}\) is the best the plant can do. Each of the other three pieces is a number between 0 and 1 that takes something off that.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Take it one piece at a time.
+
+**\(A_{\max}\)** is the ceiling: the fastest the plant could ever photosynthesize.
+
+**\(\dfrac{I}{I + K}\)** is light. In the dark, \(I = 0\) and this is 0. In very bright light it gets close to 1. When \(I = K\) it's exactly \(\frac{1}{2}\), which is why \(K\) is called the half-saturation constant.
+
+**\(e^{-0.01(T-25)^2}\)** is temperature. At 25°C the exponent is 0, so this is 1. Move away in either direction and it drops. At 15°C or 35°C it's \(e^{-1} \approx 0.37\).
+
+**\((1 - e^{-0.1t})\)** is time since sunrise. At sunrise it's 0. As the day goes on it climbs toward 1. The plant takes a while to get going, a bit like me before coffee.
+
+**The story:** "The plant has a top speed. It only gets close to it when it's bright, the temperature is near 25°C, and the sun has been up for a while."
+
+**Limits:** all three pieces multiply together, so if *any one* is near zero, photosynthesis is near zero. Perfect light won't help if it's freezing.
+
+**Hold one constant:** if light stays low, the other two can improve all they like and you still won't get far. The plant is light-limited.
+
+```{r wb-photosynthesis-pieces, fig.cap="The three pieces, each between 0 and 1.", fig.alt="Three small line graphs. The light term rises quickly and then levels off toward 1. The temperature term is a bell shape that peaks at 1 at 25 degrees. The time term starts at 0 at sunrise and climbs toward 1.", echo=FALSE, fig.width=9, fig.height=3.2}
+op <- par(mfrow = c(1, 3), mar = c(4, 4, 2, 1))
+curve(x/(x + 300), 0, 2000, lwd = 3, col = "#1a4b8c", ylim = c(0, 1), xlab = "Light, I (K = 300)", ylab = "Light term")
+curve(exp(-0.01*(x - 25)^2), 0, 50, lwd = 3, col = "#9a2820", ylim = c(0, 1), xlab = "Temperature, T (\u00B0C)", ylab = "Temperature term")
+curve(1 - exp(-0.1*x), 0, 14, lwd = 3, col = "#1a5e3a", ylim = c(0, 1), xlab = "Hours since sunrise, t", ylab = "Time term")
+par(op)
+```
+
+</details>
+
+</details>
+
+</details>
+
 
 
 ## Graphing and Interpreting Change
@@ -368,6 +651,34 @@ plot(x_vals, y_vals, type = "l", lwd = 2, col = "steelblue",
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Trace it with your finger from left to right. When does your finger stop going up?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Increasing before \(x = 2\), decreasing after it. The peak is at \((2, 9)\), where the slope is zero.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The curve is \(f(x) = -x^2 + 4x + 5\).
+
+**Increasing:** from the left edge up to \(x = 2\). **Decreasing:** from \(x = 2\) onward.
+
+**How you know:** lay your pen along the curve. If it tilts up to the right, the slope is positive. If it's flat, the slope is zero, and that only happens at the peak, \(f(2) = -4 + 8 + 5 = 9\). If it tilts down, the slope is negative.
+
+**A real system:** plant growth against temperature. Too cold is bad, too hot is bad, and there's a best temperature in the middle.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### The Ball Analogy
@@ -391,6 +702,40 @@ Try to sketch the vertical position of the ball through time.
 **Notes:**  
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+How fast is the ball moving the moment it leaves your hand? And at the very top?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It rises, stops for an instant at the top, then falls. The slope goes from positive, to zero, to negative.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb-ball-height, fig.cap="The height of a ball thrown straight up.", fig.alt="Graph of ball height in meters against time in seconds. The curve rises steeply, flattens to a marked peak of 11.25 meters at 1.5 seconds, then falls back to zero at 3 seconds.", echo=FALSE}
+curve(15*x - 5*x^2, 0, 3, lwd = 3, col = "#1a4b8c", xlab = "Time (s)", ylab = "Height (m)", ylim = c(0, 13))
+points(1.5, 11.25, pch = 19, col = "#9a2820", cex = 1.4)
+text(1.5, 11.25, "Slope = 0", pos = 3, col = "#9a2820")
+```
+
+- **Rising:** before the peak. The slope is positive, but it's getting smaller because gravity is slowing the ball.
+- **At the peak:** the slope is zero. For an instant the ball isn't moving.
+- **Falling:** after the peak. The slope is negative and gets steeper as the ball speeds up.
+
+The slope is dropping the whole time. It goes from a big positive number, through zero, to a big negative one. That's what concave down looks like.
+
+Don't mix up this graph with the path of the ball. The ball goes straight up and straight down. The curve comes from plotting height against *time*.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -427,6 +772,43 @@ x2 <- 3
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+There are two places where the curve is flat. Find those first. Everything else happens between them.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Increasing until \(x = 1\), decreasing from 1 to 3, then increasing. Local maximum at \((1, 6)\) and local minimum at \((3, 2)\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Increasing:** \(x < 1\) and \(x > 3\). **Decreasing:** \(1 < x < 3\).
+
+**Local maximum** at \(x = 1\): \(f(1) = 1 - 6 + 9 + 2 = 6\).
+
+**Local minimum** at \(x = 3\): \(f(3) = 27 - 54 + 27 + 2 = 2\).
+
+**Concavity:** it bends over like a hill (concave down) up to \(x = 2\), then turns up like a cup (concave up). The switch happens at \((2, 4)\), halfway between the maximum and the minimum.
+
+```{r wb-cubic-labelled, fig.cap="The cubic with its turning points and the change in concavity.", fig.alt="Graph of the cubic function from x equals negative 0.2 to 4.2. A local maximum at 1, 6 and a local minimum at 3, 2 are marked. A third point at 2, 4 is labeled concavity changes.", echo=FALSE}
+curve(x^3 - 6*x^2 + 9*x + 2, -0.2, 4.2, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)")
+points(c(1, 2, 3), c(6, 4, 2), pch = 19, col = "#9a2820", cex = 1.3)
+text(1, 6, "Max (1, 6)", pos = 3, col = "#9a2820"); text(3, 2, "Min (3, 2)", pos = 1, col = "#9a2820", xpd = TRUE)
+text(2, 4, "Concavity changes (2, 4)", pos = 4, col = "#9a2820")
+```
+
+**A story:** a fish population grows, then a disease arrives and numbers fall. Once the disease passes, the population recovers and keeps growing.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 
@@ -449,6 +831,42 @@ For each:
 **Notes:**  
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For each one, find the highest and lowest points first, then join them up.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A flood has one peak and a long tail. The daily temperature goes up and down once. The algae rises quickly and then levels off or crashes.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb-three-stories, fig.cap="Rough sketches of the three situations.", fig.alt="Three small line graphs. River flow rises steeply to one peak and falls away slowly. Daily temperature has a low in the early morning and a high in the afternoon. Algae starts low, rises steeply, and levels off.", echo=FALSE, fig.width=9, fig.height=3.2}
+op <- par(mfrow = c(1, 3), mar = c(4, 4, 2, 1))
+curve(5 + 40*x^2*exp(-x), 0, 10, lwd = 3, col = "#1a4b8c", xlab = "Days", ylab = "River flow", main = "Flood", yaxt = "n")
+curve(12 - 6*cos(2*pi*(x - 4)/24), 0, 24, lwd = 3, col = "#9a2820", xlab = "Hour", ylab = "Temperature", main = "Daily temperature", yaxt = "n")
+curve(100/(1 + exp(-0.6*(x - 10))), 0, 20, lwd = 3, col = "#1a5e3a", xlab = "Days", ylab = "Algae", main = "Algae after a spill", yaxt = "n")
+par(op)
+```
+
+**Flood:** increasing quickly as the rain runs off, peak, then a long decrease. It's concave down around the peak and concave up in the tail, where the drop gets slower and slower.
+
+**Daily temperature:** decreasing until just before sunrise, increasing to mid-afternoon, then decreasing. There's a valley in the early morning and a peak in the afternoon.
+
+**Algae:** concave up at first, because growth is speeding up. It turns concave down as the nutrients run out. If the algae died off afterwards, you'd see a peak and then a drop.
+
+Concavity tells you if things are speeding up or slowing down. During an algae bloom, the change from concave up to concave down is the first sign it's running out of steam.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -512,6 +930,39 @@ par(mfrow = c(1, 1))
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Plot \(x = 1, 2, 4\) and 8 for each one. The pattern shows up quickly.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Linear, exponential and logarithmic can increase forever. Only the quadratic turns around.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r wb-four-shapes, fig.cap="The four function types.", fig.alt="Four small line graphs. Linear is a straight rising line. Quadratic is a U shape with one lowest point. Exponential starts flat and rises more and more steeply. Logarithmic rises steeply at first and then flattens.", echo=FALSE, fig.height=5}
+op <- par(mfrow = c(2, 2), mar = c(3, 3, 2.5, 1), mgp = c(1.6, 0.5, 0))
+curve(1 + 0.8*x, 0, 8, lwd = 3, col = "#1a4b8c", main = "Linear", ylab = "y")
+curve((x - 4)^2 + 1, 0, 8, lwd = 3, col = "#1a4b8c", main = "Quadratic", ylab = "y")
+curve(1.6^x, 0, 8, lwd = 3, col = "#1a4b8c", main = "Exponential", ylab = "y")
+curve(log(x), 0.1, 8, lwd = 3, col = "#1a4b8c", main = "Logarithmic", ylab = "y")
+par(op)
+```
+
+- **Keep increasing forever:** linear (with a positive slope), exponential growth and logarithmic. The log gets there very slowly.
+- **Turns around:** the quadratic. It has one peak or one valley.
+- **Curvature:** the straight line has none. The quadratic bends the same way everywhere. The exponential is concave up, and the logarithm is concave down.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Match Functions to Situations
@@ -529,6 +980,30 @@ Match each situation to a function type:
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For each one, is the change steady, or is it fast at first and then slow?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1 → logarithmic, 2 → exponential (decay), 3 → linear
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. **Forest biomass after a fire → logarithmic.** It grows back quickly at first, then slows as the forest fills in. A log never quite levels off, so later on we'll use a better model for this.
+2. **Chemical spill downstream → exponential decay.** Each kilometer removes a similar *fraction* of what's left, so it drops fast near the spill and slowly further away.
+3. **Sea level → linear**, at least over a few decades. Over a longer record you'd see that it's speeding up, and a straight line would no longer be good enough.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Extend to Your Own Examples
@@ -545,9 +1020,35 @@ Think of **two environmental processes** you know about (from ecology, hydrology
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Useful clues: "steady" means linear, "doubles" or "halves" means exponential, and "best at some middle value" means quadratic.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Two examples: a tank draining at a steady rate (linear), and plant growth against temperature (quadratic).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**A rain barrel with a tap left open a little.** The clue is that roughly the same amount leaves every minute. Linear, sloping down to zero.
+
+**How fast a plant grows at different temperatures.** The clue is that there's a best temperature, and it does worse on both sides. Quadratic, opening downward, with the peak at the best temperature.
+
+For yours, make sure you can point to the *clue*. That's the skill you'll use in a word problem.
+
+</details>
+
+</details>
+
+</details>
+
+
 ## Units, Rates, and Word Problems 
 
-Units tell the story of your math. They help you avoid mistakes, interpret results, and check reasonableness.
+If the units don’t work, the answer is wrong. It’s the cheapest check you have.
 
 ---
 
@@ -563,7 +1064,7 @@ Q = A \cdot v
 Where:
   - \(Q\) = streamflow  
   - \(A\) = cross-sectional area  
-  - \(v\) = velocity )  
+  - \(v\) = velocity  
 
 - Write typical **units** for each of the variables.  
 - Do the units on both sides of the equation **match**?  
@@ -573,6 +1074,38 @@ Where:
 
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Area is a length times a length. Velocity is a length over a time.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+m³/s on the left. m² times m/s on the right. They match.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- \(Q\): \(\frac{\text{m}^3}{\text{s}}\)
+- \(A\): \(\text{m}^2\)
+- \(v\): \(\frac{\text{m}}{\text{s}}\)
+
+\[
+A \cdot v \quad\rightarrow\quad \text{m}^2 \times \frac{\text{m}}{\text{s}} = \frac{\text{m}^3}{\text{s}}
+\]
+
+That matches \(Q\), so the equation passes the units check.
+
+**If they don't match:** suppose you measured velocity in km per hour. The right side would be \(\text{m}^2 \cdot \frac{\text{km}}{\text{h}}\), which isn't a flow anyone would recognize. Convert the velocity to m/s before you multiply.
+
+</details>
+
+</details>
+
+</details>
+
 
 
 ---
@@ -592,6 +1125,34 @@ A famous NASA mission failed because one team used English units and another use
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Where do you get numbers from someone else, or from a different instrument?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Anywhere data changes hands. The quickest check is to write the units next to every number.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Some places it happens: field notes in feet and a map in meters, temperature in °F from one agency and °C from another, or concentration in mg/L in one spreadsheet and µg/L in the next. That last one is out by a factor of 1000.
+
+**Quick checks:**
+
+- Write the units beside every number, on every line.
+- Put the units in your column headings.
+- Ask if the size makes sense. A lake at 65°C should make you stop.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Average Rate of Change (CO₂ Example)
@@ -606,6 +1167,35 @@ Atmospheric CO₂ increases from **400 ppm** to **420 ppm** over **5 years**.
 
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Change in output over change in input. Do the units at the same time as the numbers.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+4 ppm per year
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1)**
+\[
+\frac{420 - 400}{5} = \frac{20}{5} = 4\ \frac{\text{ppm}}{\text{year}}
+\]
+
+**2)** With units only: \(\dfrac{\text{ppm} - \text{ppm}}{\text{years}} = \dfrac{\text{ppm}}{\text{year}}\). With symbols: \(\dfrac{C_2 - C_1}{t_2 - t_1} = \dfrac{\Delta C}{\Delta t}\).
+
+**3)** On average, there were 4 more ppm of CO₂ in the air at the end of each year than at the start. It doesn't mean it went up by exactly 4 every year.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -623,6 +1213,34 @@ You measure rainfall in **mm** over **hours**.
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Which one do you control, and which one do you measure? The one you measure goes on top.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+mm per hour
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+\frac{\text{mm}}{\text{hour}}
+\]
+
+**Physically:** how quickly water is piling up. If none of it drained away, 5 mm per hour would leave a layer 5 mm deep after an hour.
+
+**When it's useful:** 20 mm of rain over a whole day soaks into the ground. The same 20 mm in half an hour is 40 mm per hour, and it can flood a street. The total is the same, but the rate is what matters.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Rate Sense-Check
@@ -638,6 +1256,36 @@ You computed a melt rate of a glacier as **3 m/day**.
 
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Multiply it out. How much ice would melt in a month at that rate?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Far too fast for melting. A few centimeters per day would be more believable.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+3\ \frac{\text{m}}{\text{day}} \times 30 \text{ days} = 90 \text{ m}
+\]
+
+That's 90 m of ice gone in a month. Many mountain glaciers are only about that thick, so they'd disappear in one summer.
+
+**What I'd want to know:** is it the *thickness* that's changing, or how far the front has moved back? What time of year was it? Was it measured, or calculated? Are the units right?
+
+**More plausible:** a warm summer day might melt a few centimeters of ice off the surface, something like 0.05 m per day. That's about 60 times smaller. My first guess would be that someone mixed up cm and m.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -656,11 +1304,51 @@ You computed a melt rate of a glacier as **3 m/day**.
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+"Constant amount each day" tells you which type of function it is.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(A(t) = A_0 + rt\), and the average rate over any week is \(r\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Variables:**
+
+- \(t\) = time in days
+- \(A(t)\) = algae concentration in \(\frac{\text{mg}}{\text{L}}\)
+- \(A_0\) = concentration at the start, in \(\frac{\text{mg}}{\text{L}}\)
+- \(r\) = amount added each day, in \(\frac{\text{mg/L}}{\text{day}}\)
+
+**Function:** a constant amount each day means linear:
+\[
+A(t) = A_0 + rt
+\]
+
+**Average rate over a week:**
+\[
+\frac{A(7) - A(0)}{7} = \frac{(A_0 + 7r) - A_0}{7} = \frac{7r}{7} = r
+\]
+It comes back to \(r\), because a straight line has the same rate everywhere.
+
+**Story:** "The lake started at \(A_0\) and gains the same amount of algae every day." If it started at 2 mg/L and gained 0.5 a day, after a week it would be at \(2 + 0.5(7) = 5.5\) mg/L.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ## Getting Comfortable with Word Problems 
 
-Word problems are about **translation**: turning words into math and then back into real-world meaning.
+A word problem is a **translation** job. Turn the words into math, do the math, then turn it back into words.
 
 ---
 
@@ -681,6 +1369,35 @@ A glacier is melting at a rate that **increases each year**.
 <div class="writein"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If the *rate* is increasing, could the graph be a straight line?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The amount of ice is changing, at a variable rate. A quadratic would work, and the graph falls more and more steeply.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **What's changing:** the thickness (or volume) of the glacier. It's going down.
+- **Constant or variable:** variable. The melt gets faster each year.
+- **What kind of function:** not linear, because a straight line has a constant rate. A quadratic like \(H(t) = H_0 - at^2\) is the simplest one that melts faster over time.
+- **The graph:** starts out nearly flat, then drops more and more steeply. It's concave down.
+
+```{r wb-glacier-shape, fig.cap="A glacier that melts faster each year.", fig.alt="Curve of ice thickness against years that starts nearly flat at 100 meters and falls more and more steeply to 36 meters by year 8.", echo=FALSE}
+curve(100 - x^2, 0, 8, lwd = 3, col = "#1a4b8c", xlab = "Time (years)", ylab = "Ice thickness (m)", ylim = c(0, 105))
+```
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Build Your Own Word Problem
@@ -694,6 +1411,40 @@ Write your own short word problem and sketch how you’d model it.
 
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Start with something that speeds up or slows down, then add one starting value and one rate.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Here's one: "A pond has 10 m² of lilies. The area they cover grows by 20% every week."
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Word problem:** "A pond has 10 m² of water lilies. The area they cover grows by 20% every week. How much is covered after 5 weeks, and is the growth speeding up?"
+
+**Model:** the same *percentage* each week means exponential:
+\[
+A(t) = 10(1.2)^t
+\]
+\[
+A(5) = 10(1.2)^5 \approx 24.9 \text{ m}^2
+\]
+
+**Is the rate changing?** Yes. In week 1 it adds \(0.2 \times 10 = 2\) m². In week 6 it adds \(0.2 \times 24.9 \approx 5\) m².
+
+For yours, check that it has a starting value, units, and something that tells the reader how the rate behaves.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -718,6 +1469,38 @@ A bacterial culture triples every 6 hours. Write an exponential model and find t
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For the application, how many times has it tripled after \(t\) hours, if it takes 6 hours each time?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** 81. **Level 2:** 8. **Level 3:** \(x = 3\). **Application:** \(P(t) = P_0 \cdot 3^{t/6}\), a growth factor of 3 every 6 hours.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** \(3^4 = 3 \cdot 3 \cdot 3 \cdot 3 = 81\)
+
+**Level 2:** dividing, so subtract the exponents: \(\dfrac{2^5}{2^2} = 2^{5-2} = 2^3 = 8\)
+
+**Level 3:** write 64 as a power of 4: \(4^x = 64 = 4^3\), so \(x = 3\).
+
+**Application:** after \(t\) hours it has tripled \(\frac{t}{6}\) times:
+\[
+P(t) = P_0 \cdot 3^{t/6}
+\]
+The growth factor is 3 for every 6 hours. For one hour it's \(3^{1/6} \approx 1.20\), so the culture grows by about 20% an hour.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Logarithms
@@ -735,6 +1518,38 @@ Find the pH when \([H^+] = 10^{-6}\).
 **Notes:**  
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+"10 to the power of *what* gives me this number?"
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** 3. **Level 2:** 1. **Level 3:** \(x = e^2 \approx 7.39\). **Application:** pH 6.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** \(10^3 = 1000\), so \(\log_{10}(1000) = 3\)
+
+**Level 2:** subtracting logs means dividing: \(\log(50) - \log(5) = \log\left(\frac{50}{5}\right) = \log(10) = 1\)
+
+**Level 3:** undo \(\ln\) with \(e\): \(x = e^2 \approx 7.39\)
+
+**Application:**
+\[
+\text{pH} = -\log_{10}(10^{-6}) = -(-6) = 6
+\]
+That's slightly acidic. Neutral water is 7.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -754,6 +1569,41 @@ Factor to find possible integer side lengths.
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For \(x^2 - 4x - 12\), you want two numbers that multiply to \(-12\) and add to \(-4\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** \((x-3)(x+3)\). **Level 2:** \(2x(x+3)\). **Level 3:** \(x = 6\) or \(x = -2\). **Application:** \((x+2)(x+5)\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** a difference of two squares: \(x^2 - 9 = (x-3)(x+3)\)
+
+**Level 2:** both terms have a \(2x\) in them: \(2x^2 + 6x = 2x(x + 3)\)
+
+**Level 3:** \(-6\) and \(2\) multiply to \(-12\) and add to \(-4\):
+\[
+(x - 6)(x + 2) = 0 \quad\Rightarrow\quad x = 6 \text{ or } x = -2
+\]
+
+**Application:** 2 and 5 multiply to 10 and add to 7:
+\[
+x^2 + 7x + 10 = (x+2)(x+5)
+\]
+The sides are \(x+2\) and \(x+5\). If \(x = 1\), that's 3 by 6, and the area is 18. Check it in the original: \(1 + 7 + 10 = 18\).
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Expansion
@@ -772,6 +1622,39 @@ The revenue for selling \(x\) items at a price of \((5 - 0.2x)\) each is
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Multiply everything in the first bracket by everything in the second. For \((2x-3)^2\), write it out twice.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** \(x^2 + 5x + 4\). **Level 2:** \(4x^2 - 12x + 9\). **Level 3:** \(x^3 - x^2 + x + 3\). **Application:** \(5x - 0.2x^2\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** \((x+4)(x+1) = x^2 + x + 4x + 4 = x^2 + 5x + 4\)
+
+**Level 2:** \((2x-3)(2x-3) = 4x^2 - 6x - 6x + 9 = 4x^2 - 12x + 9\)
+
+It's easy to lose the middle term here. \((2x-3)^2\) is not \(4x^2 + 9\).
+
+**Level 3:**
+\[
+x(x^2 - 2x + 3) + 1(x^2 - 2x + 3) = x^3 - 2x^2 + 3x + x^2 - 2x + 3 = x^3 - x^2 + x + 3
+\]
+
+**Application:** \(R(x) = 5x - 0.2x^2\). It's a quadratic that opens downward, so there's a number of items that gives the most revenue.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Function Evaluation
@@ -788,6 +1671,34 @@ If \(C(x) = 200 + 4x\) is the cost of producing \(x\) items, evaluate \(C(50)\).
 **Notes:**  
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Remember the dog. Everything in the brackets goes in for \(x\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** 26. **Level 2:** \(3a + 3h + 2\). **Level 3:** \(x\). **Application:** 400.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** \(f(5) = 5^2 + 1 = 26\)
+
+**Level 2:** \(f(a+h) = 3(a+h) + 2 = 3a + 3h + 2\)
+
+**Level 3:** \(f(f(x)) = \dfrac{1}{\frac{1}{x}} = x\), as long as \(x \neq 0\)
+
+**Application:** \(C(50) = 200 + 4(50) = 400\). The first 200 is what you pay before you make anything.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -807,6 +1718,36 @@ Simplify the expression.
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Factor the top first, then see what cancels. You can only cancel things that are *multiplied*.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** \(x + 2\). **Level 2:** 9. **Level 3:** \(\frac{x}{y}\). **Application:** \(2t + 4\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** \(\dfrac{x^2 - 4}{x - 2} = \dfrac{(x-2)(x+2)}{x-2} = x + 2\), for \(x \neq 2\)
+
+**Level 2:** dividing by \(\frac{x}{3}\) is the same as multiplying by \(\frac{3}{x}\): \(3x \cdot \dfrac{3}{x} = 9\), for \(x \neq 0\)
+
+**Level 3:** \(\dfrac{x^3 y}{x^2 y^2} = \dfrac{x}{y}\)
+
+**Application:** \(v(t) = \dfrac{2(t^2 - 4)}{t-2} = \dfrac{2(t-2)(t+2)}{t-2} = 2(t+2) = 2t + 4\), for \(t \neq 2\)
+
+The "\(t \neq 2\)" matters. The original is \(\frac{0}{0}\) at \(t = 2\), and we'll come back to that when we do limits.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Unit Conversions
@@ -823,6 +1764,34 @@ A pollutant concentration is \(0.002\ \text{g/L}\). Express in mg/L.
 **Notes:**  
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Put the unit you want to lose on the opposite side of the fraction.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** 1.5 km. **Level 2:** 16.7 m/s. **Level 3:** 216,000 s. **Application:** 2 mg/L.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** \(1500 \text{ m} \times \dfrac{1 \text{ km}}{1000 \text{ m}} = 1.5 \text{ km}\)
+
+**Level 2:** \(60\ \dfrac{\text{km}}{\text{h}} \times \dfrac{1000 \text{ m}}{1 \text{ km}} \times \dfrac{1 \text{ h}}{3600 \text{ s}} \approx 16.7\ \dfrac{\text{m}}{\text{s}}\)
+
+**Level 3:** \(2.5 \text{ days} \times \dfrac{24 \text{ h}}{1 \text{ day}} \times \dfrac{3600 \text{ s}}{1 \text{ h}} = 216{,}000 \text{ s}\)
+
+**Application:** \(0.002\ \dfrac{\text{g}}{\text{L}} \times \dfrac{1000 \text{ mg}}{1 \text{ g}} = 2\ \dfrac{\text{mg}}{\text{L}}\)
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -842,6 +1811,38 @@ Solve for when the ball hits the ground.
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For the application, what is \(h\) when the ball is on the ground? It won't factor nicely, so reach for the quadratic formula.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** \(x = 5\). **Level 2:** \(x = \pm 4\). **Level 3:** \(x = 21\). **Application:** \(t \approx 3.13\) s.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** \(3x = 15\), so \(x = 5\)
+
+**Level 2:** \(x^2 = 16\), so \(x = \pm 4\). Don't lose the negative one.
+
+**Level 3:** square both sides: \(x + 4 = 25\), so \(x = 21\). Check: \(\sqrt{25} = 5\).
+
+**Application:** set \(h = 0\) with \(a = -5\), \(b = 15\), \(c = 2\):
+\[
+t = \frac{-15 \pm \sqrt{15^2 - 4(-5)(2)}}{2(-5)} = \frac{-15 \pm \sqrt{265}}{-10}
+\]
+That gives \(t \approx -0.13\) or \(t \approx 3.13\). Time can't be negative here, so the ball lands after about **3.13 seconds** (if \(t\) is in seconds).
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Function Composition & Inverses
@@ -859,6 +1860,34 @@ Find the inverse to convert back to Celsius.
 **Notes:**  
 <div class="writein tall"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Inside first. What is \(g(2)\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** 10. **Level 2:** \(f^{-1}(x) = \frac{x+7}{3}\). **Level 3:** \(x\). **Application:** \(C = \frac{5}{9}(F - 32)\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** \(g(2) = 2 + 3 = 5\), then \(f(5) = 2(5) = 10\)
+
+**Level 2:** write \(y = 3x - 7\), swap to get \(x = 3y - 7\), and solve: \(y = \dfrac{x+7}{3}\)
+
+**Level 3:** \(h(h(x)) = \dfrac{1}{\frac{1}{x}} = x\), for \(x \neq 0\)
+
+**Application:** take off 32, then multiply by \(\frac{5}{9}\): \(C = \frac{5}{9}(F - 32)\). Check it with freezing: \(\frac{5}{9}(32 - 32) = 0\)°C.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -878,6 +1907,34 @@ Find the average rate of change in ppm/year.
 <div class="writein tall"></div>
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Final minus initial, over the time it took.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+**Level 1:** 0.5 m/year. **Level 2:** 6 km/h. **Level 3:** 37,500 people/year. **Application:** 4 ppm/year.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Level 1:** \(\dfrac{2.5 - 2}{1} = 0.5\ \dfrac{\text{m}}{\text{year}}\)
+
+**Level 2:** \(\dfrac{30}{5} = 6\ \dfrac{\text{km}}{\text{h}}\)
+
+**Level 3:** \(\dfrac{1{,}500{,}000 - 1{,}200{,}000}{8} = \dfrac{300{,}000}{8} = 37{,}500\ \dfrac{\text{people}}{\text{year}}\)
+
+**Application:** \(\dfrac{416 - 400}{4} = \dfrac{16}{4} = 4\ \dfrac{\text{ppm}}{\text{year}}\)
+
+</details>
+
+</details>
+
+</details>
+
+
 
 \newpage
 
@@ -885,13 +1942,13 @@ Find the average rate of change in ppm/year.
 
 ### Getting Back in the Groove
 
-You’ve seen all of these operations before — expanding algebraic expressions, solving for variables, simplifying equations — but it’s totally normal if some of those steps feel rusty right now.
+You’ve done all of this before: expanding, solving, simplifying. It’s normal if some of it feels rusty right now.
 
-This section gives you a **high-repetition practice zone** to help wake up your math brain. Think of this like stretching before a run: each drill refreshes a skill you’ll use constantly in calculus.
+So here’s a lot of practice. Think of it like stretching before a run.
 
-**Goal:** Get faster and more confident with everyday math operations that form the foundation of this course.
+**Goal:** get quick at the algebra, so it doesn’t slow you down when we get to the calculus.
 
-Don’t worry if you don’t remember everything right away. These are **review** skills — and the best way to remember them is to do them. A lot.
+Don’t worry if you don’t remember everything right away. The best way to remember these is to do them. A lot.
 
 ---
 
@@ -911,6 +1968,29 @@ Let \(f(x) = 2x^2 - 3\).
 1. Find \(f(4)\)  
 2. Find \(f(a + h)\)
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Square before you multiply by 2. For question 2, the whole of \((a+h)\) gets squared.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(29\)
+2. \(2(a+h)^2 - 3 = 2a^2 + 4ah + 2h^2 - 3\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(f(4) = 2(4)^2 - 3 = 2(16) - 3 = 29\)
+2. \(f(a+h) = 2(a+h)^2 - 3 = 2(a^2 + 2ah + h^2) - 3 = 2a^2 + 4ah + 2h^2 - 3\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **🟡 Level 2: Apply Substitution**  
@@ -918,6 +1998,29 @@ Let \(f(x) = x^3 + 3(x - 2)^2 + \tfrac{1}{4x}\).
 
 3. Evaluate \(f(2)\)  
 4. Evaluate \(f(t)\)
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One term at a time. What is \((2 - 2)^2\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+3. \(8 + 3(0)^2 + \tfrac{1}{8} = \tfrac{65}{8}\)
+4. \(t^3 + 3(t-2)^2 + \tfrac{1}{4t}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+3. \(f(2) = 2^3 + 3(0)^2 + \dfrac{1}{4(2)} = 8 + 0 + \dfrac{1}{8} = \dfrac{65}{8} = 8.125\)
+4. Replace every \(x\) with \(t\): \(f(t) = t^3 + 3(t-2)^2 + \dfrac{1}{4t}\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -930,6 +2033,37 @@ Let \(f(x) = \dfrac{2}{x} + e^{2x}\).
 8. Evaluate \(f(\triangle)\)  
 9. Evaluate \(f(\blacksquare)\)
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It doesn't matter how strange the input is. The \(2\) in the exponent multiplies all of it.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+5. \(\dfrac{2}{a^2} + e^{2a^2}\)
+6. \(\dfrac{2}{a+h} + e^{2(a+h)}\)
+7. \(\dfrac{2}{x^2-x} + e^{2(x^2-x)}\)
+8. \(\dfrac{2}{\triangle} + e^{2\triangle}\)
+9. \(\dfrac{2}{\blacksquare} + e^{2\blacksquare}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Take the rule \(\dfrac{2}{\square} + e^{2\square}\) and drop the input into both boxes:
+
+5. \(\dfrac{2}{a^2} + e^{2a^2}\)
+6. \(\dfrac{2}{a+h} + e^{2(a+h)}\)
+7. \(\dfrac{2}{x^2-x} + e^{2(x^2-x)}\)
+8. \(\dfrac{2}{\triangle} + e^{2\triangle}\)
+9. \(\dfrac{2}{\blacksquare} + e^{2\blacksquare}\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **Applications**
@@ -939,6 +2073,29 @@ Let \(f(x) = \dfrac{2}{x} + e^{2x}\).
 
 2. The nitrate concentration (mg/L) in a river is modeled by \(N(t) = 8e^{-0.1t}\).  
    Evaluate \(N(5)\).
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Question 2 has a negative exponent. Should your answer be bigger or smaller than 8?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(C(25)=450\)
+2. \(N(5)=8e^{-0.5}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(C(25) = 12(25) + 150 = 300 + 150 = 450\)
+2. \(N(5) = 8e^{-0.1(5)} = 8e^{-0.5} \approx 8(0.607) \approx 4.85\ \dfrac{\text{mg}}{\text{L}}\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -961,12 +2118,60 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 1. Find \(f(g(x))\)  
 2. Find \(g(f(x))\)
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Work from the inside out.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(f(g(x)) = 3\sqrt{x} - 2\)
+2. \(g(f(x)) = \sqrt{3x-2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. Put \(\sqrt{x}\) into \(f\): \(f(\sqrt{x}) = 3\sqrt{x} - 2\)
+2. Put \(3x - 2\) into \(g\): \(g(3x-2) = \sqrt{3x - 2}\)
+
+The order matters, so these are two different functions.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **🟡 Level 2: Inverses**
 
 3. Find the inverse of \(f(x) = 3x - 2\)  
 4. Check: \(f(f^{-1}(x)) =\) ?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Swap the \(x\) and the \(y\), then solve for \(y\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+3. \(f^{-1}(x)=\dfrac{x+2}{3}\)
+4. \(x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+3. \(y = 3x - 2\) becomes \(x = 3y - 2\). Add 2 and divide by 3: \(y = \dfrac{x+2}{3}\)
+4. \(3\left(\dfrac{x+2}{3}\right) - 2 = (x + 2) - 2 = x\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -975,6 +2180,31 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 5. If \(h(x) = \dfrac{x-5}{2}\), find \(h^{-1}(x)\).  
 6. Verify \(h(h^{-1}(x)) = x\).  
 7. If \(f(x) = \dfrac{1}{x}\), find \(f(f(f(x)))\).
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For question 7, you already know what \(f(f(x))\) is. Do it one more time.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+5. \(h^{-1}(x)=2x+5\)
+6. \(h(h^{-1}(x))=x\)
+7. \(f(f(f(x)))=\dfrac{1}{x}\) (for \(x\neq 0\))
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+5. \(y = \dfrac{x-5}{2}\) becomes \(x = \dfrac{y-5}{2}\), so \(y = 2x + 5\)
+6. \(\dfrac{(2x+5) - 5}{2} = \dfrac{2x}{2} = x\)
+7. \(f(f(x)) = x\), so \(f(f(f(x))) = f(x) = \dfrac{1}{x}\), for \(x \neq 0\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -985,6 +2215,32 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 
 2. A bacterial population is modeled by \(P(t) = 250e^{0.3t}\).  
    Find the inverse function \(t(P)\) that gives time as a function of population \(P\).
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+These letters mean something, so don't swap them. Just solve for the one you want.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(P(S)=\dfrac{S-2}{0.8}=\dfrac{5}{4}(S-2)\)
+2. \(t(P)=\dfrac{1}{0.3}\ln\!\left(\dfrac{P}{250}\right)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(S - 2 = 0.8P\), so \(P = \dfrac{S-2}{0.8}\)
+2. Divide by 250, then take the natural log:
+\[
+\frac{P}{250} = e^{0.3t} \quad\Rightarrow\quad \ln\!\left(\frac{P}{250}\right) = 0.3t \quad\Rightarrow\quad t = \frac{1}{0.3}\ln\!\left(\frac{P}{250}\right)
+\]
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1008,6 +2264,31 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 2. \(7^0 =\)  
 3. \(10^{-3} =\)
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Anything (except 0) to the power of 0 is the same number. Which one?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(9\)
+2. \(1\)
+3. \(0.001\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(3 \times 3 = 9\)
+2. \(7^0 = 1\)
+3. \(\dfrac{1}{10^3} = \dfrac{1}{1000} = 0.001\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **🟡 Level 2: Apply Properties**
@@ -1016,6 +2297,31 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 5. Simplify: \(\tfrac{2^7}{2^3}\)  
 6. Simplify: \((x^3)^2\)
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Multiply: add the exponents. Divide: subtract them. Power of a power: multiply them.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+4. \(5^6\)
+5. \(2^4=16\)
+6. \(x^6\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+4. \(5^{2+4} = 5^6 = 15{,}625\)
+5. \(2^{7-3} = 2^4 = 16\)
+6. \(x^{3 \cdot 2} = x^6\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **🔴 Level 3: Solve Equations**
@@ -1023,6 +2329,31 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 7. Solve for \(x\): \(3^x = 81\)  
 8. Solve for \(x\): \(2^{3x} = 32\)  
 9. Solve for \(x\): \(10^{x+2} = 1000\)
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write the right-hand side as a power of the same base.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+7. \(x=4\)
+8. \(x=\dfrac{5}{3}\)
+9. \(x=1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+7. \(81 = 3^4\), so \(x = 4\)
+8. \(32 = 2^5\), so \(3x = 5\) and \(x = \dfrac{5}{3}\)
+9. \(1000 = 10^3\), so \(x + 2 = 3\) and \(x = 1\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1033,6 +2364,29 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 
 2. A chemical has a half-life of 10 days.  
    Write an exponential decay model for the fraction remaining and determine the fraction remaining after 25 days.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+How many lots of 6 hours are in 18 hours? How many half-lives are in 25 days?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(P(t)=200\cdot 3^{t/6}\), \(P(18)=200\cdot 3^3=5400\)
+2. \(A(t)=\left(\tfrac12\right)^{t/10}\), fraction at 25 days \(=\left(\tfrac12\right)^{2.5}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(P(t) = 200 \cdot 3^{t/6}\). After 18 hours it has tripled 3 times: \(200 \cdot 3^3 = 200 \cdot 27 = 5400\)
+2. \(A(t) = \left(\frac{1}{2}\right)^{t/10}\). At 25 days that's 2.5 half-lives: \(\left(\frac{1}{2}\right)^{2.5} \approx 0.177\), so about 18% is left.
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1056,12 +2410,60 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 2. \(\ln(1) =\)  
 3. \(\log_{5} 5 =\)
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+"What power do I raise the base to?"
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(2\)
+2. \(0\)
+3. \(1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(10^2 = 100\), so the answer is 2
+2. \(e^0 = 1\), so the answer is 0
+3. \(5^1 = 5\), so the answer is 1
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **🟡 Level 2: Apply Properties**
 
 4. Simplify: \(\log(1000) - \log(10)\)  
 5. Expand: \(\ln(4x^2)\)
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For question 5, split the product first, then bring the power down.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+4. \(\log(100)=2\)
+5. \(\ln 4 + 2\ln x\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+4. \(\log\left(\dfrac{1000}{10}\right) = \log(100) = 2\)
+5. \(\ln(4x^2) = \ln 4 + \ln(x^2) = \ln 4 + 2\ln x\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1072,6 +2474,33 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 8. Isolate \(k\): \(y = \dfrac{20}{10^{kt}}\)  
 9. Solve for \(k\): \(y = Ae^{-kt}\)
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Get the exponential on its own first. Then take the log that matches its base.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+6. \(k=e^{y}\)
+7. \(k=\dfrac{\log y}{t}\)
+8. \(k=\dfrac{\log(20/y)}{t}\)
+9. \(k=-\dfrac{1}{t}\ln\!\left(\dfrac{y}{A}\right)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+6. Undo \(\ln\) with \(e\): \(k = e^y\)
+7. \(\log y = kt\), so \(k = \dfrac{\log y}{t}\)
+8. \(10^{kt} = \dfrac{20}{y}\), so \(kt = \log\left(\dfrac{20}{y}\right)\) and \(k = \dfrac{\log(20/y)}{t}\)
+9. \(e^{-kt} = \dfrac{y}{A}\), so \(-kt = \ln\left(\dfrac{y}{A}\right)\) and \(k = -\dfrac{1}{t}\ln\left(\dfrac{y}{A}\right)\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **Applications**
@@ -1081,6 +2510,34 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 
 2. Sound level is \(L = 10\log\!\left(\tfrac{I}{I_0}\right)\).  
    If \(L = 50\) dB, find the ratio \(\tfrac{I}{I_0}\).
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+"Double" means the population is 1000. For the sound, divide by 10 first.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(t=\dfrac{\ln 2}{0.04}\)
+2. \(\dfrac{I}{I_0}=10^{5}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(1000 = 500e^{0.04t}\), so \(2 = e^{0.04t}\), so \(\ln 2 = 0.04t\):
+\[
+t = \frac{\ln 2}{0.04} \approx \frac{0.693}{0.04} \approx 17.3
+\]
+The 500 cancelled, so it takes 17.3 to double from any starting size.
+
+2. \(5 = \log\left(\dfrac{I}{I_0}\right)\), so \(\dfrac{I}{I_0} = 10^5\), or 100,000 times
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1099,12 +2556,58 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 1. Convert \(7500 \text{ mm}\) to meters.  
 2. Convert \(36 \text{ km/h}\) to m/s.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For question 2 you have two units to change, so use two fractions.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(7.5\ \text{m}\)
+2. \(10\ \text{m/s}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(7500 \text{ mm} \times \dfrac{1 \text{ m}}{1000 \text{ mm}} = 7.5 \text{ m}\)
+2. \(36\ \dfrac{\text{km}}{\text{h}} \times \dfrac{1000 \text{ m}}{1 \text{ km}} \times \dfrac{1 \text{ h}}{3600 \text{ s}} = 10\ \dfrac{\text{m}}{\text{s}}\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **🟡 Level 2: Apply Conversions**
 
 3. Convert \(1.5 \text{ days}\) to seconds.  
 4. Convert \(0.05\%\) to ppm.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+1% is the same as 10,000 ppm.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+3. \(129{,}600\ \text{s}\)
+4. \(500\ \text{ppm}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+3. \(1.5 \text{ days} \times \dfrac{24 \text{ h}}{1 \text{ day}} \times \dfrac{3600 \text{ s}}{1 \text{ h}} = 129{,}600 \text{ s}\)
+4. \(\dfrac{0.05}{100} \times 1{,}000{,}000 = 500 \text{ ppm}\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1114,12 +2617,60 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 6. Convert \(2500 \text{ J}\) to kJ.  
 7. Convert \(1.8 \text{ L}\) to mL.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+A mile is longer than a kilometer, so you should end up with fewer of them.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+5. \(\dfrac{96}{1.609}\approx 59.7\ \text{mph}\)
+6. \(2.5\ \text{kJ}\)
+7. \(1800\ \text{mL}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+5. \(96\ \dfrac{\text{km}}{\text{h}} \times \dfrac{1 \text{ mile}}{1.609 \text{ km}} \approx 59.7\ \dfrac{\text{miles}}{\text{h}}\)
+6. \(2500 \text{ J} \times \dfrac{1 \text{ kJ}}{1000 \text{ J}} = 2.5 \text{ kJ}\)
+7. \(1.8 \text{ L} \times \dfrac{1000 \text{ mL}}{1 \text{ L}} = 1800 \text{ mL}\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **Applications**
 
 1. A runner moves at \(5.5 \text{ m/s}\). Convert this speed to km/h.  
 2. A pollutant concentration is \(0.012 \text{ g/L}\). Express this in mg/L (ppm).
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+There are 3600 seconds in an hour and 1000 m in a km. Which one goes on top?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(5.5\times 3.6=19.8\ \text{km/h}\)
+2. \(0.012\ \text{g/L}=12\ \text{mg/L}=12\ \text{ppm}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(5.5\ \dfrac{\text{m}}{\text{s}} \times \dfrac{1 \text{ km}}{1000 \text{ m}} \times \dfrac{3600 \text{ s}}{1 \text{ h}} = 19.8\ \dfrac{\text{km}}{\text{h}}\)
+2. \(0.012\ \dfrac{\text{g}}{\text{L}} \times \dfrac{1000 \text{ mg}}{1 \text{ g}} = 12\ \dfrac{\text{mg}}{\text{L}}\), which is about 12 ppm in dilute water
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1142,12 +2693,58 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 1. Solve: \(3x - 7 = 11\)  
 2. Solve: \(\dfrac{x}{4} - 1 = 6\)
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Undo the adding or subtracting first, then the multiplying or dividing.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(x=6\)
+2. \(x=28\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(3x = 18\), so \(x = 6\)
+2. \(\dfrac{x}{4} = 7\), so \(x = 28\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **🟡 Level 2: Quadratics**
 
 3. Solve: \(x^2 - 9 = 0\)  
 4. Solve: \(x^2 - 5x - 24 = 0\)
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For question 4: two numbers that multiply to \(-24\) and add to \(-5\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+3. \(x=\pm 3\)
+4. \(x=8,\ -3\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+3. \((x-3)(x+3) = 0\), so \(x = \pm 3\)
+4. \((x-8)(x+3) = 0\), so \(x = 8\) or \(x = -3\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1157,12 +2754,60 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 6. Solve: \(4x^2 = 64\)  
 7. Solve: \((x + 3)(x - 7) = 0\)
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If two things multiply to zero, one of them has to be zero.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+5. \(x=18\)
+6. \(x=\pm 4\)
+7. \(x=-3,\ 7\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+5. Square both sides: \(x - 2 = 16\), so \(x = 18\)
+6. \(x^2 = 16\), so \(x = \pm 4\)
+7. \(x + 3 = 0\) or \(x - 7 = 0\), so \(x = -3\) or \(x = 7\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **Applications**
 
 1. The area of a rectangle is \(A = x(x+6)\). If \(A = 72\), solve for \(x\).  
 2. A projectile’s height is \(h(t) = -4t^2 + 16t\). Solve for \(t\) when it hits the ground.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Both give you two solutions. Do they both make sense?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(x=6\) (reject \(x=-12\) if using a physical length interpretation)
+2. \(t=0,\ 4\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(x^2 + 6x - 72 = 0\) factors to \((x+12)(x-6) = 0\). A side can't be \(-12\), so \(x = 6\). Check: \(6 \times 12 = 72\).
+2. \(-4t(t - 4) = 0\), so \(t = 0\) (launch) or \(t = 4\) (landing)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1184,6 +2829,29 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 1. CO\(_2\) rises from 410 ppm to 425 ppm over 3 years. What is the average rate of change?  
 2. A shoreline retreats from 92 m to 80 m over 4 years. What is the average rate of change?
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Final minus initial. The shoreline is retreating, so what sign do you expect?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(5\ \text{ppm/year}\)
+2. \(-3\ \text{m/year}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(\dfrac{425 - 410}{3} = \dfrac{15}{3} = 5\ \dfrac{\text{ppm}}{\text{year}}\)
+2. \(\dfrac{80 - 92}{4} = \dfrac{-12}{4} = -3\ \dfrac{\text{m}}{\text{year}}\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **🟡 Level 2: Apply Units**
@@ -1191,12 +2859,58 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 3. A kayak travels 12 km in 2.5 hours. What’s the average speed (km/h)?  
 4. Sea level rises at 3.2 mm/year for 15 years. What is the total rise?
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Question 3 asks for a rate. Question 4 gives you the rate and asks for a total.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+3. \(4.8\ \text{km/h}\)
+4. \(48\ \text{mm}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+3. \(\dfrac{12 \text{ km}}{2.5 \text{ h}} = 4.8\ \dfrac{\text{km}}{\text{h}}\)
+4. \(3.2\ \dfrac{\text{mm}}{\text{year}} \times 15 \text{ years} = 48 \text{ mm}\)
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 **🔴 Level 3: Mixed Practice**
 
 5. A city grows from 1.8 million to 2.0 million people in 5 years. What is the average growth rate (people/year)?  
 6. A tank fills from 40 L to 130 L in 18 minutes. What is the average filling rate (L/min)?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write the millions out in full if the zeros are causing trouble.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+5. \(40{,}000\ \text{people/year}\)
+6. \(5\ \text{L/min}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+5. \(\dfrac{2{,}000{,}000 - 1{,}800{,}000}{5} = \dfrac{200{,}000}{5} = 40{,}000\ \dfrac{\text{people}}{\text{year}}\)
+6. \(\dfrac{130 - 40}{18} = \dfrac{90}{18} = 5\ \dfrac{\text{L}}{\text{min}}\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1207,6 +2921,29 @@ Let \(f(x) = 3x - 2\), \(g(x) = \sqrt{x}\).
 
 2. A research boat travels 150 km in 3 hours.  
    Find the average speed in km/h, then convert to m/s.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+How many hours are there from 6am to noon?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(\dfrac{20-8}{6}=2\ ^\circ\text{C/hr}\)
+2. \(50\ \text{km/h}\), which is \(\dfrac{50\,000}{3600}\approx 13.9\ \text{m/s}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. \(\dfrac{20 - 8}{6} = \dfrac{12}{6} = 2\ \dfrac{\text{°C}}{\text{hour}}\)
+2. \(\dfrac{150 \text{ km}}{3 \text{ h}} = 50\ \dfrac{\text{km}}{\text{h}}\), and \(50 \times \dfrac{1000}{3600} \approx 13.9\ \dfrac{\text{m}}{\text{s}}\)
+
+</details>
+
+</details>
+
+</details>
 
 ---
 

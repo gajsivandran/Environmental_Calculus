@@ -7,7 +7,7 @@ Test 3 will cover the material covered in Chapter 5 of this textbook:
 - understanding what sign charts tell us about the function
 - ability to identify local and global extrema, points of inflection and curvature
 - ability to use a sign chart to find extrema
-- abliity to plot a function based on information from the first and second derivative sign charts
+- ability to plot a function based on information from the first and second derivative sign charts
 
 
 ## Test Instructions {-}
@@ -25,8 +25,25 @@ Below are the general instructions for all tests
 1.  
 If \(f'(x) > 0\) on an interval, what does this tell you about how the environmental variable is behaving? Give an example of a real system that might show this pattern.
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Positive slope. Which way is it going?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's going up.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The variable is increasing on that interval. Examples include lake temperature rising through the morning, snowpack depth increasing during a storm, or early-stage population growth.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -34,8 +51,25 @@ The variable is increasing on that interval. Examples include lake temperature r
 2.  
 A population model has a point where \(P'(t) = 0\) but \(P''(t) < 0\). Explain what is happening biologically at that moment.
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(P' = 0\) means flat. \(P'' < 0\) means a frown.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's at a peak.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The population has reached a peak. Growth has slowed to zero, and the negative second derivative shows decline is beginning due to limits like resources or space.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -43,8 +77,25 @@ The population has reached a peak. Growth has slowed to zero, and the negative s
 3.  
 Why is an inflection point important in environmental systems? Describe a situation where identifying the moment when concavity changes could be useful.
 
-<details><summary><strong>Suggested Answer</strong></summary>
-An inflection point marks when the rate of change switches from accelerating to decelerating. Useful examples include algae transitioning from rapid bloom to nutrient-limited slowdown or a streamflow peak transitioning to recession.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+A car that's still moving forward, but you've just touched the brakes.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's when growth stops speeding up and starts slowing down.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+An inflection point is where the rate of change goes from speeding up to slowing down (or the other way around). If an algae bloom is still growing but the growth has started to slow, the nutrients are running out and the peak isn't far off. A flood that's still rising, but rising more slowly each hour, is telling you the same thing.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -52,8 +103,25 @@ An inflection point marks when the rate of change switches from accelerating to 
 4.  
 If a function has a horizontal asymptote as \(x \to +\infty\), what does that usually represent in ecological or physical models?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What happens if you wait for a very long time?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A long-term limit, like a carrying capacity
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 A long-term limiting value. Examples: carrying capacity, maximum nutrient uptake, equilibrium storage or temperature.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -61,8 +129,25 @@ A long-term limiting value. Examples: carrying capacity, maximum nutrient uptake
 5.  
 A function has a vertical asymptote at \(x = 3\). What does this mean, and what environmental boundary might behave this way?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What would make the bottom of a fraction zero?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The function blows up near \(x = 3\). It's a value the system can't reach.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The function becomes undefined at \(x=3\) and approaches ±∞. Environmental analogies include thresholds like pore pressure reaching critical limits or denominators representing zero volume remaining.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -70,8 +155,25 @@ The function becomes undefined at \(x=3\) and approaches ±∞. Environmental an
 6.  
 You are given only a derivative graph \(f'(x)\). How can you determine where the original function is increasing or decreasing, has maxima/minima, or is concave up/down?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For increasing and decreasing, look at whether \(f'\) is above or below the axis. For concavity, look at whether \(f'\) itself is going up or down.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Above the axis: increasing. Crossing the axis: a max or a min. \(f'\) rising: concave up.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Increasing where \(f'>0\), decreasing where \(f'<0\). A max occurs where \(f'\) changes +→– and a min where –→+. Concavity depends on whether \(f'\) is rising (concave up) or falling (concave down).
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -79,8 +181,25 @@ Increasing where \(f'>0\), decreasing where \(f'<0\). A max occurs where \(f'\) 
 7.  
 The second derivative of a function is positive for all \(x\). What does this tell you about the shape of the curve?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Cup or frown?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's a cup, everywhere.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The function is concave up everywhere. This could represent accelerating recovery or compounding growth after disturbance.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -88,8 +207,25 @@ The function is concave up everywhere. This could represent accelerating recover
 8.  
 A logistic-style function changes concavity at exactly one value of \(x\). What does that point represent in system dynamics?
 
-<details><summary><strong>Suggested Answer</strong></summary>
-It is the inflection point—the moment of maximum growth rate, where growth switches from accelerating to slowing.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's the steepest part of the S.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The moment of fastest growth
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+It is the inflection point, the moment of maximum growth rate, where growth switches from accelerating to slowing.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -97,8 +233,25 @@ It is the inflection point—the moment of maximum growth rate, where growth swi
 9.  
 If \(f'(x)\) is always positive but decreases toward zero as \(x \to \infty\), how would the graph look? What real process behaves this way?
 
-<details><summary><strong>Suggested Answer</strong></summary>
-The function increases but levels off toward a horizontal asymptote. Examples include nutrient uptake saturation, long-term warming trends, or logistic population limits.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's always climbing. Is it climbing as fast as it used to?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It keeps going up, but gets flatter and flatter.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+The function always increases, but it flattens out. Often that's because it's heading for a horizontal asymptote, like nutrient uptake that saturates or a population near its carrying capacity. It doesn't have to be, though. \(\ln x\) has a slope of \(\frac{1}{x}\), which goes to zero, and it never stops climbing.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -106,8 +259,25 @@ The function increases but levels off toward a horizontal asymptote. Examples in
 10.  
 An environmental dataset increases, then decreases, then increases again. What must the sign of the derivative look like?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One sign for each stretch.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(+\), then \(-\), then \(+\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The derivative must be +, then –, then +. Causes could include seasonal cycles, predator–prey oscillations, or storm hydrograph rise–fall–rise sequences.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -115,8 +285,25 @@ The derivative must be +, then –, then +. Causes could include seasonal cycles
 11.  
 If two functions both satisfy \(f'(a)=0\), must they have the same type of extremum at \(x=a\)? Explain.
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Compare \(x^2\) and \(-x^2\) at zero.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+No
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 No. A horizontal tangent could be a max, min, saddle, or flat point. The behavior depends on sign changes in \(f'\) or on \(f''(a)\).
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -124,8 +311,25 @@ No. A horizontal tangent could be a max, min, saddle, or flat point. The behavio
 12.  
 A function’s rate of change increases rapidly, then levels off. What does this say about \(f'\) and \(f''\)?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+"Rate of change increases" is about \(f''\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f' > 0\) the whole time. \(f''\) is positive, then drops back as the growth levels off.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 \(f'>0\) throughout. \(f''>0\) during the acceleration phase, then \(f''<0\) as growth slows. This is typical of logistic or saturation processes.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -133,8 +337,25 @@ A function’s rate of change increases rapidly, then levels off. What does this
 13.  
 In an environmental time series, what does it mean if \(f''(t) < 0\) while \(f'(t) > 0\)?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One tells you which way it's going, and the other tells you if it's speeding up.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's still going up, but it's slowing down.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The variable is increasing but at a slowing rate. Examples: warming lake approaching equilibrium, population nearing carrying capacity.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -142,8 +363,25 @@ The variable is increasing but at a slowing rate. Examples: warming lake approac
 14.  
 Suppose a function has an inflection point at \(x=5\). What does this tell you about system behavior on each side?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Which way does it bend on each side?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It bends one way before 5 and the other way after.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Concavity switches sign at 5. The system moves from accelerating to slowing change (or vice versa), marking a transition in dynamics.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -151,8 +389,25 @@ Concavity switches sign at 5. The system moves from accelerating to slowing chan
 15.  
 Why is a vertical asymptote different from a point where the derivative is undefined?
 
-<details><summary><strong>Suggested Answer</strong></summary>
-A vertical asymptote means the function itself blows up to ±∞. A derivative can be undefined even when the function is finite (corners, cusps). These reflect different structural vs. behavioral limitations.
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Think of \(
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+x
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\) at zero. Does it blow up there?|At an asymptote the function itself blows up. At a corner the function is fine, and only the slope isn't.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -160,8 +415,25 @@ A vertical asymptote means the function itself blows up to ±∞. A derivative c
 16.  
 A streamflow model reaches a maximum at \(t=7\) hours. What does this say about the hydrologic process?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Before 7 hours, after 7 hours.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Rising until hour 7, falling after it. That's the flood peak.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Before 7 hr, discharge increases; after, it decreases. This marks peak flow, when routing and inputs balance before recession dominates.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -169,8 +441,25 @@ Before 7 hr, discharge increases; after, it decreases. This marks peak flow, whe
 17.  
 A derivative graph shows a long flat region where \(f'(x) \approx 0\). What might this indicate?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The slope is close to zero for a long time.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Not much is changing.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The system is experiencing very little change. Examples: midday temperature plateau, stable soil moisture, population near carrying capacity.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -178,8 +467,25 @@ The system is experiencing very little change. Examples: midday temperature plat
 18.  
 Why is the quadratic formula useful when analyzing derivatives?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What do you get when you take the derivative of a cubic?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It finds the zeros even when you can't factor.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Many derivatives simplify to quadratics. Finding extrema or inflection points requires solving \(f'=0\) or \(f''=0\), and the quadratic formula works even when factoring doesn’t.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -187,8 +493,25 @@ Many derivatives simplify to quadratics. Finding extrema or inflection points re
 19.  
 If a function always has a small but positive derivative, how would you describe the shape?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+A very gentle hill that never ends.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It climbs slowly the whole way, with no peaks.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 It increases gradually with no peaks or sharp transitions. Examples include slow climate warming, gradual biomass growth, or long-term CO₂ trends.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -196,8 +519,25 @@ It increases gradually with no peaks or sharp transitions. Examples include slow
 20.  
 A model has a horizontal asymptote at \(y=120\). What does this say about long-term system behavior?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Draw a horizontal line at 120.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+In the long run it settles at 120.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The system approaches a stable upper limit, such as a carrying capacity, saturation level, or maximum equilibrium value.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -209,8 +549,25 @@ A function has
 \]  
 What does this horizontal asymptote tell you about the long-term behavior of the system being modeled?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Same idea, with a different number.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It settles at 8.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The system approaches and stabilizes around 8 as the input variable becomes very large. This represents a long-term equilibrium such as a carrying capacity, saturation point, or thermal equilibrium.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -222,10 +579,27 @@ f(x)=\frac{5x}{x-4},
 \]  
 identify the vertical asymptote and describe the behavior of the function as \(x\) approaches that asymptote from the left and from the right.
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Try \(x = 3.99\) and \(x = 4.01\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x = 4\). It goes to \(-\infty\) on the left and \(+\infty\) on the right.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The vertical asymptote is at \(x=4\).  
 As \(x\to 4^-\), the denominator is negative and very small, so \(f(x)\to -\infty\).  
 As \(x\to 4^+\), the denominator is positive and very small, so \(f(x)\to +\infty\).
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -234,9 +608,26 @@ As \(x\to 4^+\), the denominator is positive and very small, so \(f(x)\to +\inft
 Explain the difference between approaching a horizontal asymptote from above vs. approaching it from below.  
 What does each imply about the sign of the derivative for large \(x\)?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If you're above the line and you have to get down to it, which way are you going?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+From above: \(f' < 0\). From below: \(f' > 0\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Approaching from above means the function is decreasing toward the asymptote, so \(f'(x) < 0\) for large \(x\).  
 Approaching from below means the function is increasing toward the asymptote, so \(f'(x) > 0\) for large \(x\).
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -245,9 +636,26 @@ Approaching from below means the function is increasing toward the asymptote, so
 A function has two vertical asymptotes at \(x=-1\) and \(x=3\).  
 What does this imply about the domain and structure of the graph?
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You can't draw through an asymptote.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The graph comes in three pieces.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The domain excludes \(x=-1\) and \(x=3\).  
 The graph is broken into three disconnected pieces, each with potentially different behavior (increasing/decreasing, concavity, extrema), since the function cannot cross those asymptotes.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -256,8 +664,25 @@ The graph is broken into three disconnected pieces, each with potentially differ
 A rational function approaches the horizontal asymptote \(y=0\) as \(x\to\pm\infty\).  
 Give a real-world environmental process that might behave this way.
 
-<details><summary><strong>Suggested Answer</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What fades away to nothing?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A pollutant breaking down, or a hot rock cooling to the temperature of the air around it (if you measure the difference)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Examples include pollutant concentration decaying toward zero, cooling curves approaching ambient temperature, radioactive decay processes, or stream velocity decreasing to near zero as flood waters recede.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -278,48 +703,18 @@ f(x) = x^3 - 3x.
 Use derivatives and sign charts to analyze its behavior.
 
 
-<details>
-<summary><strong>Check 1st derivative</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-\[
-f'(x) = 3(x-1)(x+1).
-\]
+Factor the derivative: \(3x^2 - 3 = 3(x-1)(x+1)\)
 
-</details>
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
+Local max at \((-1, 2)\), local min at \((1, -2)\), inflection point at \((0, 0)\)
 
-<details>
-<summary><strong>Check critical points</strong></summary>
-
-\[
-f'(x)=0 \quad\Rightarrow\quad x=-1,\;1.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check 2nd derivative</strong></summary>
-
-\[
-f''(x)=6x.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check inflection point</strong></summary>
-
-\[
-f''(x)=0 \quad\Rightarrow\quad x=0.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Full solution</strong></summary>
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Start with  
 \[
@@ -342,16 +737,19 @@ Factor the derivative:
 \]
 
 Sign of the derivative:
+
 - For \(x<-1\): both factors negative → \(f'(x)>0\)  
 - For \(-1<x<1\): one positive, one negative → \(f'(x)<0\)  
 - For \(x>1\): both positive → \(f'(x)>0\)
 
 So the function is:
+
 - **Increasing** on \((-\infty,-1)\)  
 - **Decreasing** on \((-1,1)\)  
 - **Increasing** on \((1,\infty)\)
 
 Thus:
+
 - **Local maximum** at \(x=-1\)  
 - **Local minimum** at \(x=1\)
 
@@ -367,6 +765,7 @@ Solve \(f''(x)=0\):
 \]
 
 Sign of second derivative:
+
 - \(f''(x)<0\) for \(x<0\) → concave down  
 - \(f''(x)>0\) for \(x>0\) → concave up  
 
@@ -465,8 +864,9 @@ p
 
 ```
 
+</details>
 
-
+</details>
 
 </details>
 
@@ -481,48 +881,18 @@ f(x) = x^4 - 4x^2.
 Use derivatives and sign charts to analyze its behavior.
 
 
-<details>
-<summary><strong>Check 1st derivative</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-\[
-f'(x) = 4x(x^2 - 2).
-\]
+Factor out \(4x\).
 
-</details>
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
+Local max at \((0, 0)\), local mins at \((\pm\sqrt{2}, -4)\), inflection points at \(x = \pm\sqrt{\frac{2}{3}} \approx \pm 0.82\)
 
-<details>
-<summary><strong>Check critical points</strong></summary>
-
-\[
-x = 0,\quad x = \pm\sqrt{2}.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check 2nd derivative</strong></summary>
-
-\[
-f''(x) = 4(3x^2 - 2).
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check inflection point</strong></summary>
-
-\[
-x = \pm\sqrt{\tfrac{2}{3}}.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Full solution</strong></summary>
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Start with  
 \[
@@ -540,12 +910,14 @@ Critical points solve
 \]
 
 Sign of derivative:
+
 - For \(x < -\sqrt{2}\): \(f'(x) < 0\)  
 - For \(-\sqrt{2} < x < 0\): \(f'(x) > 0\)  
 - For \(0 < x < \sqrt{2}\): \(f'(x) < 0\)  
 - For \(x > \sqrt{2}\): \(f'(x) > 0\)
 
 Thus:
+
 - **Local max** at \(x = 0\)  
 - **Local mins** at \(x = \pm\sqrt{2}\)
 
@@ -562,6 +934,7 @@ Solve
 \]
 
 Concavity:
+
 - **Down** for \(|x| < \sqrt{2/3}\)  
 - **Up** for \(|x| > \sqrt{2/3}\)
 
@@ -652,6 +1025,10 @@ p
 
 </details>
 
+</details>
+
+</details>
+
 
 
 ### **Problem 3 — Rational Function With Simple Roots** {-}
@@ -664,48 +1041,18 @@ f(x) = \frac{x}{x^2 + 1}.
 Use derivatives and sign charts to analyze its behavior.
 
 
-<details>
-<summary><strong>Check 1st derivative</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-\[
-f'(x) = \frac{1 - x^2}{(x^2+1)^2}.
-\]
+The bottom is never zero, so only the top of \(f'\) matters.
 
-</details>
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
+Local min at \((-1, -\frac{1}{2})\), local max at \((1, \frac{1}{2})\), inflection points at \(x = 0\) and \(x = \pm\sqrt{3}\)
 
-<details>
-<summary><strong>Check critical points</strong></summary>
-
-\[
-x = \pm 1.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check 2nd derivative</strong></summary>
-
-\[
-f''(x) = \frac{-2x(x^2+3)}{(x^2+1)^3}.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check inflection point</strong></summary>
-
-\[
-x = 0.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Full solution</strong></summary>
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Start with  
 \[
@@ -736,6 +1083,7 @@ Derivative sign:
 - \(x > 1\): \(1 - x^2 < 0\) → decreasing  
 
 Thus:
+
 - **Local min** at \(x=-1\)  
 - **Local max** at \(x=1\)
 
@@ -744,96 +1092,33 @@ Thus:
 **2. Second derivative (with factoring)**  
 
 \[
-f''(x) = \frac{-2x(x^2+3)}{(x^2+1)^3}.
+f''(x) = \frac{2x(x^2-3)}{(x^2+1)^3}.
 \]
 
-Set numerator to zero:
+Set the top to zero:
 
 \[
--2x(x^2+3)=0.
+2x(x^2-3)=0 \quad\Rightarrow\quad x = 0,\; x = \pm\sqrt{3} \approx \pm 1.73.
 \]
-
-Since \(x^2+3 > 0\),  
-\[
-x = 0
-\]
-is the only inflection point.
 
 Concavity:
 
-- \(x < 0\): \(f''(x) > 0\) → concave up  
-- \(x > 0\): \(f''(x) < 0\) → concave down  
+- \(x < -\sqrt{3}\): \(f''(x) < 0\) → concave down  
+- \(-\sqrt{3} < x < 0\): \(f''(x) > 0\) → concave up  
+- \(0 < x < \sqrt{3}\): \(f''(x) < 0\) → concave down  
+- \(x > \sqrt{3}\): \(f''(x) > 0\) → concave up  
 
----
+It changes at all three, so there are three **inflection points**. As \(x\to\pm\infty\) the curve levels off at \(y=0\).
 
-```{r, echo=FALSE, message=FALSE, warning=FALSE}
-library(ggplot2)
-library(dplyr)
-
-# ------------------------
-# Adjustable axis limits
-# ------------------------
-xlim <- c(-3, 3)     # or NULL
-ylim <- c(-1,1)       # or NULL
-# ------------------------
-
-f <- function(x) x/(x^2+1)
-
-# Critical points
-critL <- -1
-critR <-  1
-
-# Inflection point
-infl <- 0
-
-# Build data
-x_vals <- seq(-3, 3, length.out = 2000)
-df <- data.frame(x = x_vals, y = f(x_vals))
-
-# Concavity shading: up → down
-shade <- data.frame(
-  xmin = c(min(x_vals), infl),
-  xmax = c(infl, max(x_vals)),
-  concavity = c("up","down")
-)
-shade$fill <- ifelse(shade$concavity=="up","lightblue","moccasin")
-
-p <- ggplot(df, aes(x, y)) +
-  
-  geom_rect(
-    data = shade,
-    inherit.aes = FALSE,
-    aes(xmin = xmin, xmax = xmax,
-        ymin = -Inf, ymax = Inf,
-        fill = fill),
-    alpha = 0.25
-  ) +
-  scale_fill_identity() +
-  
-  geom_line(color = "steelblue", linewidth = 1.2) +
-  
-  geom_point(aes(x = critL, y = f(critL)), color = "firebrick", size = 3) +
-  geom_point(aes(x = critR, y = f(critR)), color = "firebrick", size = 3) +
-  annotate("text", x = critL, y = f(critL), label = "local min", vjust = -1) +
-  annotate("text", x = critR, y = f(critR), label = "local max", vjust = -1) +
-  
-  geom_point(aes(x = infl, y = f(infl)), color = "darkgreen", size = 3) +
-  annotate("text", x = infl, y = f(infl), label = "inflection", vjust = 1.5) +
-  
-  labs(
-    title = "Challenge:  f(x)=x/(x^2+1)",
-    subtitle = "Shaded regions show concavity (blue = up, gold = down)",
-    x = "x",
-    y = "f(x)"
-  ) +
-  theme_minimal(base_size = 14)
-
-if (!is.null(xlim) | !is.null(ylim)) {
-  p <- p + coord_cartesian(xlim = xlim, ylim = ylim)
-}
-
-p
+```{r t3-problem3, fig.cap="The function with its extremes and inflection points.", fig.alt="Curve that dips to a minimum at negative 1, rises through the origin to a maximum at 1, then falls back toward zero. Three inflection points are marked near negative 1.73, 0 and 1.73.", echo=FALSE}
+f <- function(x) x/(x^2 + 1); curve(f, -6, 6, n = 400, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)", ylim = c(-0.6, 0.6)); abline(h = 0, lty = 2, col = "gray40")
+points(c(-1, 1), c(-0.5, 0.5), pch = 19, cex = 1.5, col = "#9a2820"); z <- c(-1, 0, 1)*sqrt(3); points(z, f(z), pch = 17, cex = 1.5, col = "#1a5e3a"); legend("topleft", c("Max or min", "Inflection points"), pch = c(19, 17), col = c("#9a2820", "#1a5e3a"), bty = "n")
 ```
+
+</details>
+
+</details>
+
 </details>
 
 ### **Problem 4 — Exponential Product With Clean Factors** {-}
@@ -846,48 +1131,18 @@ f(x) = x^2 e^{-x}.
 Use derivatives and sign charts to analyze its behavior.
 
 
-<details>
-<summary><strong>Check 1st derivative</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-\[
-f'(x) = e^{-x}x(2 - x).
-\]
+\(e^{-x}\) is never zero, so factor it out and forget about it.
 
-</details>
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
+Local min at \((0, 0)\), local max at \(x = 2\), inflection points at \(x = 2 \pm \sqrt{2}\)
 
-<details>
-<summary><strong>Check critical points</strong></summary>
-
-\[
-x = 0,\quad x = 2.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check 2nd derivative</strong></summary>
-
-\[
-f''(x) = e^{-x}(x^2 - 4x + 2).
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check inflection points</strong></summary>
-
-\[
-x = 2 \pm \sqrt{2}.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Full solution</strong></summary>
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Start with  
 \[
@@ -922,6 +1177,7 @@ Sign of \(f'(x)\):
 - For \(x>2\): positive × negative → negative → decreasing  
 
 Thus:
+
 - **Local minimum** at \(x=0\)  
 - **Local maximum** at \(x=2\)
 
@@ -1030,6 +1286,11 @@ if (!is.null(xlim) | !is.null(ylim)) {
 
 p
 ```
+
+</details>
+
+</details>
+
 </details>
 
 ### **Problem 5 — Logarithm With Symmetry** {-}
@@ -1042,48 +1303,18 @@ f(x) = \ln(x^2 + 1).
 Use derivatives and sign charts to analyze its behavior.
 
 
-<details>
-<summary><strong>Check 1st derivative</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-\[
-f'(x)=\frac{2x}{x^2+1}.
-\]
+Chain Rule. The bottom is always positive.
 
-</details>
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
+Local min at \((0, 0)\), inflection points at \(x = \pm 1\)
 
-<details>
-<summary><strong>Check critical points</strong></summary>
-
-\[
-f'(x)=0 \quad\Rightarrow\quad x=0.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check 2nd derivative</strong></summary>
-
-\[
-f''(x)=\frac{2(1 - x^2)}{(x^2+1)^2}.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check inflection points</strong></summary>
-
-\[
-x = \pm 1.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Full solution</strong></summary>
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Start with  
 \[
@@ -1105,10 +1336,12 @@ Critical point from
 \]
 
 Sign of \(f'(x)\):
+
 - For \(x<0\): numerator negative → decreasing  
 - For \(x>0\): numerator positive → increasing  
 
 Thus the function is:
+
 - **Decreasing** on \((-\infty,0)\)  
 - **Increasing** on \((0,\infty)\)
 
@@ -1136,6 +1369,7 @@ Solve
 \]
 
 Concavity:
+
 - For \(|x|<1\): \(1-x^2>0\) → concave up  
 - For \(|x|>1\): \(1-x^2<0\) → concave down  
 
@@ -1210,6 +1444,11 @@ if (!is.null(xlim) | !is.null(ylim)) {
 
 p
 ```
+
+</details>
+
+</details>
+
 </details>
 
 ### **Problem 6 — Rational Function With a Vertical Asymptote** {-}
@@ -1222,46 +1461,18 @@ f(x) = \frac{x^2 - 1}{x - 2}.
 Use derivatives, sign charts, and asymptotes to analyze its behavior.
 
 
-<details>
-<summary><strong>Check 1st derivative</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-\[
-f'(x)=\frac{x^2 - 4x + 1}{(x-2)^2}.
-\]
+You'll need the quadratic formula. And don't forget \(x = 2\).
 
-</details>
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
+Local max at \(x = 2 - \sqrt{3} \approx 0.27\), local min at \(x = 2 + \sqrt{3} \approx 3.73\), vertical asymptote at \(x = 2\), no inflection points
 
-<details>
-<summary><strong>Check critical points</strong></summary>
-
-\[
-x = 2 \pm \sqrt{3}.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check 2nd derivative</strong></summary>
-
-\[
-f''(x)=\frac{6}{(x-2)^3}.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check inflection points</strong></summary>
-
-None — concavity switches *only* across the asymptote.
-
-</details>
-
-
-<details>
-<summary><strong>Full solution</strong></summary>
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 We analyze  
 \[
@@ -1305,7 +1516,7 @@ Sign analysis:
 - For \(x<2\): denominator \(<0\) → \(f''(x)<0\) → **concave down**
 - For \(x>2\): denominator \(>0\) → \(f''(x)>0\) → **concave up**
 
-No inflection points occur *within* a domain interval — concavity only changes *across* the asymptote.
+No inflection points occur *within* a domain interval, concavity only changes *across* the asymptote.
 
  **4. Behavior near the vertical asymptote**
 
@@ -1422,6 +1633,11 @@ if (!is.null(xlim) | !is.null(ylim)) {
 
 p
 ```
+
+</details>
+
+</details>
+
 </details>
 
 
@@ -1436,51 +1652,18 @@ f(x) = \frac{1}{x(x-2)}.
 Use derivatives, sign charts, and asymptotes to analyze its behavior.
 
 
-<details>
-<summary><strong>Check 1st derivative</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-\[
-f'(x)= -\frac{2(x-1)}{x^2(x-2)^2}.
-\]
+Two asymptotes make three pieces. Test a number just on each side of 0 and of 2.
 
-</details>
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
+Local max at \((1, -1)\), vertical asymptotes at \(x = 0\) and \(x = 2\), horizontal asymptote at \(y = 0\), no inflection points
 
-<details>
-<summary><strong>Check critical points</strong></summary>
-
-\[
-x = 1.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check 2nd derivative</strong></summary>
-
-\[
-f''(x)=\frac{2(3x^2 - 6x + 4)}{x^3 (x-2)^3}.
-\]
-
-</details>
-
-
-<details>
-<summary><strong>Check inflection points</strong></summary>
-
-Solve  
-\[
-3x^2 - 6x + 4 = 0
-\]
-
-No REAL roots
-
-</details>
-
-
-<details>
-<summary><strong>Full solution</strong></summary>
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 We analyze  
 \[
@@ -1544,13 +1727,13 @@ denominator \(0^+\cdot(-2)=0^-\), so
 At \(x=2\):
 
 As \(x\to 2^-:\)  
-\((2^-)(0^-)=0^{+}\), so  
+denominator \((2)(0^-)=0^{-}\), so  
 \[
-\lim_{x\to 2^-} f(x)=+\infty.
+\lim_{x\to 2^-} f(x)=-\infty.
 \]
 
 As \(x\to 2^+:\)  
-\((2^+)(0^+)=0^{+}\), so  
+denominator \((2)(0^+)=0^{+}\), so  
 \[
 \lim_{x\to 2^+} f(x)=+\infty.
 \]
@@ -1659,6 +1842,9 @@ p
 
 ```
 
+</details>
+
+</details>
 
 </details>
 
@@ -1673,70 +1859,18 @@ Use derivatives and asymptotes to analyze its behavior.
 
 ---
 
-<details>
-<summary><strong>Check 1st derivative</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-\[
-f'(x)=\frac{120e^{-0.5x}}{(1+3e^{-0.5x})^2}.
-\]
+Write it as \(80(1 + 3e^{-0.5x})^{-1}\). Have you seen this shape before?
 
-</details>
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
 
-<details>
-<summary><strong>Check critical points</strong></summary>
+Always increasing, from 0 up to 80. Inflection point at \(x = 2\ln 3 \approx 2.2\), where \(f = 40\).
 
-The derivative is always positive.  
-\[
-\text{No critical points (always increasing).}
-\]
-
-</details>
-
-<details>
-<summary><strong>Check 2nd derivative</strong></summary>
-
-\[
-f''(x)=\frac{60e^{-0.5x}(3e^{-0.5x}-1)}{(1+3e^{-0.5x})^3}.
-\]
-
-</details>
-
-<details>
-<summary><strong>Check inflection point</strong></summary>
-
-Solve  
-\[
-3e^{-0.5x}-1=0.
-\]
-
-\[
-e^{-0.5x}=\tfrac13.
-\]
-
-\[
-x = 2\ln(3).
-\]
-
-</details>
-
-<details>
-<summary><strong>Check horizontal asymptotes</strong></summary>
-
-\[
-\lim_{x\to-\infty} f(x)=0,
-\qquad
-\lim_{x\to+\infty} f(x)=80.
-\]
-
-Horizontal asymptotes:
-\[
-y=0, \qquad y=80.
-\]
-
-</details>
-
-<details>
-<summary><strong>Full solution</strong></summary>
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 We analyze  
 \[
@@ -1864,8 +1998,9 @@ p <- ggplot(df, aes(x, y)) +
 p + coord_cartesian(xlim=xlim, ylim=ylim)
 ```
 
+</details>
 
-
+</details>
 
 </details>
 
@@ -1878,259 +2013,58 @@ f(x) = \frac{x^2 - 1}{x^2 + 1}.
 
 Analyze the first derivative, second derivative, critical points, and inflection points.
 
-<details>
-<summary><strong>Check 1st derivative</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
+Quotient Rule. Is the bottom ever zero?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Local min at \((0, -1)\), inflection points at \(x = \pm\frac{1}{\sqrt{3}} \approx \pm 0.58\), horizontal asymptote at \(y = 1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1. Domain:** \(x^2 + 1\) is never zero, so there are no breaks and no vertical asymptotes.
+
+**2. First derivative:** Quotient Rule:
 \[
-f'(x) = \frac{4x}{(x^2+1)^2}.
+f'(x)=\frac{(2x)(x^2+1) - (x^2-1)(2x)}{(x^2+1)^2} = \frac{4x}{(x^2+1)^2}
 \]
+The bottom is always positive, so the sign comes from \(4x\).
 
-</details>
+- \(x<0\): decreasing
+- \(x>0\): increasing
 
+That makes \(x=0\) a **local minimum**, with \(f(0) = -1\).
 
-
-<details>
-<summary><strong>Check critical points</strong></summary>
-
-Critical points solve \(f'(x)=0\):
-
+**3. Second derivative:**
 \[
-4x = 0 \quad\Rightarrow\quad x = 0.
+f''(x)=\frac{4(x^2+1)^2 - 4x \cdot 2(x^2+1)(2x)}{(x^2+1)^4} = \frac{4(1 - 3x^2)}{(x^2+1)^3}
 \]
+It's zero when \(x = \pm\frac{1}{\sqrt{3}} \approx \pm 0.58\).
 
-</details>
+- Between them, \(1 - 3x^2\) is positive: **concave up**
+- Outside them, it's negative: **concave down**
 
+The concavity changes at both, so they're both **inflection points**, at a height of \(-\frac{1}{2}\).
 
-
-<details>
-<summary><strong>Check 2nd derivative</strong></summary>
-
+**4. Long run:**
 \[
-f''(x) = 4\frac{1 - 3x^2}{(x^2+1)^3}.
+\lim_{x\to\pm\infty}\frac{x^2-1}{x^2+1} = 1
 \]
+The horizontal asymptote is \(y = 1\), and the curve comes up to it from below on both sides.
 
-</details>
-
-
-
-<details>
-<summary><strong>Check inflection points</strong></summary>
-
-Solve \(1 - 3x^2 = 0\):
-
-\[
-x = \pm \frac{1}{\sqrt{3}}.
-\]
-
-</details>
-
-
-
-<details>
-<summary><strong>Full solution</strong></summary>
-
-We analyze  
-\[
-f(x)=\frac{x^2 - 1}{x - 2}.
-\]
-
-**1. Domain and asymptote**
-
-\[
-x - 2 = 0 \quad\Rightarrow\quad x = 2.
-\]
-
-Thus the domain is  
-\[
-(-\infty,2)\cup(2,\infty),
-\]
-with a **vertical asymptote at \(x=2\)**.
-
- **2. First derivative (with factoring)**
-
-Using the quotient rule:
-
-\[
-f'(x)=\frac{(2x)(x-2) - (x^2 - 1)(1)}{(x-2)^2}.
-\]
-
-Expand the numerator:
-
-\[
-2x(x-2)=2x^2 - 4x,
-\]
-
-Subtract the second term:
-
-\[
-2x^2 - 4x - (x^2 - 1)
-= x^2 - 4x + 1.
-\]
-
-So the derivative is  
-\[
-f'(x)=\frac{x^2 - 4x + 1}{(x-2)^2}.
-\]
-
- **How the critical points were found**
-
-Critical points occur when the derivative equals zero **and is defined**.
-
-The denominator \((x-2)^2\) is never zero except at \(x=2\), where the function is undefined.  
-So we only solve the numerator:
-
-\[
-x^2 - 4x + 1 = 0.
-\]
-
-Apply the quadratic formula:
-
-\[
-x=\frac{4 \pm \sqrt{(-4)^2 - 4(1)(1)}}{2}
-  =\frac{4 \pm \sqrt{16 - 4}}{2}
-  =\frac{4 \pm \sqrt{12}}{2}
-  =\frac{4 \pm 2\sqrt{3}}{2}
-  =2 \pm \sqrt{3}.
-\]
-
-Thus the critical points are:
-
-\[
-x=2-\sqrt{3},\qquad x=2+\sqrt{3}.
-\]
-
-Because the derivative does not exist at \(x=2\), that point is **not** a critical point.
-
- **3. Second derivative**
-
-We start with  
-\[
-f'(x)=\frac{x^2 - 4x + 1}{(x-2)^2}.
-\]
-
-Using the quotient rule again:
-
-\[
-f''(x)=\frac{6}{(x-2)^3}.
-\]
-
-(Steps omitted here since they were checked previously.)
-
-Sign of \(f''(x)\):
-
-- For \(x<2\): denominator negative → **concave down**  
-- For \(x>2\): denominator positive → **concave up**
-
-Concavity switches across the vertical asymptote, not within the domain, so there are **no inflection points**.
-
-
-**4. Limits at the vertical asymptote**
-
-**Left-hand limit:**
-\[
-\lim_{x\to 2^-} f(x)
-=\frac{x^2 - 1}{x - 2}
-=\frac{3}{0^-}
-=-\infty.
-\]
-
-**Right-hand limit:**
-\[
-\lim_{x\to 2^+} f(x)
-=\frac{3}{0^+}
-=+\infty.
-\]
-
-Thus:
-
-- \(f(x)\to -\infty\) from the **left** of the asymptote  
-- \(f(x)\to +\infty\) from the **right** of the asymptote  
-
-
-**5. Summary**
-
-- Vertical asymptote at \(x=2\)  
-- Critical points at \(x = 2\pm\sqrt{3}\)  
-- Concave down on \((-\infty,2)\), concave up on \((2,\infty)\)  
-- Behavior flips dramatically across the asymptote
-
-
-```{r, echo=FALSE, message=FALSE, warning=FALSE}
-library(ggplot2)
-library(dplyr)
-
-# ------------------------
-# Adjustable axis limits
-# ------------------------
-xlim <- c(-2, 4.5)   # or NULL
-ylim <- c(-0.5, 5) # or NULL
-# ------------------------
-
-# Challenge 4 function
-f <- function(x) exp(x) / (x^2 + 1)
-
-# Inflection points
-infl1 <- 2 - sqrt(3)    # ≈ 0.268
-infl2 <- 1              # flat point + inflection
-infl3 <- 2 + sqrt(3)    # ≈ 3.732
-
-# Build data for the curve
-x_vals <- seq(-2, 5, length.out = 2000)
-df <- data.frame(
-  x = x_vals,
-  y = f(x_vals)
-)
-
-# Concavity shading: down → up → down → up
-shade <- data.frame(
-  xmin = c(-2,    infl1, infl2, infl3),
-  xmax = c(infl1, infl2, infl3, 5),
-  concavity = c("down", "up", "down", "up")
-)
-
-shade$fill <- ifelse(shade$concavity == "up", "lightblue", "moccasin")
-
-p <- ggplot(df, aes(x, y)) +
-  
-  geom_rect(
-    data = shade,
-    inherit.aes = FALSE,
-    aes(xmin = xmin, xmax = xmax,
-        ymin = -Inf, ymax = Inf,
-        fill = fill),
-    alpha = 0.25
-  ) +
-  scale_fill_identity() +
-  
-  geom_line(color = "steelblue", linewidth = 1.2) +
-  
-  geom_point(aes(x = infl1, y = f(infl1)), color = "darkgreen", size = 3) +
-  geom_point(aes(x = infl2, y = f(infl2)), color = "darkgreen", size = 3) +
-  geom_point(aes(x = infl3, y = f(infl3)), color = "darkgreen", size = 3) +
-  
-  annotate("text", x = infl1, y = f(infl1), label = "inflection", vjust = 1.5) +
-  annotate("text", x = infl2, y = f(infl2), label = "inflection", vjust = 1.5) +
-  annotate("text", x = infl3, y = f(infl3), label = "inflection", vjust = 1.5) +
-  
-  geom_point(aes(x = 1, y = f(1)), color = "firebrick", size = 3) +
-  annotate("text", x = 1, y = f(1), label = "flat point", vjust = -1) +
-  
-  labs(
-    title = "f(x) = e^x / (x^2 + 1)",
-    subtitle = "Concavity shading (blue = up, gold = down)",
-    x = "x",
-    y = "f(x)"
-  ) +
-  
-  theme_minimal(base_size = 14)
-
-# Apply adjustable limits if provided
-if (!is.null(xlim) | !is.null(ylim)) {
-  p <- p + coord_cartesian(xlim = xlim, ylim = ylim)
-}
-
-p
+```{r t3-challenge1, fig.cap="The function with its minimum, inflection points and asymptote.", fig.alt="A valley-shaped curve with a marked minimum at 0, negative 1 and marked inflection points near plus and minus 0.58. Both sides level off just below a dashed line at y equals 1.", echo=FALSE}
+f <- function(x) (x^2 - 1)/(x^2 + 1); curve(f, -6, 6, n = 400, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)", ylim = c(-1.2, 1.3)); abline(h = 1, lty = 2, col = "gray40")
+points(0, -1, pch = 19, cex = 1.5, col = "#9a2820"); z <- c(-1, 1)/sqrt(3); points(z, f(z), pch = 17, cex = 1.5, col = "#1a5e3a"); legend("bottomright", c("Minimum", "Inflection points"), pch = c(19, 17), col = c("#9a2820", "#1a5e3a"), bty = "n")
 ```
+
+</details>
+
+</details>
+
 </details>
 
 
@@ -2140,9 +2074,9 @@ p
 
 This practice set mirrors the structure of your problems on the test:
 
-1. **Section A** — Extrema from a factored first derivative  
-2. **Section B** — Sign charts + sketching using \(f'\) and \(f''\)  
-3. **Section C** — Asymptotes, extrema, concavity and sketching
+1. **Section A**: Extrema from a factored first derivative  
+2. **Section B**: Sign charts + sketching using \(f'\) and \(f''\)  
+3. **Section C**: Asymptotes, extrema, concavity and sketching
 
 Work through each table as if each row were its own problem.
 
@@ -2164,8 +2098,18 @@ Use the provided factored derivative to:
 
 ---
 
-<details>
-<summary><strong>Solution Key Section A (click to expand)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The factoring has been done for you. Go straight to the sign chart, and watch the minus sign on \(f_2'\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f_1\): max at \(-4\), min at 1. \(f_2\): max at \(-2\), min at 1, max at 5. \(f_3\): max at \(-3\), min at 2.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 <br>
 
@@ -2197,6 +2141,7 @@ x=-4,\qquad x=1
 | \(x>1\) | \((+)(+)=+\) | Increasing |
 
 **Classification:**  
+
 - At \(x=-4\): **increasing → decreasing** → **local max**  
 - At \(x=1\): **decreasing → increasing** → **local min**
 
@@ -2258,6 +2203,10 @@ Classification:
 
 </details>
 
+</details>
+
+</details>
+
 #### **Section B — Sign Charts & Sketching from \(f'\) and \(f''\)**{-}
 
 For each function, use the given derivatives to:
@@ -2269,20 +2218,30 @@ For each function, use the given derivatives to:
 
 | Function | First Derivative \(f'(x)\) | Second Derivative \(f''(x)\) |
 |----------|-----------------------------|-------------------------------|
-| \(g_1(x)\) | \(g_1'(x)= (x-2)(x+1)\) | \(g_1''(x)=2x-3\) |
+| \(g_1(x)\) | \(g_1'(x)= (x-2)(x+1)\) | \(g_1''(x)=2x-1\) |
 | \(g_2(x)\) | \(g_2'(x)= x(x+5)\) | \(g_2''(x)=2x+5\) |
-| \(g_3(x)\) | \(g_3'(x)= (x-4)(x-1)(x+2)\) | \(g_3''(x)=3x^2-6\) |
+| \(g_3(x)\) | \(g_3'(x)= (x-4)(x-1)(x+2)\) | \(g_3''(x)=3x^2-6x-6\) |
 
 ---
 
-<details>
-<summary><strong>Solution Key Section B (click to expand)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Do both sign charts, one above the other, using the same \(x\)-axis.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(g_1\): max at \(-1\), min at 2, inflection at \(\frac{1}{2}\). \(g_2\): max at \(-5\), min at 0, inflection at \(-\frac{5}{2}\). \(g_3\): min at \(-2\), max at 1, min at 4, inflections at \(1 \pm \sqrt{3}\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 <br>
 
 **✔ Function \(g_1(x)\)**  
 \[
-g_1'(x)= (x-2)(x+1),\qquad g_1''(x)=2x-3
+g_1'(x)= (x-2)(x+1),\qquad g_1''(x)=2x-1
 \]
 
 **Critical points:**  
@@ -2302,19 +2261,19 @@ First derivative sign chart:
 Second derivative:
 
 \[
-g_1''(x)=0 \Rightarrow x=\frac{3}{2}=1.5
+g_1''(x)=0 \Rightarrow x=\frac{1}{2}
 \]
 
 Concavity:
 
-- \(x<1.5\): \(g_1''<0\) → concave **down**  
-- \(x>1.5\): concave **up**
+- \(x<\frac{1}{2}\): \(g_1''<0\) → concave **down**  
+- \(x>\frac{1}{2}\): concave **up**
 
 Sketch structure:
 
 - Peak at \(-1\)  
 - Valley at \(2\)  
-- Concave down until \(1.5\), concave up afterward  
+- Concave down until \(\frac{1}{2}\), concave up afterward  
 
 ---
 
@@ -2356,7 +2315,7 @@ A classic peak → valley → rising curve.
 
 **✔ Function \(g_3(x)\)**  
 \[
-g_3'(x)= (x-4)(x-1)(x+2),\qquad g_3''(x)=3x^2-6
+g_3'(x)= (x-4)(x-1)(x+2),\qquad g_3''(x)=3x^2-6x-6
 \]
 
 Critical points:  
@@ -2378,20 +2337,34 @@ Sign chart:
 Second derivative:
 
 \[
-g_3''(x)=0 \Rightarrow 3x^2-6=0 \Rightarrow x=\pm \sqrt{2}
+g_3''(x)=0 \Rightarrow x^2-2x-2=0 \Rightarrow x=1\pm \sqrt{3}\approx -0.73,\ 2.73
 \]
 
 Concavity:
 
-- \(x<-\sqrt2\): up  
-- \(-\sqrt2<x<\sqrt2\): down  
-- \(x>\sqrt2\): up  
+- \(x<1-\sqrt3\): up  
+- \(1-\sqrt3<x<1+\sqrt3\): down  
+- \(x>1+\sqrt3\): up  
 
 Sketch:
 
-Two valleys, one peak, with inflection points at \(\pm \sqrt{2}\).
+Two valleys, one peak, with inflection points at \(1\pm\sqrt{3}\).
 
 ---
+
+Here's one possible graph for each.
+
+```{r t3-section-b, fig.cap="One possible graph for each function in Section B.", fig.alt="Three graphs. The first is a cubic with a peak at negative 1 and a valley at 2. The second is a cubic with a peak at negative 5 and a valley at 0. The third is a W shape with valleys at negative 2 and 4 and a peak at 1. Inflection points are marked in green.", echo=FALSE, fig.width=9, fig.height=3.6}
+op <- par(mfrow = c(1, 3), mar = c(4, 3, 2, 1)); cb <- "#1a4b8c"; cr <- "#9a2820"; cg <- "#1a5e3a"
+g <- function(x) x^3/3 - x^2/2 - 2*x; curve(g, -2.6, 3.6, lwd = 3, col = cb, ylab = "", main = "Function 1"); points(c(-1, 2), g(c(-1, 2)), pch = 19, col = cr, cex = 1.6); points(0.5, g(0.5), pch = 17, col = cg, cex = 1.6)
+g <- function(x) x^3/3 + 5*x^2/2; curve(g, -7.8, 2.5, lwd = 3, col = cb, ylab = "", main = "Function 2"); points(c(-5, 0), g(c(-5, 0)), pch = 19, col = cr, cex = 1.6); points(-2.5, g(-2.5), pch = 17, col = cg, cex = 1.6)
+g <- function(x) x^4/4 - x^3 - 3*x^2 + 8*x; curve(g, -3.4, 5.3, lwd = 3, col = cb, ylab = "", main = "Function 3"); points(c(-2, 1, 4), g(c(-2, 1, 4)), pch = 19, col = cr, cex = 1.6); z <- 1 + c(-1, 1)*sqrt(3); points(z, g(z), pch = 17, col = cg, cex = 1.6)
+par(op)
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -2408,7 +2381,7 @@ For each function:
 - Describe end behavior  
 - Sketch the qualitative shape  
 
-**Table C1 — Functions & First Derivatives**
+**Table C1: Functions & First Derivatives**
 
 | Function | First Derivative \(h'(x)\) |
 |:--------:|:---------------------------:|
@@ -2418,7 +2391,7 @@ For each function:
 
 ---
 
-**Table C2 — Second Derivatives & Asymptotes**
+**Table C2: Second Derivatives & Asymptotes**
 
 | Second Derivative \(h''(x)\) | Asymptotes |
 |:----------------------------:|:-----------:|
@@ -2432,8 +2405,18 @@ For each function:
 
 
 
-<details>
-<summary><strong>Solution Key Section C (click to expand)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Start with the asymptotes. Draw them as dashed lines, then do the two sign charts.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h_1\): max at \(x = 2\). \(h_2\): max at \(x = 0\). \(h_3\): min at \(x = 0\). No inflection points in any of them.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 <br>
 
@@ -2456,19 +2439,19 @@ The denominator is zero at \(x=3\):
 
 **2. Horizontal Asymptote**
 
-As \(x\to\pm\infty\), the exponential term dies out:
+As \(x\to\infty\), the exponential term dies out. As \(x\to-\infty\), \(e^{-x}\) blows up:
 
 \[
 \lim_{x\to\infty} h_1(x)=1, \qquad 
 \lim_{x\to -\infty} h_1(x)= -\infty
 \]
 
-Heading to the right of the function we have the asymptote:
+So there's an asymptote on the right only:
 \[
 \text{Horizontal asymptote: } y=1
 \]
 
-However, when we go to the left, towards -\infty, we need to use L'Hopital's
+On the left, \(\frac{2e^{-x}}{x-3}\) is \(\frac{\infty}{-\infty}\), so use L’Hôpital’s Rule: \(\frac{-2e^{-x}}{1} \to -\infty\).
 
 ---
 
@@ -2488,12 +2471,14 @@ Factor the numerator:
 \]
 
 Since  
+
 - \(e^{-x} > 0\)  
 - \((x-3)^2 > 0\)
 
 the sign of \(h_1'(x)\) is determined by \(-(x-2)\).
 
  **Sign analysis**
+
 - For \(x < 2\): \(x-2<0\) ⇒ numerator \(>0\) ⇒ **increasing**
 - For \(x > 2\): \(x-2>0\) ⇒ numerator \(<0\) ⇒ **decreasing**
 
@@ -2548,6 +2533,7 @@ Simplify numerator:
 Since the numerator is always positive, the sign of \(h_1''(x)\) is controlled by the denominator \((x-3)^3\).
 
  **Concavity**
+
 - For \(x<3\): \((x-3)^3 < 0\) ⇒ \(h_1''(x)<0\) ⇒ **concave down**
 - For \(x>3\): \((x-3)^3 > 0\) ⇒ \(h_1''(x)>0\) ⇒ **concave up**
 
@@ -2558,7 +2544,7 @@ Since the numerator is always positive, the sign of \(h_1''(x)\) is controlled b
 - **Vertical asymptote:** \(x=3\)  
 - **Horizontal asymptote:** \(y=1\)  
 - **Increasing:** \((-\infty, 2)\)  
-- **Decreasing:** \((2, \infty)\)  
+- **Decreasing:** \((2, 3)\) and \((3, \infty)\)  
 - **Local max:** at \(x=2\)  
 - **Concave down:** \((-\infty, 3)\)  
 - **Concave up:** \((3, \infty)\)
@@ -2575,7 +2561,7 @@ x=-2,\quad x=2
 
 **Horizontal asymptote:**  
 \[
-\lim_{x\to\pm\infty}2 = 2
+\lim_{x\to\pm\infty}\left(\frac{5}{x^2-4}+2\right) = 0 + 2 = 2
 \]
 
 **First derivative:**
@@ -2699,7 +2685,7 @@ h_3''(x)=\frac{e^x(x^2+1)}{(x+1)^3}
 - **Vertical asymptote:** \(x=-1\)  
 - **Horizontal asymptote (left only):** \(y=-4\)  
 - **Increasing/decreasing:**  
-  - Decreasing on \((-\infty,0)\)  
+  - Decreasing on \((-\infty,-1)\) and \((-1,0)\)  
   - Increasing on \((0,\infty)\)  
 - **Local extremum:**  
   - Local minimum at \(x=0\)  
@@ -2713,12 +2699,27 @@ h_3''(x)=\frac{e^x(x^2+1)}{(x+1)^3}
 
 - Approaches \(y=-4\) as \(x\to -\infty\)  
 - Falls toward \(-\infty\) near the vertical asymptote at \(x=-1\)  
-- Rises from \(-\infty\) after the asymptote  
+- Comes down from \(+\infty\) just after the asymptote  
 - Has a smooth, concave-up minimum at \(x=0\)  
 - Then increases without bound for large \(x\)
 
 
 ---
+
+**The three sketches**
+
+```{r t3-section-c, fig.cap="The three functions in Section C with their asymptotes.", fig.alt="Three graphs with dashed asymptotes. The first has a peak at 2 to the left of a vertical asymptote at 3 and levels off at 1 on the right. The second has a peak at 0 between vertical asymptotes at negative 2 and 2 and levels off at 2 on both sides. The third levels off at negative 4 on the left, has a vertical asymptote at negative 1, a valley at 0, and rises on the right.", echo=FALSE, fig.width=9, fig.height=3.8}
+op <- par(mfrow = c(1, 3), mar = c(4, 3, 2, 1)); cb <- "#1a4b8c"; cr <- "#9a2820"
+pc <- function(f, cuts, xl, yl, m) { plot(NA, xlim = xl, ylim = yl, xlab = "x", ylab = "", main = m); b <- c(xl[1], cuts, xl[2]); for (i in seq_len(length(b) - 1)) { z <- seq(b[i] + 1e-3, b[i + 1] - 1e-3, length.out = 500); lines(z, f(z), lwd = 3, col = cb) }; abline(v = cuts, lty = 2, col = "gray40") }
+h1 <- function(x) 2*exp(-x)/(x - 3) + 1; pc(h1, 3, c(-0.5, 7), c(-1, 3), "h1"); abline(h = 1, lty = 2, col = "gray40"); points(2, h1(2), pch = 19, col = cr, cex = 1.6)
+h2 <- function(x) 5/(x^2 - 4) + 2; pc(h2, c(-2, 2), c(-6, 6), c(-8, 10), "h2"); abline(h = 2, lty = 2, col = "gray40"); points(0, h2(0), pch = 19, col = cr, cex = 1.6)
+h3 <- function(x) exp(x)/(x + 1) - 4; pc(h3, -1, c(-6, 4), c(-9, 6), "h3"); abline(h = -4, lty = 2, col = "gray40"); points(0, h3(0), pch = 19, col = cr, cex = 1.6)
+par(op)
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -3109,8 +3110,18 @@ x^2 - 6x + 7
 
 ---
 
-<details>
-<summary><strong>Answer Key</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Work down the checklist: common factor, then count the terms.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(4x^2(2x-3)\)  2. \((x-4)(x-5)\)  3. \((3x+2)(x+3)\)  4. \((x-5)(x+5)\)  5. \((x+4)(x-1)(x+1)\)  6. \((x-3-\sqrt{2})(x-3+\sqrt{2})\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **1.**
 \[
@@ -3182,6 +3193,10 @@ x^2 - 6x + 7=(x-(3+\sqrt{2}))(x-(3-\sqrt{2}))
 \[
 \boxed{(x-3-\sqrt{2})(x-3+\sqrt{2})}
 \]
+
+</details>
+
+</details>
 
 </details>
 
@@ -3477,10 +3492,20 @@ f(x) = \frac{7x}{x^3 + 2}
 \]
 what does that tell you about the long-term behavior of the function?
 
-<details>
-<summary><strong>Answer Key (Practice Problems)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-**Part A — Find the Asymptotes**
+Vertical: set the bottom to zero. Horizontal: check *both* ends.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(x = -1\), \(y = 0\). 2. \(y = 0\) on the right only. 3. \(x = \pm 1\), \(y = 1\). 4. \(x = -\sqrt[3]{2}\), \(y = 0\). 5 to 7 are in the solution.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Part A: Find the Asymptotes**
 
 **1.** \(\displaystyle f(x)=\frac{5}{x+1}\)  
 
@@ -3527,6 +3552,7 @@ what does that tell you about the long-term behavior of the function?
   \]
 
 **4.** \(\displaystyle f(x)=\frac{7x}{x^3+2}\)  
+
 - Vertical asymptote(s): solve \(x^3+2=0 \Rightarrow x=-\sqrt[3]{2}\).
   \[
   \text{VA: } x=-\sqrt[3]{2}
@@ -3544,7 +3570,7 @@ what does that tell you about the long-term behavior of the function?
 
 ---
 
-**Part B — Conceptual**
+**Part B: Conceptual**
 
 **5.** Horizontal asymptotes can differ at \(+\infty\) and \(-\infty\) because the long-term behavior of a function can depend on direction. Some functions approach one value as \(x\to\infty\) but grow without bound or approach a different value as \(x\to-\infty\) (for example, \(e^{-x}\)).
 
@@ -3552,6 +3578,10 @@ what does that tell you about the long-term behavior of the function?
 \(\frac{0}{0}\) or \(\frac{\infty}{\infty}\) (and a few others in transformed form). If the limit is not indeterminate, differentiating numerator and denominator can change the value and give the wrong result.
 
 **7.** It means that as \(x\) gets very large, \(f(x)\) gets closer and closer to \(4\). In other words, the function’s long-term behavior approaches the constant value \(4\), so \(y=4\) is a horizontal asymptote (to the right).
+
+</details>
+
+</details>
 
 </details>
 
@@ -3745,8 +3775,18 @@ You can see visually why:
 
 ---
 
-<details>
-<summary><strong>Answer Key</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Put the number in first. Do you get \(\frac{0}{0}\) or \(\frac{\infty}{\infty}\)?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(\frac{1}{2}\)  2. \(0\)  3. \(1\)  4. \(0\)  5. You can use it, but factoring is quicker. The limit is 4.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **1.**
 \[
@@ -3811,6 +3851,10 @@ So the limit equals:
 \]
 
 L’Hôpital would work, but algebraic simplification is simpler.
+
+</details>
+
+</details>
 
 </details>
 
@@ -3888,8 +3932,8 @@ Sign chart:
 
 **Conclusion:**
 
-- Local minimum at \( x = -1 \)
-- Local maximum at \( x = 1 \)
+- Local maximum at \( x = -1 \)
+- Local minimum at \( x = 1 \)
 
 ---
 
@@ -3987,12 +4031,12 @@ x <- seq(-2.6, 2.6, length.out = 800)
 y <- f(x)
 
 # Key points
-x_min <- -1
-x_max <-  1
+x_a <- -1
+x_b <-  1
 x_inf <-  0
 
-y_min <- f(x_min)  #  2
-y_max <- f(x_max)  # -2
+y_a <- f(x_a)  #  2
+y_b <- f(x_b)  # -2
 y_inf <- f(x_inf)  #  0
 
 # Plot the function
@@ -4018,16 +4062,16 @@ rect(0, usr[3], usr[2], usr[4],
 lines(x, y, lwd = 2)
 
 # Mark and label critical points and inflection
-points(c(x_min, x_max, x_inf), c(y_min, y_max, y_inf), pch = 19, cex = 1.2)
+points(c(x_a, x_b, x_inf), c(y_a, y_b, y_inf), pch = 19, cex = 1.2)
 
-# Local minimum at (-1, 2)
-text(x_min, y_min,
-     labels = "Local min",
+# Local maximum at (-1, 2)
+text(x_a, y_a,
+     labels = "Local max",
      pos = 3)
 
-# Local maximum at (1, -2)
-text(x_max, y_max,
-     labels = "Local max",
+# Local minimum at (1, -2)
+text(x_b, y_b,
+     labels = "Local min",
      pos = 1)
 
 # Inflection point at (0, 0)
@@ -4036,8 +4080,8 @@ text(x_inf, y_inf,
      pos = 4)
 
 # Add coordinates near each point
-text(x_min, y_min, labels = "(-1, 2)", pos = 1, cex = 0.9)
-text(x_max, y_max, labels = "(1, -2)", pos = 3, cex = 0.9)
+text(x_a, y_a, labels = "(-1, 2)", pos = 1, cex = 0.9)
+text(x_b, y_b, labels = "(1, -2)", pos = 3, cex = 0.9)
 text(x_inf, y_inf, labels = "(0, 0)", pos = 2, cex = 0.9)
 
 # Label concavity regions
@@ -4096,8 +4140,18 @@ f(x) = x^3 - 6x^2 + 9x
 
 ---
 
-<details>
-<summary><strong>Answer Key</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Factor \(f'\) before you make the chart. For 3, think about \(x^3\) at zero.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. Max at 0, mins at \(\pm\sqrt{2}\), inflections at \(\pm\sqrt{\frac{2}{3}}\). 2. Max at 1, min at 3, inflection at 2. 3. Yes: \(x^3\) at \(x = 0\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 1.
 
@@ -4111,6 +4165,7 @@ x = 0, \pm\sqrt{2}
 \]
 
 Sign chart shows:
+
 - Local max at \( x = 0 \)
 - Local mins at \( x = \pm\sqrt{2} \)
 
@@ -4140,6 +4195,7 @@ x = 1, 3
 \]
 
 Sign chart:
+
 - Local max at \( x = 1 \)
 - Local min at \( x = 3 \)
 
@@ -4160,6 +4216,17 @@ x = 2
 - A sign change in \( f'(x) \) means the function switches from increasing to decreasing (or vice versa).
 - An inflection point requires concavity to change.
 - Yes, a critical point can occur without a sign change (e.g., flat inflection point).
+
+```{r t3-review-graphs, fig.cap="Problems 1 and 2 with their key points.", fig.alt="Two graphs. A W-shaped quartic with valleys at plus and minus root 2 and a peak at 0, and a cubic with a peak at 1 and a valley at 3. Inflection points are marked in green.", echo=FALSE, fig.width=9, fig.height=3.8}
+op <- par(mfrow = c(1, 2), mar = c(4, 3, 2, 1)); cb <- "#1a4b8c"; cr <- "#9a2820"; cg <- "#1a5e3a"
+g <- function(x) x^4 - 4*x^2; curve(g, -2.2, 2.2, lwd = 3, col = cb, ylab = "", main = "Problem 1"); z <- c(-1, 0, 1)*sqrt(2); points(z, g(z), pch = 19, col = cr, cex = 1.5); z <- c(-1, 1)*sqrt(2/3); points(z, g(z), pch = 17, col = cg, cex = 1.5)
+g <- function(x) x^3 - 6*x^2 + 9*x; curve(g, -0.3, 4.4, lwd = 3, col = cb, ylab = "", main = "Problem 2"); points(c(1, 3), g(c(1, 3)), pch = 19, col = cr, cex = 1.5); points(2, g(2), pch = 17, col = cg, cex = 1.5)
+par(op)
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -4332,6 +4399,7 @@ x=\pm\sqrt{3+2\sqrt{3}} \approx \pm 2.542.
 - Decreasing on \((2.542,\infty)\)
 
 So there is:
+
 - a **local minimum** at \(x\approx -2.542\)
 - a **local maximum** at \(x\approx 2.542\)
 
@@ -4533,14 +4601,25 @@ You are told:
 **Tasks:**  
 Sketch the asymptotes, and sketch a curve consistent with the limits.
 
-<details>
-<summary><strong>Solution Plot (Annotated)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Draw the two dashed lines first. Then decide what happens on each side of \(x = 2\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+One that works is \(f(x) = 1 - \frac{1}{x-2}\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 One example function that matches the asymptotes and one-sided behavior is:
 \[
 f(x)=1-\frac{1}{x-2}.
 \]
 It has:
+
 - VA at \(x=2\)
 - HA at \(y=1\)
 - \(x\to 2^- \Rightarrow f(x)\to +\infty\), \(x\to 2^+ \Rightarrow f(x)\to -\infty\)
@@ -4569,6 +4648,10 @@ text(-5.8, 1, "y = 1", pos = 3)
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### Practice 2 — Local Max and Local Min (from \(f'(x)\)) {-}
@@ -4582,11 +4665,22 @@ You are told:
 
 
 **Tasks:**  
+
 1. Identify the local max/min from the sign changes in \(f'\).  
 2. Sketch a curve consistent with the information.
 
-<details>
-<summary><strong>Solution Plot (Annotated)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Turn each sign into an arrow. Where do the arrows make a hill?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Local max at \(x = -1\), local min at \(x = 1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 From the sign chart:
 
@@ -4622,6 +4716,9 @@ text(-1, f(-1), " local max ", pos = 4)
 text(1, f(1), " local min ", pos = 4)
 ```
 
+</details>
+
+</details>
 
 </details>
 
@@ -4637,13 +4734,24 @@ You are told:
 
 
 **Tasks:**  
+
 1. Identify where the inflection point must occur.  
 2. Sketch a curve that is concave down for \(x<0\) and concave up for \(x>0\).
 
-<details>
-<summary><strong>Solution Plot (Annotated)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-Concavity changes at \(x=0\), so \x=0\) is an inflection point.
+Where does \(f''\) change sign?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+At \(x = 0\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Concavity changes at \(x=0\), so \(x=0\) is an inflection point.
 
 A simple example is:
 \[
@@ -4674,6 +4782,10 @@ text( 2, usr[4] - 0.5, "concave up",   cex = 0.9)
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### Practice 4 — Two Vertical Asymptotes + Horizontal Asymptote + Inflection {-}
@@ -4690,12 +4802,22 @@ You are told:
 - \( f''(x) >0  \) for \(x>1\)
 
 **Tasks:**  
+
 1. Sketch the asymptotes.  
 3. Sketch branches consistent with the asymptotes and include an inflection at \(x=0\).
 
-<details>
-<summary><strong>Solution Plot (Annotated)</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
+There are three pieces. For the middle one, start at the bottom on the left and finish at the top on the right.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+One that works is \(f(x) = 2 + \frac{x^3}{(x^2-1)^2}\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 ```{r rational-practice4-annotated, fig.cap="Annotated graph of a rational function with asymptotes and curvature change.", fig.alt="Graph of the function f(x) equals 2 plus x cubed divided by the quantity x squared minus 1 squared. The graph has three branches separated by vertical asymptotes at x equals negative 1 and x equals 1, shown as dashed lines. A horizontal asymptote at y equals 2 is also shown. A point at 0 comma 2 is marked on the middle branch. A dashed vertical line at x equals 0 indicates a change in curvature, showing an inflection point on the central branch. The figure illustrates asymptotic behavior together with a curvature change in the interior of the domain.", echo=FALSE, message=FALSE, warning=FALSE}
 
@@ -4730,5 +4852,14 @@ text(0, f(0), " (0, 2)", pos = 4)
 abline(v = 0, lty = 3)
 text(0, -9.2, "curvature change at x = 0", pos = 3, cex = 0.9)
 ```
+
+That function is
+\[
+f(x) = 2 + \frac{x^3}{(x^2-1)^2}
+\]
+
+</details>
+
+</details>
 
 </details>

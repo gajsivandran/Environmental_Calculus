@@ -2,7 +2,7 @@
 
 ## **What Is Optimization?**
 
-Optimization is the process of finding the **best possible outcome** in a system with limits or tradeoffs. In environmental science, we often want to maximize something beneficial or minimize something harmful, all while respecting ecological, physical, or budget constraints.
+Optimization means finding the **best possible outcome** when there are limits. You might want the most of something good or the least of something bad.
 
 ### **Key Ideas**
 
@@ -37,7 +37,7 @@ Optimization helps us answer questions like:
 - How do we use limited resources most efficiently?  
 - Where is the “sweet spot” that balances productivity, cost, and sustainability?
 
-In short, optimization allows us to make informed, mathematically justified decisions in complex environmental systems.
+You get a number you can defend, and you can show how you got it.
 
 
 ## Optimization Around Us (under us)
@@ -50,13 +50,91 @@ What might these plants be optimizing?
 
 ![root profile of plants](images/roots.jpg){fig.alt="Illustration showing the underground root systems of various prairie plants. The roots extend to different depths, some reaching several feet underground, demonstrating how different species optimize their access to water and nutrients by occupying different soil layers."}
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look at how different the shapes are. What does a plant need that's underground?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Water and nutrients, for the least effort
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+A root costs the plant energy to grow, so it has to pay for itself.
+
+- **Deep roots** reach water in a drought.
+- **Shallow, spread-out roots** catch the rain quickly, before it soaks away or evaporates.
+- **Different depths side by side** mean the neighbors aren't all fighting over the same water.
+
+They have the same goal but different solutions, because their constraints are different.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### Structures {-}
 
 What do you notice about these structures?
 ![historical housing structures](images/structures.png){fig.alt="Photographs or illustrations of historical housing structures from different cultures, showing various architectural shapes and designs that evolved to optimize for different environmental conditions such as wind resistance, heat retention, or material efficiency."}
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's the weather like where each one was built?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+They're all built from local materials to suit the local climate
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Look for round shapes, thick walls, steep roofs and small openings.
+
+- **Round shapes** hold the most space for the least wall. Less wall means less material and less heat lost.
+- **Thick walls** stay cool in the day and warm at night.
+- **Steep roofs** shed rain and snow.
+
+</details>
+
+</details>
+
+</details>
+
+
 ### What is the Optimal shape {-}
 Before we can answer this - we need to ask the question what are we optimizing for?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Best for what?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It depends on what you want to maximize or minimize
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+If you want the most volume for the least material, it's a sphere. If you want to stack things with no gaps, it's a box. If you want to lose heat quickly, like an elephant's ear, you want something thin and flat with a lot of surface.
+
+You can't call anything "optimal" until you've said what you're optimizing.
+
+</details>
+
+</details>
+
+</details>
+
 
 
 
@@ -65,7 +143,7 @@ Before we can answer this - we need to ask the question what are we optimizing f
 
 ::: promptbox
 
-**Qualitative Case Study — Finding the Optimal Amount of Sleep**
+**Qualitative Case Study: Finding the Optimal Amount of Sleep**
 
 Everyone knows that sleep matters.  
 But the relationship between **hours of sleep** and **how well you function the next day** is not linear.
@@ -128,9 +206,40 @@ Write a single sentence that captures the idea behind optimization using the sle
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Put zero hours at one end and 14 at the other. How useful are you at each end?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Hours of sleep is the decision variable. How well you function is the objective, and you want to maximize it. It's a hill.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. **0 to 3 hours:** useless. **6 to 9 hours:** good. **11 to 14 hours:** groggy, and half the day is gone.
+2. The **decision variable** is hours of sleep. The **objective** is how well you function the next day. You want to **maximize** it.
+3. See the sketch.
+4. For me it's somewhere around 8. After that you lose time you needed for other things, and you can feel worse, not better.
+5. "There's a best amount, and both more and less than that are worse."
+
+```{r opt-sleep-hill, fig.cap="A sketch of functioning against hours of sleep.", fig.alt="A hill-shaped curve with no numbers on the vertical axis. It is low at 0 hours, highest near 8 hours, and falls again toward 14 hours.", echo=FALSE}
+curve(exp(-(x - 8)^2/14), 0, 14, lwd = 3, col = "#1a4b8c", xlab = "Hours of sleep", ylab = "How well you function", yaxt = "n", ylim = c(0, 1.15))
+points(8, 1, pch = 19, cex = 1.5, col = "#9a2820"); text(8, 1, "Sweet spot", pos = 3, col = "#9a2820")
+```
+
+</details>
+
+</details>
+
+</details>
+
+
 ::: promptbox
 
-**Qualitative Case Study — Allocating Study Time Between Two Classes to Optimize GPA**
+**Qualitative Case Study: Allocating Study Time Between Two Classes to Optimize GPA**
 
 Imagine you are taking two classes this quarter.  
 You start with different grades in each class, and you have limited study time.  
@@ -240,9 +349,44 @@ Using only reasoning (no calculations):
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Which class gives you more for the next hour of study?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+There's one decision variable, \(x\). Keep giving hours to Class B until the next hour would help Class A just as much.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+Say you start with 90% in Class A and 70% in Class B.
+
+**2. What you control:** the hours for Class B, \(x\). There's only **one** decision variable, because Class A gets whatever is left, \(10 - x\). The outcome is your GPA.
+
+**3. Tradeoffs:** all your time on A, and B gets worse. All your time on B, and A starts to slip. At either extreme you're wasting hours where they don't help much.
+
+**4. Shapes:** both rise and then flatten out. A is already near the top, so it's nearly flat. B starts lower and climbs steeply at first.
+
+**5. Putting it together:** A's grade is a function of \(10 - x\), and B's grade is a function of \(x\). Your GPA is the average of the two:
+\[
+\text{GPA}(x) = \frac{A(10 - x) + B(x)}{2}
+\]
+
+**6. The optimum:** more time on B, because there's more room to grow. Not *all* of it, though. In one sentence: "Stop when one more hour on B is worth the same as one more hour on A." That's the same as saying the derivative of the GPA is zero.
+
+</details>
+
+</details>
+
+</details>
+
+
 ::: promptbox
 
-**Qualitative Case Study — Optimizing Your Thanksgiving Plate**
+**Qualitative Case Study: Optimizing Your Thanksgiving Plate**
 
 Thanksgiving comes with a beautiful problem:  
 **there is more good food than you can (or should) eat.**  
@@ -344,13 +488,45 @@ Now describe your **optimal combination** in words:
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's running out: the food, or you?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Maximize enjoyment, with stomach space as the constraint. The portions are the decision variables.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.** Mine would have a lot of mashed potato on it. Yours is up to you.
+
+**2. Objective:** get the most enjoyment out of dinner without feeling sick afterwards.
+
+**3. Decision variables:** how much of each dish goes on the plate. There's one for each dish, so this is a harder problem than the last two.
+
+**4. Tradeoffs:** too little and you're still hungry. Too much and you're on the couch, regretting it. Only one dish and it gets boring.
+
+**5. The curve:** it goes up quickly, flattens out, peaks, then falls. It's the same hill as the sleep one.
+
+**6. The optimal plate:** start with what gives you the most enjoyment per bite. Go easy on what fills you up, like rolls and stuffing. Take a little of a lot of things, because the first bite of each one is the best. And save some room for pie.
+
+</details>
+
+</details>
+
+</details>
+
+
 
 
 ## Optimization Case Studies
 
 ::: promptbox
 
-**Case Study 1 — Optimal Nutrient Input for Algal Growth (Unconstrained)**
+**Case Study 1: Optimal Nutrient Input for Algal Growth (Unconstrained)**
 
 In a controlled lake experiment, researchers add a nutrient solution (nitrogen + phosphorus mix) at rate \(x\) grams per day.  
 For small additions, algae grow rapidly.  
@@ -408,6 +584,7 @@ G''(x) = \quad\_\_\_\_\_\_\_\_\_\_
 \]
 
 Is the critical point a:
+
 - local maximum?  
 - local minimum?  
 - neither?
@@ -438,8 +615,45 @@ Summarize the tradeoff revealed by this model:
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(G'(x) = 0\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x = 25\) grams per day, which gives a maximum of 187.5 grams
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.** a) \(x\), the nutrient added each day. b) \(G(x)\), the algal biomass. c) Maximize.
+
+**2.**
+\[
+G'(x) = 15 - 0.6x = 0 \quad\Rightarrow\quad x = 25
+\]
+
+**3.** \(G''(x) = -0.6\). It's negative, so the curve is concave down everywhere and this is a **local maximum**. It's the only critical point, so it's the global maximum too.
+
+**4.** At \(x^* = 25\) grams per day:
+\[
+G(25) = 15(25) - 0.3(25)^2 = 375 - 187.5 = 187.5 \text{ grams}
+\]
+Beyond that there's so much algae that it shades itself, and the oxygen starts to run out.
+
+**5.** "Nutrients help the algae until there's so much algae that it gets in its own way."
+
+</details>
+
+</details>
+
+</details>
+
+
 ::: promptbox
-**Case Study 2 — Optimal Light Intensity for Photosynthesis (Unconstrained)**
+**Case Study 2: Optimal Light Intensity for Photosynthesis (Unconstrained)**
 
 In a greenhouse experiment, researchers control the intensity of artificial light reaching a plant canopy.  
 At low light levels, photosynthesis increases rapidly.  
@@ -527,8 +741,45 @@ Summarize the biological tradeoff revealed by this model:
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Same steps as Case Study 1.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(I = 40\), which gives a maximum rate of 800
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1.** a) \(I\), the light intensity. b) \(P(I)\), the photosynthetic rate. c) Maximize.
+
+**2.**
+\[
+P'(I) = 40 - I = 0 \quad\Rightarrow\quad I = 40
+\]
+
+**3.** \(P''(I) = -1\), which is negative, so it's a **local maximum** (and the global one).
+
+**4.**
+\[
+P(40) = 40(40) - 0.5(40)^2 = 1600 - 800 = 800
+\]
+That's in the model's units. A real leaf doesn't get anywhere near 800, so only trust the *shape* of this one. In very strong light the enzymes can't keep up, and the leaf overheats.
+
+**5.** "Plants need light, but too much of it does damage."
+
+</details>
+
+</details>
+
+</details>
+
+
 ::: promptbox
-**Quantitative Case Study 3 — Maximizing Volume with a Fixed Surface Area (Square Base)**
+**Quantitative Case Study 3: Maximizing Volume with a Fixed Surface Area (Square Base)**
 
 You are designing an **open-topped water container** for a restoration project.  
 The container will have a **square base**, and you have **2 square meters** of material available to build the **base and the four sides**.  
@@ -544,9 +795,55 @@ Your goal is to build the container with the **maximum possible volume**
 
 :::
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The base uses \(x^2\) and each wall uses \(xH\). How many walls are there?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x \approx 0.82\) m and \(H \approx 0.41\) m, for a volume of about 0.27 m³
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Constraint:** one base and four walls use 2 m²:
+\[
+x^2 + 4xH = 2 \quad\Rightarrow\quad H = \frac{2 - x^2}{4x}
+\]
+
+**Objective:**
+\[
+V = x^2H = x^2 \cdot \frac{2 - x^2}{4x} = \frac{2x - x^3}{4}
+\]
+
+**Derivative:**
+\[
+V'(x) = \frac{2 - 3x^2}{4} = 0 \quad\Rightarrow\quad x = \sqrt{\frac{2}{3}} \approx 0.816 \text{ m}
+\]
+
+\(V''(x) = -\frac{6x}{4}\) is negative, so it's a maximum.
+
+**Height:**
+\[
+H = \frac{2 - 0.667}{4(0.816)} \approx 0.408 \text{ m}
+\]
+
+**Volume:** \(0.816^2 \times 0.408 \approx 0.272\) m³, or 272 liters.
+
+The height is exactly half the width. For an open-topped box with a square base, it always is.
+
+</details>
+
+</details>
+
+</details>
+
+
 ::: promptbox
 
-**🚩 Lifeguard Optimization Problem — Rescue Path Minimization**
+**🚩 Lifeguard Optimization Problem: Rescue Path Minimization**
 
 A lifeguard stands **on the shoreline** at point **A**.  
 A swimmer is in distress **100 meters down the beach** and **100 meters offshore** at point **B**.
@@ -567,6 +864,58 @@ The lifeguard chooses a point **C**, located **\(x\) meters down the beach**, wh
 4. **Interpret the result:** Why is it optimal for the lifeguard to run farther down the beach before entering the water?
 
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Time is distance over speed. Draw the right triangle in the water. How long is the side along the beach, once you've run \(x\) meters?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Run about 65 m, then swim. It takes about 64 seconds.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**1. Time:** run \(x\) meters, then swim the hypotenuse:
+\[
+T(x) = \frac{x}{6} + \frac{\sqrt{(100 - x)^2 + 100^2}}{2}
+\]
+
+**2. Derivative:** Chain Rule on the square root:
+\[
+T'(x) = \frac{1}{6} - \frac{100 - x}{2\sqrt{(100-x)^2 + 100^2}} = 0
+\]
+
+**3. Solve.** Let \(u = 100 - x\):
+\[
+\frac{u}{\sqrt{u^2 + 100^2}} = \frac{1}{3} \quad\Rightarrow\quad 9u^2 = u^2 + 10{,}000 \quad\Rightarrow\quad u = \sqrt{1250} \approx 35.4
+\]
+So \(x \approx 100 - 35.4 = 64.6\) m.
+
+**Compare it with the obvious choices:**
+
+| Plan | \(x\) (m) | Time (s) |
+|:--|:--:|:--:|
+| Swim straight there | 0 | 70.7 |
+| Best | 64.6 | 63.8 |
+| Run all the way along, then swim straight out | 100 | 66.7 |
+
+```{r opt-lifeguard, fig.cap="Rescue time for each entry point.", fig.alt="Curve of rescue time in seconds against entry point from 0 to 100 meters. It falls from 70.7 seconds to a marked minimum of 63.8 near 65 meters, then rises to 66.7.", echo=FALSE}
+f <- function(x) x/6 + sqrt((100 - x)^2 + 1e4)/2
+curve(f, 0, 100, lwd = 3, col = "#1a4b8c", xlab = "Entry point x (m)", ylab = "Time (s)", ylim = c(62, 72)); u <- 100 - sqrt(1250)
+points(u, f(u), pch = 19, cex = 1.5, col = "#9a2820"); text(u, f(u), "64.6 m, 63.8 s", pos = 1, col = "#9a2820")
+```
+
+**4. Why run further?** They run three times as fast as they swim. It's worth covering extra distance on the sand to save time in the water. Light does the same thing when it bends going into water.
+
+</details>
+
+</details>
+
+</details>
+
 
 
 
@@ -604,7 +953,18 @@ V = \frac{4}{3}\pi r^3.
 1. Solve for \(r\).  
 2. Compute the volume.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Get \(r^2\) on its own first.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(r = \frac{5}{\sqrt{\pi}} \approx 2.82\), and the volume is about 94.0
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Surface area**
 
@@ -619,8 +979,12 @@ r = \frac{5}{\sqrt{\pi}}.
 \[
 V = \frac{4}{3}\pi \left(\frac{5}{\sqrt{\pi}}\right)^3
 = \frac{500}{3\sqrt{\pi}}
-\approx 94.1.
+\approx 94.0.
 \]
+
+</details>
+
+</details>
 
 </details>
 
@@ -643,7 +1007,18 @@ V = \pi r^2 h.
 3. Optimize to find \(r\) and \(h\).  
 4. Compute the max volume.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Once you have \(h\), the volume simplifies to \(50r - \pi r^3\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(r \approx 2.30\), \(h \approx 4.61\), and the volume is about 76.8
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 **Constraint**
 
@@ -662,7 +1037,7 @@ V(r)=50r - \pi r^3.
 \[
 V'(r)=50 - 3\pi r^2 = 0
 \Rightarrow
-r=\sqrt{\frac{50}{3\pi}}\approx 2.304.
+r=\sqrt{\frac{50}{3\pi}}\approx 2.303.
 \]
 
 **Height**
@@ -674,8 +1049,12 @@ h=\frac{100}{3\pi r} \approx 4.61.
 **Volume**
 
 \[
-V \approx 76.9.
+V \approx 76.8.
 \]
+
+</details>
+
+</details>
 
 </details>
 
@@ -698,7 +1077,18 @@ V = x^2 h.
 3. Optimize to find \(x\) and \(h\).  
 4. Compute the max volume.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Same steps as the cylinder. What shape do you expect?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A cube, with \(x = h \approx 4.08\) and a volume of about 68.0
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 h = \frac{100 - 2x^2}{4x}.
@@ -711,7 +1101,7 @@ V(x)=25x - \frac{1}{2}x^3.
 \[
 V'(x)=25 - \frac{3}{2}x^2 = 0
 \Rightarrow
-x=\sqrt{\frac{50}{3}}\approx 4.083.
+x=\sqrt{\frac{50}{3}}\approx 4.082.
 \]
 
 \[
@@ -724,14 +1114,18 @@ V \approx 68.0.
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### Part 4 — Final Comparison {-}
 
 | Shape | Maximum Volume |
 |--------|----------------|
-| Sphere | **94.1** |
-| Cylinder | 76.9 |
+| Sphere | **94.0** |
+| Cylinder | 76.8 |
 | Rectangular Prism | 68.0 |
 
 **Conclusion:**  
@@ -754,6 +1148,50 @@ What is the largest volume box you can make?
 
 
 \newpage
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If you cut a square of side \(x\) out of each corner, how long is each side of the base?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Cut squares of about 1.47 inches, for a volume of about 52.5 cubic inches
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**Set it up:** you lose \(x\) from both ends, so the base is \((10 - 2x)\) by \((8 - 2x)\) and the height is \(x\):
+\[
+V(x) = x(10 - 2x)(8 - 2x) = 4x^3 - 36x^2 + 80x
+\]
+The short side is only 8 inches, so \(0 < x < 4\).
+
+**Derivative:**
+\[
+V'(x) = 12x^2 - 72x + 80 = 0 \quad\Rightarrow\quad 3x^2 - 18x + 20 = 0
+\]
+\[
+x = \frac{18 \pm \sqrt{324 - 240}}{6} = \frac{18 \pm 9.17}{6} \quad\Rightarrow\quad x \approx 1.47 \text{ or } 4.53
+\]
+4.53 is too big, because you'd have no cardboard left. So \(x \approx 1.47\).
+
+**Check:** \(V''(x) = 24x - 72\), and \(V''(1.47) \approx -37\), so it's a maximum. At \(x = 0\) and \(x = 4\) the volume is zero.
+
+**Volume:** \(1.47 \times 7.06 \times 5.06 \approx 52.5\) cubic inches.
+
+```{r opt-open-box, fig.cap="Volume against the size of the cut.", fig.alt="A hill-shaped curve of volume against cut size from 0 to 4 inches. It is zero at both ends with a marked peak of 52.5 cubic inches near 1.47 inches.", echo=FALSE}
+f <- function(x) x*(10 - 2*x)*(8 - 2*x)
+curve(f, 0, 4, lwd = 3, col = "#1a4b8c", xlab = "Cut size x (inches)", ylab = "Volume (cubic inches)", ylim = c(0, 60)); points(1.4725, f(1.4725), pch = 19, cex = 1.5, col = "#9a2820"); text(1.4725, f(1.4725), "Best cut", pos = 3, col = "#9a2820")
+```
+
+</details>
+
+</details>
+
+</details>
+
 
 ## Logistic Growth, Harvesting & Optimization
 
@@ -801,6 +1239,32 @@ If \(P\) is much smaller than \(K\), approximate:
 
 What type of growth does this resemble?
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If \(P\) is tiny, what's \(\frac{P}{K}\) close to?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{dP}{dt} \approx rP\), which is exponential growth
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+If \(P\) is much smaller than \(K\), then \(\frac{P}{K} \approx 0\) and the bracket is about 1:
+\[
+\frac{dP}{dt} \approx rP(1) = rP
+\]
+The population grows in proportion to its size, so it's **exponential**. There's plenty of food and space, and nobody is competing yet.
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### (b) Near Carrying Capacity  {-}
@@ -811,6 +1275,31 @@ What happens when:
 - \(P > K\)?  
 
 Explain using the structure of the equation.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Work out the bracket in each case. Is it positive, zero or negative?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+At \(P = K\) it stops growing. Above \(K\) it shrinks.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+- **\(P = K\):** the bracket is \(1 - 1 = 0\), so \(\frac{dP}{dt} = 0\). The population stays where it is.
+- **\(P > K\):** \(\frac{P}{K}\) is more than 1, so the bracket is negative and the population shrinks. There are more mouths than food.
+
+Either way it heads back to \(K\).
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -825,6 +1314,37 @@ Set:
 Find the equilibrium solutions.
 
 Determine which are stable using sign analysis.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If two things multiply to zero, one of them is zero.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(P = 0\) (unstable) and \(P = K\) (stable)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+rP\left(1 - \frac{P}{K}\right) = 0 \quad\Rightarrow\quad P = 0 \text{ or } P = K
+\]
+
+| Range | \(\frac{dP}{dt}\) | \(P\) moves |
+|:--|:-:|:--|
+| \(0 < P < K\) | \(+\) | Up |
+| \(P > K\) | \(-\) | Down |
+
+The arrows point toward \(K\) from both sides, so \(K\) is **stable**. They point away from 0, so 0 is **unstable**. Start with a few animals and they'll take off.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -865,7 +1385,37 @@ G(P) = rP - \frac{r}{K}P^2
 1. What type of function is this?  
 2. What shape does its graph have?  
 3. Where is \(G(P) = 0\)?  
-4. What do those zeros represent biologically?  
+4. What do those zeros represent biologically?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(P\) is the variable. What's the highest power of it?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A downward-opening parabola, with zeros at \(P = 0\) and \(P = K\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. **Quadratic.** The highest power is \(P^2\).
+2. **A parabola opening downward**, because the \(P^2\) term is negative.
+3. At \(P = 0\) and \(P = K\).
+4. At \(P = 0\) there's nobody left to reproduce. At \(P = K\) births and deaths are equal. Both are the equilibria you just found.
+
+```{r opt-logistic-growth, fig.cap="Natural growth against population size.", fig.alt="A downward parabola of growth rate against population, zero at 0 and at K, with a marked peak of rK over 4 at K over 2.", echo=FALSE}
+curve(4*x*(1 - x), 0, 1, lwd = 3, col = "#1a4b8c", xlab = "Population, P", ylab = "Growth rate, G(P)", xaxt = "n", yaxt = "n", ylim = c(0, 1.15)); axis(1, c(0, 0.5, 1), c("0", "K/2", "K")); axis(2, c(0, 1), c("0", "rK/4"), las = 1)
+points(0.5, 1, pch = 19, cex = 1.5, col = "#9a2820"); points(c(0, 1), c(0, 0), pch = 19, cex = 1.3)
+```
+
+</details>
+
+</details>
+
+</details>
+  
 
 ---
 
@@ -889,6 +1439,34 @@ G'(P) = 0
 
 Solve for \(P\).
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Move the \(P\) term to the other side, then divide.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(P = \frac{K}{2}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+r - \frac{2r}{K}P = 0 \quad\Rightarrow\quad \frac{2r}{K}P = r \quad\Rightarrow\quad P = \frac{K}{2}
+\]
+\(G''(P) = -\frac{2r}{K}\), which is negative, so it's a maximum. The growth rate there is:
+\[
+G\left(\frac{K}{2}\right) = r \cdot \frac{K}{2}\left(1 - \frac{1}{2}\right) = \frac{rK}{4}
+\]
+
+</details>
+
+</details>
+
+</details>
+
+
 ---
 
 ### Interpretation  {-}
@@ -900,6 +1478,33 @@ P = \frac{K}{2}
 \]
 
 Why does maximum growth occur at half the carrying capacity?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You need two things for fast growth: plenty of parents, and plenty of space.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's the best balance between having enough animals to breed and having enough room for them
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(G(P)\) is two things multiplied together.
+
+- \(rP\) is the breeding. It's small when there are only a few animals.
+- \(\left(1 - \frac{P}{K}\right)\) is the room that's left. It's small when the place is nearly full.
+
+At \(\frac{K}{2}\) you have a fair amount of both.
+
+</details>
+
+</details>
+
+</details>
+
 
 ---
 
@@ -987,7 +1592,37 @@ H \le \frac{rK}{4}
 
 - If \(H < \frac{rK}{4}\): how many equilibria exist?  
 - If \(H = \frac{rK}{4}\): what happens?  
-- If \(H > \frac{rK}{4}\): what happens biologically?  
+- If \(H > \frac{rK}{4}\): what happens biologically?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Draw the parabola, then draw a horizontal line at height \(H\). How many times do they cross?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Below \(\frac{rK}{4}\): two. At \(\frac{rK}{4}\): one. Above it: none, and the population collapses.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+```{r opt-harvest-lines, fig.cap="Growth and three harvest rates.", fig.alt="A downward parabola of growth against population with three horizontal harvest lines. The lowest line crosses the parabola twice. The middle line touches it once at the top. The highest line is above it and never touches.", echo=FALSE}
+curve(4*x*(1 - x), 0, 1, lwd = 3, col = "#1a4b8c", xlab = "Population, P", ylab = "Rate", xaxt = "n", yaxt = "n", ylim = c(0, 1.4)); axis(1, c(0, 0.5, 1), c("0", "K/2", "K")); axis(2, 1, "rK/4", las = 1)
+abline(h = c(0.6, 1, 1.25), lwd = 2, lty = 2, col = c("#1a5e3a", "#a36a00", "#9a2820")); text(0.86, c(0.6, 1, 1.25) + 0.055, c("H below rK/4", "H = rK/4", "H above rK/4"), cex = 0.9, col = c("#1a5e3a", "#a36a00", "#9a2820")) 
+z <- 0.5 + c(-1, 1)*sqrt(0.4)/2; points(z, c(0.6, 0.6), pch = c(21, 19), bg = "white", col = "#1a5e3a", cex = 1.5, lwd = 2); points(0.5, 1, pch = 19, col = "#a36a00", cex = 1.5)
+```
+
+- **\(H < \frac{rK}{4}\):** two equilibria. The upper one is stable, so the population settles there. The lower one is unstable. Drop below it and the population is gone.
+- **\(H = \frac{rK}{4}\):** they merge into one, at \(\frac{K}{2}\). Above it the population comes back down to \(\frac{K}{2}\). Below it, even by a little, it collapses.
+- **\(H > \frac{rK}{4}\):** no equilibrium. You're taking out more than the population can ever replace, so it goes to zero wherever it starts.
+
+</details>
+
+</details>
+
+</details>
+  
 
 ---
 
@@ -1043,7 +1678,37 @@ Discuss in your group:
 1. Why is harvesting at exactly \(H_{\text{max}}\) risky in real systems?  
 2. What assumptions in this model make it fragile?  
 3. If climate change reduces \(K\), what happens to sustainable harvest?  
-4. If environmental stress reduces \(r\), what happens?  
+4. If environmental stress reduces \(r\), what happens?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What happens at \(H_{\max}\) if there's one bad year?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+There's no safety margin. If \(K\) or \(r\) goes down, so does the sustainable harvest.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. At \(H_{\max}\) the population sits at \(\frac{K}{2}\) with nothing to spare. One bad winter pushes it a bit below that, and from there the harvest is bigger than the growth, every year, until there's nothing left.
+
+2. It assumes that \(r\) and \(K\) never change, that every animal is the same, that you know exactly how many there are, and that people only take what they're allowed to.
+
+3. \(H_{\max} = \frac{rK}{4}\), so if \(K\) drops by 20%, so does the sustainable harvest. If the quota stays the same, you've gone from sustainable to collapse without changing a thing.
+
+4. It's the same with \(r\). Halve \(r\) and you halve \(H_{\max}\).
+
+So a sensible manager sets the quota well *below* \(H_{\max}\).
+
+</details>
+
+</details>
+
+</details>
+  
 
 ---
 
@@ -1082,6 +1747,32 @@ where \(d\) is spacing (m).
 **a)** Find the spacing that maximizes biomass gain.  
 **b)** Interpret the result.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(B'(d) = 0\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(d = 6\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+B'(d) = 18 - 3d = 0 \quad\Rightarrow\quad d = 6 \text{ m}
+\]
+\(B''(d) = -3\), so it's a maximum. \(B(6) = 108 - 54 = 54\).
+
+**Interpretation:** closer than 6 m and the mangroves compete with each other. Further apart than that and, in this model, the gain drops off again, because you lose the shelter they give each other.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### **2. Peak Pollinator Activity Temperature** {-}
@@ -1096,6 +1787,30 @@ where \(T\) is temperature (°C).
 
 **a)** Find the temperature that maximizes visits.  
 **b)** What is the maximum visit count predicted by the model?
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+This one is already in vertex form. When is \(-(T - 22)^2\) as big as it can be?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(T = 22\)°C, with 144 visits
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+V'(T) = -2(T - 22) = 0 \quad\Rightarrow\quad T = 22\text{°C}
+\]
+\(V''(T) = -2\), so it's a maximum. \(V(22) = 0 + 144 = 144\) visits a day.
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1112,6 +1827,32 @@ where \(x\) is fertilizer dose (arbitrary units).
 **a)** Find the dose that maximizes net benefit.  
 **b)** Interpret the “too little vs. too much” tradeoff.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(N'(x) = 0\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x = 7.5\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+N'(x) = 30 - 4x = 0 \quad\Rightarrow\quad x = 7.5
+\]
+\(N''(x) = -4\), so it's a maximum. \(N(7.5) = 225 - 112.5 - 10 = 102.5\).
+
+**Interpretation:** too little and the crop goes hungry. Too much and the extra washes into the river, and you've paid for it.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### **4. Maximum Wind Turbine Power (Simplified)** {-}
@@ -1127,6 +1868,32 @@ where \(v\) is wind speed (m/s).
 **a)** Find the wind speed that maximizes power in this model.  
 **b)** Interpret why the model peaks.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(P'(v) = 0\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(v = 15\) m/s
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+P'(v) = 6 - 0.4v = 0 \quad\Rightarrow\quad v = 15 \text{ m/s}
+\]
+\(P''(v) = -0.4\), so it's a maximum. \(P(15) = 90 - 45 = 45\).
+
+**Interpretation:** more wind means more power, up to a point. In very strong wind a turbine has to limit itself so it doesn't get damaged.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### **5. Optimal Stream Restoration Flow** {-}
@@ -1141,6 +1908,32 @@ where \(Q\) is discharge (in consistent units).
 
 **a)** Find the discharge that maximizes suitability.  
 **b)** Interpret why suitability drops on either side of the optimum.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(H'(Q) = 0\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(Q = 12.5\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+H'(Q) = 50 - 4Q = 0 \quad\Rightarrow\quad Q = 12.5
+\]
+\(H''(Q) = -4\), so it's a maximum. \(H(12.5) = 625 - 312.5 = 312.5\).
+
+**Interpretation:** at low flow there isn't enough water or cover. At high flow the current is too strong for the fish to hold their position.
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1163,6 +1956,37 @@ where \(r\) is sampling rate (Hz), restricted to
 **a)** Find the value of \(r\) that minimizes error on \([0,40]\).  
 **b)** Explain why you must check endpoints.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Write \(\frac{20}{r+2}\) as \(20(r+2)^{-1}\). Then compare your critical point with \(r = 0\) and \(r = 40\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(r \approx 12.1\) Hz
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+E'(r) = -\frac{20}{(r+2)^2} + 0.1 = 0 \quad\Rightarrow\quad (r+2)^2 = 200 \quad\Rightarrow\quad r \approx 12.14
+\]
+
+| \(r\) | 0 | 12.14 | 40 |
+|:--|:-:|:-:|:-:|
+| \(E(r)\) | 10 | **2.63** | 4.48 |
+
+The smallest error is at \(r \approx 12.1\) Hz.
+
+**Why check the endpoints?** \(E'(r) = 0\) only finds places where the graph is flat. The lowest point on an interval can be at the end, where it isn't flat.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### **7. Carbon Capture Depth Limit** {-}
@@ -1181,6 +2005,32 @@ with a hard excavation limit
 
 **a)** Find the depth that maximizes \(C(d)\) on \([0,25]\).  
 **b)** State whether the maximum occurs at an interior point or an endpoint.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\sqrt{d} = d^{1/2}\). Is your critical point allowed?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(d = 25\), an endpoint
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+C'(d) = \frac{6}{\sqrt{d}} - 1 = 0 \quad\Rightarrow\quad \sqrt{d} = 6 \quad\Rightarrow\quad d = 36
+\]
+That's deeper than the limit of 25. On \([0, 25]\) the derivative is positive, so \(C\) is still going up when you hit the limit.
+
+\(C(0) = 0\) and \(C(25) = 60 - 25 = 35\), so the maximum is at the **endpoint**, \(d = 25\).
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1201,6 +2051,32 @@ where \(m\) is moisture fraction, but operations allow only
 **a)** Find the moisture level that maximizes \(R(m)\) on the allowed range.  
 **b)** Explain why the “true peak” might be infeasible.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Where's the peak? Can you get there?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(m = 0.50\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+R'(m) = -2(m - 0.55) = 0 \quad\Rightarrow\quad m = 0.55
+\]
+That's outside the range. For \(m\) between 0.20 and 0.50, \(R'\) is positive, so the best you can do is the upper limit: \(R(0.50) = 0.3975\).
+
+**Why it's infeasible:** the equipment, the smell, or a permit might not let you run the compost that wet. You don't lose much, though. The peak is only 0.40.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### **9. Minimizing Travel Time With Speed Limits** {-}
@@ -1219,6 +2095,34 @@ where \(v\) is driving speed (mph) and regulations require
 
 **a)** Minimize \(T(v)\) on \([45,65]\).  
 **b)** Interpret the answer.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Is \(T'(v)\) ever zero?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(v = 65\) mph
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+T'(v) = -\frac{120}{v^2}
+\]
+It's always negative, so the faster you go, the less time it takes. The minimum is at the top of the range:
+\[
+T(65) = \frac{120}{65} \approx 1.85 \text{ hours}
+\]
+**Interpretation:** drive at the speed limit. At 45 mph it would take 2.67 hours.
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1239,6 +2143,32 @@ where \(h\) is water level (m) and operational limits require
 **a)** Find the value of \(h\) that minimizes \(L(h)\) on \([0,2]\).  
 **b)** Explain why the unconstrained minimizer is not usable here.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Find the critical point, then check it against \(0 \le h \le 2\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(h = 2\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+L'(h) = 2h - 6 = 0 \quad\Rightarrow\quad h = 3
+\]
+That's above the limit of 2 m. On \([0, 2]\) the derivative is negative, so \(L\) is still going down when you reach the end. \(L(0) = 20\) and \(L(2) = 4 - 12 + 20 = 12\), so the minimum is at \(h = 2\) m.
+
+**Why you can't use 3:** you're not allowed to fill it that high.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Optimizations with constraints {-}
@@ -1252,6 +2182,35 @@ Let \(x\) = width (perpendicular to river), \(y\) = length (along river).
 **a)** Write the constraint relating \(x\) and \(y\).  
 **b)** Maximize area \(A=xy\).  
 **c)** Give the optimal dimensions.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Two widths and one length.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x = 60\) m, \(y = 120\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**a)** \(2x + y = 240\)
+
+**b)** \(y = 240 - 2x\), so:
+\[
+A(x) = x(240 - 2x) = 240x - 2x^2 \quad\Rightarrow\quad A'(x) = 240 - 4x = 0 \quad\Rightarrow\quad x = 60
+\]
+\(A''(x) = -4\), so it's a maximum.
+
+**c)** \(x = 60\) m and \(y = 240 - 120 = 120\) m, with an area of 7200 m². Half the fence goes along the river side and half goes on the two widths.
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1272,6 +2231,40 @@ S=2\pi r^2+2\pi rh
 **a)** Rewrite \(S\) as a function of \(r\) only.  
 **b)** Find the \(r\) minimizing \(S\), and the corresponding \(h\).
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Solve the volume for \(h\) and put it into \(S\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(r \approx 3.63\) m, \(h \approx 7.26\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**a)** \(h = \dfrac{300}{\pi r^2}\), so:
+\[
+S(r) = 2\pi r^2 + 2\pi r \cdot \frac{300}{\pi r^2} = 2\pi r^2 + \frac{600}{r}
+\]
+
+**b)**
+\[
+S'(r) = 4\pi r - \frac{600}{r^2} = 0 \quad\Rightarrow\quad r^3 = \frac{150}{\pi} \quad\Rightarrow\quad r \approx 3.63 \text{ m}
+\]
+\(S''(r) = 4\pi + \frac{1200}{r^3}\) is positive, so it's a minimum.
+\[
+h = \frac{300}{\pi(3.63)^2} \approx 7.26 \text{ m}
+\]
+The height is twice the radius, so from the side it looks like a square.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### **13. Rectangle With Fixed Area: Minimize Perimeter** {-}
@@ -1287,6 +2280,35 @@ and is rectangular with sides \(x\) and \(y\).
 **a)** Write perimeter \(P(x,y)=2x+2y\).  
 **b)** Use the area constraint to express \(P\) in one variable.  
 **c)** Find the rectangle dimensions that minimize perimeter.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(y = \frac{10{,}000}{x}\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+100 m by 100 m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**a)** \(P = 2x + 2y\)
+
+**b)** \(y = \dfrac{10{,}000}{x}\), so \(P(x) = 2x + \dfrac{20{,}000}{x}\)
+
+**c)**
+\[
+P'(x) = 2 - \frac{20{,}000}{x^2} = 0 \quad\Rightarrow\quad x^2 = 10{,}000 \quad\Rightarrow\quad x = 100
+\]
+\(P''(x) = \frac{40{,}000}{x^3}\) is positive, so it's a minimum. \(y = 100\) as well. It's a square, with 400 m of fence.
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1308,6 +2330,33 @@ C=80(2x+2y)
 
 **a)** Minimize fencing cost \(C\) subject to the area constraint.  
 **b)** Give the optimal shape and interpret.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The 80 only scales the cost. What shape has the smallest perimeter?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A square, \(x = y = \sqrt{50} \approx 7.07\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\(y = \frac{50}{x}\), so:
+\[
+C(x) = 160x + \frac{8000}{x} \quad\Rightarrow\quad C'(x) = 160 - \frac{8000}{x^2} = 0 \quad\Rightarrow\quad x = \sqrt{50} \approx 7.07
+\]
+\(C''(x) = \frac{16{,}000}{x^3}\) is positive, so it's a minimum. \(y \approx 7.07\) and the cost is about 2263.
+
+**Interpretation:** it's a square again. The price per meter changes the cost but not the best shape.
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1336,6 +2385,39 @@ L=W=x
 **b)** Use the constraint to rewrite \(C(x)\).  
 **c)** Find \(x\) minimizing cost and compute \(d\).
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One bottom, four sides. The sides are \(x\) by \(d\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x = d \approx 10.6\) m
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**a)** \(C(x, d) = 40x^2 + 20(4xd) = 40x^2 + 80xd\)
+
+**b)** \(d = \dfrac{1200}{x^2}\), so \(C(x) = 40x^2 + \dfrac{96{,}000}{x}\)
+
+**c)**
+\[
+C'(x) = 80x - \frac{96{,}000}{x^2} = 0 \quad\Rightarrow\quad x^3 = 1200 \quad\Rightarrow\quad x \approx 10.6 \text{ m}
+\]
+\(C''(x) = 80 + \frac{192{,}000}{x^3}\) is positive, so it's a minimum.
+\[
+d = \frac{1200}{10.6^2} \approx 10.6 \text{ m}
+\]
+It comes out as a cube, and costs about $13,550. A pond over 10 m deep isn't very practical, so you'd probably want to add a depth limit.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Mixed practice — determine the appropriate optimization method {-}
@@ -1352,6 +2434,35 @@ where \(t\ge0\) is time spent foraging.
 
 **a)** Determine whether there is an optimal finite time \(t^*\).  
 **b)** If so, compute it and interpret.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Quotient Rule on the first term.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Yes, \(t^* = \sqrt{75} - 5 \approx 3.66\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+G'(t) = \frac{30(t+5) - 30t}{(t+5)^2} - 2 = \frac{150}{(t+5)^2} - 2 = 0
+\]
+\[
+(t+5)^2 = 75 \quad\Rightarrow\quad t = \sqrt{75} - 5 \approx 3.66
+\]
+\(G''(t) = -\frac{300}{(t+5)^3}\) is negative, so it's a maximum: \(G(3.66) \approx 5.36\).
+
+**Interpretation:** food gets harder to find the longer the animal stays, and staying costs 2 units of energy per unit of time. After 3.66 it's spending more than it's finding, so it should leave.
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1373,6 +2484,31 @@ Q\ge20
 **b)** Determine the optimal feasible flow.  
 **c)** Interpret.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Is the best flow bigger or smaller than 20?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(Q = 20\). The unconstrained best is \(Q = 15\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**a)** \(S'(Q) = 12 - 0.8Q = 0\) gives \(Q = 15\), with \(S(15) = 90\).
+
+**b)** 15 isn't allowed. For \(Q \ge 20\) the derivative is negative, so suitability only gets worse. The best you can do is \(Q = 20\), with \(S(20) = 240 - 160 = 80\).
+
+**c)** The minimum flow costs a bit of suitability, 80 instead of 90. That could be a price worth paying if the rule is there for another reason, like water temperature. If it's not, it's a good argument for changing the rule.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### **18. Choosing Sampling Window Length** {-}
@@ -1393,6 +2529,37 @@ Feasible range:
 **b)** Determine the global maximum on the interval.  
 **c)** Interpret.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(U'(w) = 0\), then check \(w = 0\) and \(w = 120\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(w = 49\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+U'(w) = \frac{50}{w + 1} - 1 = 0 \quad\Rightarrow\quad w = 49
+\]
+
+| \(w\) | 0 | 49 | 120 |
+|:--|:-:|:-:|:-:|
+| \(U(w)\) | 0 | **146.6** | 119.8 |
+
+The global maximum is at \(w = 49\).
+
+**Interpretation:** a longer window gives you more data, but each extra bit tells you less, and it costs the same. After 49 it's not worth it.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 #### **19. Treatment Wetland Depth Decision** {-}
@@ -1411,6 +2578,33 @@ Feasible depths:
 
 **a)** Find all critical points in the interval.  
 **b)** Identify the depth maximizing removal.
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look at the signs in \(R'(d)\). Can they ever cancel?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+No critical points. The best depth is \(d = 1\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+**a)**
+\[
+R'(d) = -8 - \frac{60}{d^{3/2}}
+\]
+Both terms are negative for every \(d > 0\), so it's never zero. There are **no critical points**.
+
+**b)** \(R\) goes down the whole way, so the maximum is at the left end, \(d = 1\): \(R(1) = 600 - 8 + 120 = 712\). At \(d = 25\) it's only 424.
+
+</details>
+
+</details>
+
+</details>
 
 ---
 
@@ -1432,421 +2626,45 @@ Feasible effort:
 **b)** Determine the global maximum on the interval.  
 **c)** Interpret the result.
 
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You'll need a natural log to get \(x\) out of the exponent.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x \approx 35.1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+\[
+B'(x) = 10e^{-0.1x} - 0.3 = 0 \quad\Rightarrow\quad e^{-0.1x} = 0.03 \quad\Rightarrow\quad x = -10\ln(0.03) \approx 35.1
+\]
+
+| \(x\) | 0 | 35.1 | 80 |
+|:--|:-:|:-:|:-:|
+| \(B(x)\) | 0 | **86.5** | 76.0 |
+
+The global maximum is at \(x \approx 35.1\).
+
+**Interpretation:** the first bit of effort does most of the good. After 35 the extra carbon isn't worth what it costs you to get it.
+
+</details>
+
+</details>
+
+</details>
+
 ---
 
 ### Solutions{-}
 
-<details open>
-<summary><strong>Click to Unlock Solutions</strong></summary>
+Each solution is under its own problem.
 
-<div id="sol_set4" hidden markdown="1" style="margin-top:0.75rem;">
 
 
-**1**
-
-\[
-B'(d)=18-3d=0
-\]
-
-\[
-d=6
-\]
-
-\[
-B''(d)=-3<0
-\]
-
-Maximum at \(d=6\).
-
----
-
-**2**
-
-Vertex occurs at  
-
-\[
-T=22
-\]
-
-Maximum value  
-
-\[
-V=144
-\]
-
----
-
-**3**
-
-\[
-N'(x)=30-4x=0
-\]
-
-\[
-x=7.5
-\]
-
-Maximum since  
-
-\[
-N''(x)=-4<0
-\]
-
----
-
-**4**
-
-\[
-P'(v)=6-0.4v=0
-\]
-
-\[
-v=15
-\]
-
-Maximum since  
-
-\[
-P''(v)=-0.4<0
-\]
-
----
-
-**5**
-
-\[
-H'(Q)=50-4Q=0
-\]
-
-\[
-Q=12.5
-\]
-
-Maximum since  
-
-\[
-H''(Q)=-4<0
-\]
-
----
-
-**6**
-
-\[
-E'(r)=-\frac{20}{(r+2)^2}+0.1
-\]
-
-Solve
-
-\[
-0.1=\frac{20}{(r+2)^2}
-\]
-
-\[
-(r+2)^2=200
-\]
-
-\[
-r\approx12.14
-\]
-
-Check endpoints to confirm global minimum.
-
----
-
-**7**
-
-\[
-C'(d)=\frac{6}{\sqrt d}-1
-\]
-
-Critical point \(d=36\) is outside feasible range.
-
-Evaluate endpoints.
-
-Maximum occurs at  
-
-\[
-d=25
-\]
-
----
-
-**8**
-
-Unconstrained maximum occurs at  
-
-\[
-m=0.55
-\]
-
-Not feasible.
-
-Best feasible value:
-
-\[
-m=0.50
-\]
-
----
-
-**9**
-
-\[
-T(v)=120/v
-\]
-
-Function decreases as \(v\) increases.
-
-Minimum occurs at  
-
-\[
-v=65
-\]
-
----
-
-**10**
-
-Unconstrained minimum:
-
-\[
-h=3
-\]
-
-Outside feasible interval.
-
-Evaluate endpoints.
-
-Minimum occurs at  
-
-\[
-h=2
-\]
-
----
-
-**11**
-
-Constraint
-
-\[
-2x+y=240
-\]
-
-\[
-y=240-2x
-\]
-
-\[
-A(x)=240x-2x^2
-\]
-
-\[
-A'(x)=240-4x=0
-\]
-
-\[
-x=60,\quad y=120
-\]
-
----
-
-**12**
-
-\[
-h=\frac{300}{\pi r^2}
-\]
-
-\[
-S(r)=2\pi r^2+\frac{600}{r}
-\]
-
-\[
-S'(r)=4\pi r-\frac{600}{r^2}=0
-\]
-
-\[
-r^3=\frac{150}{\pi}
-\]
-
----
-
-**13**
-
-Area constraint
-
-\[
-y=\frac{10000}{x}
-\]
-
-\[
-P(x)=2x+\frac{20000}{x}
-\]
-
-\[
-P'(x)=2-\frac{20000}{x^2}=0
-\]
-
-\[
-x=y=100
-\]
-
----
-
-**14**
-
-For fixed area, perimeter minimized by a **square**.
-
-\[
-x=y=\sqrt{50}
-\]
-
----
-
-**15**
-
-Volume
-
-\[
-x^2 d=1200
-\]
-
-\[
-d=\frac{1200}{x^2}
-\]
-
-Cost
-
-\[
-C(x)=40x^2+\frac{96000}{x}
-\]
-
-\[
-C'(x)=80x-\frac{96000}{x^2}=0
-\]
-
-\[
-x^3=1200
-\]
-
----
-
-**16**
-
-\[
-G'(t)=\frac{150}{(t+5)^2}-2
-\]
-
-Solve
-
-\[
-(t+5)^2=75
-\]
-
-\[
-t=\sqrt{75}-5
-\]
-
----
-
-**17**
-
-\[
-S'(Q)=12-0.8Q=0
-\]
-
-\[
-Q=15
-\]
-
-Not feasible.
-
-Optimal feasible:
-
-\[
-Q=20
-\]
-
----
-
-**18**
-
-\[
-U'(w)=\frac{50}{w+1}-1
-\]
-
-\[
-w=49
-\]
-
-Maximum.
-
----
-
-**19**
-
-\[
-R'(d)=-8-\frac{60}{d^{3/2}}<0
-\]
-
-Function decreasing.
-
-Maximum at  
-
-\[
-d=1
-\]
-
----
-
-**20**
-
-\[
-B'(x)=10e^{-0.1x}-0.3
-\]
-
-Solve
-
-\[
-e^{-0.1x}=0.03
-\]
-
-\[
-x=-10\ln(0.03)\approx35.1
-\]
-
-Maximum occurs at this value.
-
-</div>
-
-<form onsubmit="unlock_set4(); return false;" id="gate_set4" style="margin-top:0.75rem;">
-  <input type="password" id="pwd_set4" placeholder="Enter password" aria-label="Answer key password">
-  <button type="submit">Unlock</button>
-  <span id="msg_set4" style="margin-left:0.5rem;" aria-live="polite"></span>
-</form>
-
-<script>
-function unlock_set4() {
-  var input = document.getElementById('pwd_set4');
-  var msg   = document.getElementById('msg_set4');
-  var sol   = document.getElementById('sol_set4');
-  var gate  = document.getElementById('gate_set4');
-  var pw    = (input.value || '').trim();
-  var det   = gate.closest('details'); if (det) det.open = true;
-
-  if (pw === 'footy') {
-    sol.hidden = false;
-    gate.hidden = true;
-    input.value = '';
-    msg.textContent = '';
-  } else {
-    msg.textContent = 'Stop guessing :) Ask a TA';
-    input.value = '';
-    input.focus();
-  }
-}
-</script>
 
 ---
 
@@ -1866,6 +2684,34 @@ Now that you've worked through several optimization problems, reflect on the pro
 3. Think of an environmental management question from your field of interest that could be framed as an optimization problem. What would the decision variable be? What would you maximize or minimize? What constraints exist?
 <div class="writein tall"></div>
 
-4. Mathematical optimization gives us a number — but that number isn't always the final answer. What other factors should environmental managers consider beyond the mathematical optimum?
+4. Mathematical optimization gives us a number, but that number isn't always the final answer. What other factors should environmental managers consider beyond the mathematical optimum?
 <div class="writein"></div>
 :::
+
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look back at the lifeguard and the open box. What did you do in both?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Define the variable, write the function, use the constraint, take the derivative, check the endpoints, say what it means
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
+1. Say what you control and what you want. Write it as a function. Use the constraint to get down to one variable. Solve \(f'(x) = 0\). Check that it's a max or a min, and check the endpoints. Then say what it means, with units.
+
+2. Some to watch for: setting \(f(x) = 0\) instead of \(f'(x) = 0\), forgetting the endpoints, keeping an answer that isn't allowed, and stopping at \(x\) when the question asked for the volume.
+
+3. One from hydrology: how much water should we release from a dam in July? The **decision variable** is the release in m³/s. **Maximize** the power it makes. The **constraints** are a minimum flow for salmon and a maximum that won't flood the town.
+
+4. Cost, fairness, safety, local knowledge, how sure you are of the model, and what happens if you're wrong. If two options are nearly as good as each other, take the one that's safer when things go badly.
+
+</details>
+
+</details>
+
+</details>
+

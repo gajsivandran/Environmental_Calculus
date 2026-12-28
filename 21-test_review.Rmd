@@ -27,17 +27,29 @@ B. \(\lim_{x\to a^-} f(x)\) and \(\lim_{x\to a^+} f(x)\) both exist and are equa
 C. \(f(a)=0\)  
 D. \(f\) is differentiable at \(x=a\)
 
-<details><summary><strong>Hint</strong></summary>
-A two-sided limit depends on what happens from both sides of \(a\), not just on the function value at \(a\).
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+A two-sided limit depends on what happens from both sides of \(a\), not just on the function value at \(a\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 A two-sided limit exists when the **left-hand** and **right-hand** limits both exist and are equal.  
+
 - A is not enough because a function can be defined at \(a\) even when the limit does not exist.  
 - C is irrelevant.  
 - D is stronger than needed; differentiability implies continuity, but a limit can exist even if the function is not differentiable.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -49,12 +61,18 @@ B. \(3\)
 C. \(6\)  
 D. Does not exist
 
-<details><summary><strong>Hint</strong></summary>
-Factor the numerator before substituting.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: C**
+Factor the numerator before substituting.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+C
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 \frac{x^2-9}{x-3}=\frac{(x-3)(x+3)}{x-3}=x+3 \quad (x\ne 3)
@@ -67,6 +85,11 @@ So,
 \]
 
 A common mistake is plugging in \(x=3\) too early and getting \(0/0\), which is indeterminate, not the final answer.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -79,12 +102,18 @@ B. \(f\) is differentiable at \(x=2\)
 C. \(f\) is not continuous at \(x=2\)  
 D. The limit does not exist
 
-<details><summary><strong>Hint</strong></summary>
-Compare the function value to the limit.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: C**
+Compare the function value to the limit.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+C
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 A function is continuous at \(x=2\) only if:
 
@@ -99,6 +128,11 @@ Here,
 \]
 
 So the function is **not continuous** at \(x=2\). If a function is not continuous, it also cannot be differentiable there.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -119,12 +153,18 @@ B. \(f\) is continuous but not differentiable at \(x=1\)
 C. \(f\) is not continuous at \(x=1\)  
 D. The left-hand and right-hand limits at \(x=1\) are both 5
 
-<details><summary><strong>Hint</strong></summary>
-Compute the left-hand limit and the right-hand limit separately at \(x=1\).
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: C**
+Compute the left-hand limit and the right-hand limit separately at \(x=1\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+C
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Left-hand limit:
 
@@ -139,6 +179,11 @@ Right-hand limit:
 \]
 
 Since the one-sided limits are not equal, the two-sided limit does not exist. Therefore, \(f\) is **not continuous** at \(x=1\), and therefore cannot be differentiable there either.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -156,17 +201,29 @@ B. Instantaneous rate of change at a point
 C. The value of the function at \(x\)  
 D. The second derivative
 
-<details><summary><strong>Hint</strong></summary>
-The limit shrinks the interval width \(h\) toward zero.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+The limit shrinks the interval width \(h\) toward zero.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 The derivative is the **instantaneous rate of change** at a point.  
+
 - A describes the difference quotient before taking the limit.  
 - C is just \(f(x)\).  
 - D refers to the derivative of the derivative.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -178,12 +235,18 @@ B. \(2x+2\)
 C. \(2x\)  
 D. \(x^2\)
 
-<details><summary><strong>Hint</strong></summary>
-Expand \(f(x+h)\), subtract \(f(x)\), divide by \(h\), then take the limit.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+Expand \(f(x+h)\), subtract \(f(x)\), divide by \(h\), then take the limit.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Using the limit definition,
 
@@ -210,6 +273,11 @@ f'(x)=2x+2
 \]
 
 A common mistake is forgetting the derivative of the \(2x\) term.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -221,12 +289,18 @@ B. \(-\frac{1}{x}\)
 C. \(-\frac{1}{x^2}\)  
 D. \(\frac{1}{x}\)
 
-<details><summary><strong>Hint</strong></summary>
-Combine the fractions in \(f(x+h)-f(x)\) before dividing by \(h\).
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: C**
+Combine the fractions in \(f(x+h)-f(x)\) before dividing by \(h\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+C
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Using the definition:
 
@@ -247,6 +321,11 @@ f'(x)=-\frac{1}{x^2}
 \]
 
 The negative sign is a common place for mistakes.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -258,12 +337,18 @@ B. \(2a+2\)
 C. \(2a\)  
 D. \(a+2\)
 
-<details><summary><strong>Hint</strong></summary>
-First find the derivative formula, then evaluate it at \(x=a\).
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+First find the derivative formula, then evaluate it at \(x=a\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Since
 
@@ -278,6 +363,11 @@ f'(a)=2a+2
 \]
 
 A common misconception is to substitute \(a\) into the original function instead of the derivative.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -291,12 +381,18 @@ B. \(13\)
 C. \(17\)  
 D. \(52\)
 
-<details><summary><strong>Hint</strong></summary>
-Use \(\dfrac{s(4)-s(0)}{4-0}\), not just \(s(4)\).
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+Use \(\dfrac{s(4)-s(0)}{4-0}\), not just \(s(4)\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 s(4)=2(4)^2+5(4)=32+20=52
@@ -313,6 +409,11 @@ Average velocity:
 \]
 
 Choice D is the position at \(t=4\), not the average velocity.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -324,12 +425,18 @@ B. \(17\)
 C. \(23\)  
 D. \(33\)
 
-<details><summary><strong>Hint</strong></summary>
-Instantaneous velocity is the derivative of position.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+Instantaneous velocity is the derivative of position.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 s'(t)=4t+5
@@ -342,6 +449,11 @@ s'(3)=4(3)+5=17
 \]
 
 A common confusion is mixing this with the average velocity from another interval.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -354,17 +466,23 @@ B. Average rate of change uses two times over an interval; instantaneous rate of
 C. Instantaneous rate of change is always larger  
 D. Average rate of change only applies when the water level changes at a constant rate
 
-<details><summary><strong>Hint</strong></summary>
-Think about the difference between measuring how much the water level changes over several hours versus how fast it is changing at one exact moment.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+Think about the difference between measuring how much the water level changes over several hours versus how fast it is changing at one exact moment.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 The **average rate of change** of water level over a time interval is:
 
 \[
-\frac{h(t+h)-h(t)}{h}
+\frac{h(t+\Delta t)-h(t)}{\Delta t}
 \]
 
 This tells you how much the water level changed on average over that period.
@@ -372,12 +490,17 @@ This tells you how much the water level changed on average over that period.
 The **instantaneous rate of change** is:
 
 \[
-\lim_{h\to0}\frac{h(t+h)-h(t)}{h}
+\lim_{\Delta t\to0}\frac{h(t+\Delta t)-h(t)}{\Delta t}
 \]
 
 This tells you how fast the water level is rising or falling at one exact moment.
 
 They are not always equal, and average rate of change does not require the water level to change at a constant rate.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -390,12 +513,18 @@ B. \(x^2-2\)
 C. \(3x^2+1\)  
 D. \(3x-2\)
 
-<details><summary><strong>Hint</strong></summary>
-Differentiate each term separately.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: A**
+Differentiate each term separately.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+A
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 \frac{d}{dx}(x^3)=3x^2,\qquad \frac{d}{dx}(-2x)=-2,\qquad \frac{d}{dx}(1)=0
@@ -408,6 +537,11 @@ f'(x)=3x^2-2
 \]
 
 Choice D is a common power-rule mistake.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -419,12 +553,18 @@ B. \(x=\pm \sqrt{\frac{2}{3}}\)
 C. \(x=\pm \frac{2}{3}\)  
 D. \(x=\frac{2}{3}\)
 
-<details><summary><strong>Hint</strong></summary>
-Set \(3x^2-2=0\) and solve carefully.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+Set \(3x^2-2=0\) and solve carefully.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 \[
 3x^2-2=0
@@ -443,6 +583,11 @@ x=\pm \sqrt{\frac{2}{3}}
 \]
 
 Choice A forgets the coefficient 3.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -456,14 +601,25 @@ B. \(f'(2)=0\)
 C. \(f'(2)\) does not exist  
 D. The limit at \(x=2\) does not exist
 
-<details><summary><strong>Hint</strong></summary>
-A corner can occur on a continuous graph.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: C**
+A corner can occur on a continuous graph.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+C
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 At a sharp corner, the left-hand and right-hand slopes are different, so there is no single derivative value. The function can still be continuous there, so A and D are not necessarily true.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -475,14 +631,25 @@ B. \(f(x)\) is increasing
 C. \(f(x)\) is concave up  
 D. \(f(x)\) has a local minimum everywhere
 
-<details><summary><strong>Hint</strong></summary>
-The sign of the first derivative tells you about increasing versus decreasing.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+The sign of the first derivative tells you about increasing versus decreasing.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 If \(f'(x)>0\), then the slope is positive, so \(f(x)\) is increasing on that interval. Concavity is determined by \(f''(x)\), not \(f'(x)\).
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -494,15 +661,25 @@ B. Local maximum at \(x=a\)
 C. Point of inflection at \(x=a\)  
 D. Vertical tangent at \(x=a\)
 
-<details><summary><strong>Hint</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
 Think about the graph rising before \(a\) and falling after \(a\).
-</details>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 If \(f'(x)\) changes from positive to negative, then the function changes from increasing to decreasing, which means \(f(x)\) has a **local maximum** at \(x=a\).
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -516,12 +693,18 @@ B. \(6x-6\)
 C. \(6x\)  
 D. \(3x-6\)
 
-<details><summary><strong>Hint</strong></summary>
-Differentiate twice: once for \(f'(x)\), then again.
-</details>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
 
-<details><summary><strong>Answer with justification</strong></summary>
-**Answer: B**
+Differentiate twice: once for \(f'(x)\), then again.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+B
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 First derivative:
 
@@ -536,6 +719,11 @@ f''(x)=6x-6
 \]
 
 Choice A is the first derivative, not the second.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -546,7 +734,19 @@ Choice A is the first derivative, not the second.
 
 #### 1. Explain how to test if a **limit** exists at a point on a function. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Do it from the left, then do it from the right.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The left-hand and right-hand limits both have to exist, and they have to match.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 To test whether \(\lim_{x \to a} f(x)\) exists:
 
 - Evaluate the **left-hand limit**: \(\lim_{x \to a^-} f(x)\)
@@ -560,14 +760,32 @@ The limit exists if:
 If they are not equal, the limit does not exist.
 
 Graphically:
+
 - The function must approach the same value from both sides of \(x=a\).
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 2. Explain the conditions under which a limit can **fail to exist**. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Think of a jump, an asymptote and a wiggle.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The two sides disagree, it blows up, or it never settles down.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 A limit can fail to exist if:
 
 1. The left-hand and right-hand limits are **not equal** (jump discontinuity)  
@@ -575,13 +793,30 @@ A limit can fail to exist if:
 3. The function oscillates and does not approach a single value  
 
 Each of these prevents the function from approaching one consistent value.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 3. Give an example of a function where the **limit exists** but the function is **not continuous** at that point. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Take a nice smooth curve and move one point.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x^2\) everywhere, except that \(f(2) = 10\). The limit at 2 is 4.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Example:
 \[
 f(x)=
@@ -602,13 +837,30 @@ Continuity fails because:
 - The limit exists  
 - The function is defined  
 - But the values are not equal
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 4. State the three **conditions for continuity** at a point. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+There are three. The last one compares the first two.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f(a)\) exists, the limit exists, and they're equal.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 A function is continuous at \(x=a\) if:
 
 1. \(f(a)\) is defined  
@@ -620,13 +872,30 @@ To test:
 - Check the function value  
 - Compute the limit  
 - Compare them
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 5. Provide an example of a **limit that does not exist** and explain why. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Something that jumps.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1 for negative \(x\) and \(-1\) for positive \(x\). There's no limit at 0.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Example:
 \[
 f(x)=
@@ -642,6 +911,11 @@ At \(x=0\):
 - Right-hand limit = -1  
 
 Since they are not equal, the limit does not exist.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -650,7 +924,19 @@ Since they are not equal, the limit does not exist.
 
 #### 6. Explain the relationship between a **secant line** and an **average rate of change**. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+How many points does a secant line go through?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The slope of the secant line *is* the average rate of change.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 A secant line connects two points on a curve.
 
 Its slope is:
@@ -661,13 +947,30 @@ Its slope is:
 This represents the **average rate of change** over an interval.
 
 It tells how much the function changes between two points.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 7. How is a **tangent line** related to **instantaneous rate of change**? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+How many points does a tangent line touch?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The slope of the tangent line *is* the instantaneous rate of change.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 A tangent line touches the graph at a single point.
 
 Its slope is the **instantaneous rate of change**, given by:
@@ -676,24 +979,58 @@ f'(x)
 \]
 
 It describes how fast the function is changing at exactly one point.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 8. Compare **secant** and **tangent** lines. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Two points or one?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Secant: two points, an average rate. Tangent: one point, an instantaneous rate.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 - Secant line → average rate of change over an interval  
 - Tangent line → instantaneous rate of change at a point  
 
 As the two points of a secant line move closer together, the secant line approaches the tangent line.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 9. What is the difference between **average velocity** and **instantaneous velocity**? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+A whole road trip, or one look at the speedometer?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Average is over an interval. Instantaneous is at one moment, and it's the derivative of position.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 - Average velocity:
 \[
 \frac{s(t+h)-s(t)}{h}
@@ -705,13 +1042,30 @@ As the two points of a secant line move closer together, the secant line approac
 \]
 
 Instantaneous velocity is the derivative of position.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 10. How can the slope of a tangent line be **negative** even if the function values are positive? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Picture a lake that's 20°C and cooling.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The value tells you where it is. The slope tells you which way it's going.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The slope describes how the function is changing, not its value.
 
 A function can be:
@@ -720,6 +1074,11 @@ A function can be:
 - But decreasing  
 
 So the slope can be negative while outputs remain positive.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -728,7 +1087,19 @@ So the slope can be negative while outputs remain positive.
 
 #### 11. State the conditions required for a function to be **differentiable** at a point. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It has to be in one piece, and it can't have any sharp bits.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It has to be continuous and smooth there.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 A function is differentiable at \(x=a\) if:
 
 1. It is **continuous** at that point  
@@ -741,13 +1112,30 @@ A function is differentiable at \(x=a\) if:
 Additionally:
 
 - Left-hand and right-hand derivatives must exist and be equal
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 12. Give an example of a function with a **corner or cusp**, and explain why the derivative does not exist. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Which letter of the alphabet has a point at the bottom?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\lvert x\rvert\) at \(x = 0\). The slope is \(-1\) on one side and \(+1\) on the other.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Example:
 \[
 f(x)=|x|
@@ -761,13 +1149,30 @@ At \(x=0\):
 Since they are not equal, the derivative does not exist.
 
 There is no single tangent line at that point.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 13. Identify two scenarios where a function is **not differentiable**. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+One is about a sharp bit, and the other is about a break.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+At a corner or cusp, and at a discontinuity
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 1. **Corner or cusp**  
    Example: \(f(x)=|x|\)
 
@@ -775,13 +1180,30 @@ There is no single tangent line at that point.
    Example: jump function  
 
 A function must be continuous and smooth to be differentiable.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 14. How can a function be **continuous but not differentiable**? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You can draw it without lifting your pen, but you have to change direction suddenly.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+If it has a corner or a cusp, like \(\lvert x\rvert\) at 0
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 A function can be continuous but have a **corner or cusp**.
 
 Example:
@@ -793,29 +1215,65 @@ f(x)=|x|
 - But slopes from left and right differ  
 
 So the derivative does not exist.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 15. How do you test if a function is **smooth**? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Compare the slopes, not the heights.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Check that it's continuous and that the slope is the same from both sides.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Compute:
+
 - Left-hand derivative  
 - Right-hand derivative  
 
 If both:
+
 - Exist  
 - Are equal  
 
 Then the function is smooth (differentiable).
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 16. What is required for a function’s **derivative to exist at all points**? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Take the conditions for one point and ask for them everywhere.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It has to be continuous and smooth everywhere.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 The function must be:
 
 - Continuous everywhere  
@@ -827,6 +1285,11 @@ This means:
 - No corners  
 - No cusps  
 - No vertical tangents
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -835,19 +1298,48 @@ This means:
 
 #### 17. Write the **limit definition** of the derivative. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Average rate of change, with a limit in front.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(f'(x)=\lim_{h \to 0}\frac{f(x+h)-f(x)}{h}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 \[
 f'(x)=\lim_{h \to 0}\frac{f(x+h)-f(x)}{h}
 \]
 
 It represents the instantaneous rate of change.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 18. What does it mean when \( f'(x)=0 \)? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What does a slope of zero look like?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The graph is flat at that point. It could be a max, a min or neither.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 It means:
 
 - The slope of the tangent line is zero  
@@ -858,23 +1350,57 @@ These are **critical points**, which may be:
 - Local maxima  
 - Local minima  
 - Or neither
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 19. What do points where \(f'(x)=0\) represent on a graph? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Look for the flat spots.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Critical points, where the graph is flat
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 They are **critical points** where the graph is flat.
 
 They often correspond to peaks or valleys.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 20. How do you find the **equation of a tangent line** at a point? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You need a slope and a point.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(y - f(a) = f'(a)(x - a)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 Steps:
 
 1. Find \(f'(x)\)  
@@ -884,6 +1410,11 @@ Steps:
 \[
 y - f(a) = f'(a)(x - a)
 \]
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -892,22 +1423,56 @@ y - f(a) = f'(a)(x - a)
 
 #### 21. How is the **second derivative** related to the function? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+It's a derivative of a derivative.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It tells you how the slope is changing.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 - \(f'(x)\): rate of change  
 - \(f''(x)\): change in the rate of change  
 
 It measures how the slope is changing.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 22. What does the **second derivative** tell you about a function? {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Cup or frown?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Positive is concave up. Negative is concave down.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 - \(f''(x) > 0\): concave up  
 - \(f''(x) < 0\): concave down  
 
 It describes how the graph bends.
+
+</details>
+
+</details>
+
 </details>
 
 
@@ -920,7 +1485,18 @@ Let \( f(x)=10x^{2}+e^{x} \).
 1. Find the **average velocity** on the interval \([2,6]\).  
 2. **Estimate**, using the **limit definition** of the derivative, the **instantaneous velocity** at \(x=4\).
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Part 1 is rise over run. For part 2 you'll be left with an \(h\) you can't cancel, so pick a small one and use your calculator.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(80 + \frac{e^6 - e^2}{4} \approx 179.0\). 2. About \(134.6\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 For \(f(x)=10x^2+e^x\):
 
@@ -1006,14 +1582,15 @@ Now form the difference quotient:
 At this point you can select a small h to approximate the solution. 
 
 
-Let \(h\to 0.001\):
+With \(h = 0.001\):
 
 \[
 f'(4) \approx 134.6
 \]
 
+</details>
 
-
+</details>
 
 </details>
 
@@ -1031,7 +1608,18 @@ Using the **limit definition** of the derivative, let \( f(x)=x^{2}-4x \).
    *(Do not actually compute \(f''(x)\).)*  
 6. In words, what does the **second derivative** mean?
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Expand \((x+h)^2\), and don't lose the minus sign on the \(-4h\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(2x - 4\). 2. \(2\). 3. \(y = 2x - 9\). 4. \(x = 2\). 5. Use the same definition on \(f'\). 6. How the slope is changing.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 For \(f(x)=x^2-4x\):
 
@@ -1161,6 +1749,10 @@ In words:
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### Problem 3 {-}
@@ -1170,7 +1762,18 @@ Let \( g(x) = 7x^2 \).
 1. Compute the **average rate of change** on the interval \([1,4]\).  
 2. Estimate the **instantaneous rate of change** at \(x = 2\) using the **limit definition**.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\((2+h)^2 = 4 + 4h + h^2\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(35\). 2. \(28\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 For \(g(x)=7x^2\):
 
@@ -1246,6 +1849,10 @@ g'(2)=\lim_{h\to 0}(28+7h)=28
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### Problem 4 {-}
@@ -1259,7 +1866,18 @@ Let \( f(x) = x^2 + 2x \). Using the **limit definition**:
    Find an expression for \( f''(x) \).  
 5. Explain what the **second derivative** tells you about the **behavior of the function**.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Same steps as Problem 2. What's the slope at the bottom of a parabola?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(2x + 2\). 2. \(0\). 3. \(y = -1\). 4. \(f''(x) = 2\). 5. It's concave up everywhere.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 For \(f(x)=x^2+2x\):
 
@@ -1399,6 +2017,10 @@ This means:
 
 </details>
 
+</details>
+
+</details>
+
 
 #### Problem 5 {-}
 
@@ -1407,7 +2029,18 @@ Let \( s(t) = 16t^2 + e^t \).
 1. Find the **average velocity** on the interval \([1, 10]\).  
 2. Estimate the **instantaneous velocity** at \( t = 5 \).
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For part 2, use the limit definition with a small \(h\), or the rule for \(e^t\) if you know it.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(\frac{1584 + e^{10} - e}{9} \approx 2623.1\). 2. \(160 + e^5 \approx 308.4\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 For \(s(t)=16t^2+e^t\):
 
@@ -1510,6 +2143,10 @@ So the instantaneous velocity at \(t=5\) is
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### Problem 6 {-}
@@ -1521,7 +2158,18 @@ Using the **limit definition of the derivative**, let \( f(x) = x^2 + 3x \).
 3. Find the **equation of the tangent line** at \( x = 2 \).  
 4. Using \( f'(x) \), determine where the **rate of change** of \( f(x) \) is **zero**.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You've done this with \(x^2 + 2x\). Only one number is different.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(2x + 3\). 2. \(7\). 3. \(y = 7x - 4\). 4. \(x = -\frac{3}{2}\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 For \(f(x)=x^2+3x\):
 
@@ -1632,6 +2280,10 @@ So the rate of change is zero at
 
 </details>
 
+</details>
+
+</details>
+
 
 ## Sketching Practice {-}
 
@@ -1648,14 +2300,29 @@ The **graph of a function** \(h(x)\) is shown below. Use it to answer the questi
 
 ![Figure: Blank coordinate grid for graphing the derivative.](images/test_2.png){fig.alt="Empty coordinate plane labeled h prime of x, intended for sketching the derivative of a function. The grid includes both horizontal and vertical axes with evenly spaced tick marks and values ranging approximately from negative 5 to 5 on the x-axis and negative 4 to 4 on the y-axis. No function is drawn."}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Trace it with your finger. Where do you have to jump? Where is there a hole? Where is there a corner?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(x = -2, 2\). 2. \(x = -3, -2, 2\). 3. \(x = -4, -3, -2, 0, 2, 3, 4\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 1. No limit at x= -2 and 2
 2. Not continuous at x= -3,-2 and 2
 3. Not smooth at -4, -3,-2,0,2,3,4
-4. Below is a sketch of the solution - remember things don't have to be perfect, relative differences in slope, key features like zeros, and point where the function have no derivative are the most important parts to capture
+4. Below is a sketch of the solution - remember things don't have to be perfect, relative differences in slope, key features like zeros, and points where the function has no derivative are the most important parts to capture
 
 ![Figure: Solution Sketch](images/sketch_prac_1_sol.png){fig.alt="A graph titled “Rough Sketch of \(h'(x)\) with Open Endpoints (All Segments)” showing the derivative of a piecewise function. The horizontal axis is labeled \(x\) and the vertical axis is labeled \(h'(x)\). The graph is composed of several disconnected line segments, each with open circles at its endpoints to indicate the derivative is not defined at those boundary points. From \(x=-5\) to \(x=-4\), there is a horizontal segment at \(h'(x)=0\). From \(x=-4\) to \(x=0\), there is a horizontal segment at \(h'(x)=-1\), with open circles at \(x=-4\), \(x=-2\), and \(x=0\). From \(x=0\) to \(x=2\), there is an increasing straight line segment, starting below zero near \(h'(0)\approx -0.7\) and rising to about \(h'(2)\approx 1.3\), representing a changing slope. From \(x=2\) to \(x=3\), there is a horizontal segment at \(h'(x)=2\), followed by a horizontal segment at \(h'(x)=1\) from \(x=3\) to \(x=4\), and another horizontal segment at \(h'(x)=0.5\) from \(x=4\) to \(x=5\), all with open endpoints. The graph shows gaps at \(x=-4\), \(-2\), \(0\), \(2\), \(3\), and \(4\), where the derivative is undefined."}
 
+</details>
+
+</details>
 
 </details>
 
@@ -1672,14 +2339,29 @@ The **graph of the function** \( r(x) \) is shown below.
 
 ![Figure: Piecewise function combining linear and curved segments.](images/test_3.png){fig.alt="Graph of a function with multiple pieces. On the left, a decreasing line segment transitions into a steeper downward segment, then connects to a smooth upward-opening parabola with a minimum near x equals 0. An open circle appears on the left side of the parabola indicating a hole in the graph. To the right, a separate horizontal line segment at about y equals 3 extends for a short interval, followed by a downward sloping line that decreases toward the right. The graph shows changes in slope, curvature, and continuity across different intervals."}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Holes and jumps break continuity. Corners only break the derivative.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(x = 2\). 2. \(x = -1, 2\). 3. \(x = -2, -1, 2, 4\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 1. No limit at x= 2
 2. Not continuous at x= -1 and 2
-3. Not differentialble at x= -2, -1, 2 and 4
-4. Below is a sketch of the solution - remember things don't have to be perfect, relative differences in slope, key features like zeros, and point where the function have no derivative are the most important parts to capture
+3. Not differentiable at x= -2, -1, 2 and 4
+4. Below is a sketch of the solution - remember things don't have to be perfect, relative differences in slope, key features like zeros, and points where the function has no derivative are the most important parts to capture
 
 ![Figure: Solution Sketch](images/sketch_prac_2_sol.png){fig.alt="A graph titled “Rough Sketch of \(r'(x)\) with Open Endpoints” showing the derivative of a piecewise function. The horizontal axis is labeled \(x\) and the vertical axis is labeled \(r'(x)\). The graph consists of several disconnected segments with open circles at all endpoints to indicate the derivative is not defined at those boundary points. From \(x=-4\) to \(x=-2\), there is a horizontal line at \(r'(x)=-1\), open at both ends. From \(x=-2\) to \(x=-1\), there is a horizontal line at \(r'(x)=-3\), also open at both ends. From \(x=-1\) to \(x=2\), there is an increasing straight line representing \(r'(x)=2x\), starting near \((-1,-2)\), passing through the origin \((0,0)\), and rising to about \((2,4)\), with open circles at both endpoints. From \(x=2\) to \(x=4\), there is a horizontal line at \(r'(x)=0\), open at both ends. From \(x=4\) to \(x=7\), there is a horizontal line at \(r'(x)=-1\), also open at both ends. The graph shows gaps at \(x=-2\), \(-1\), \(2\), and \(4\), where the derivative is undefined."}
 
+</details>
+
+</details>
 
 </details>
 
@@ -1695,14 +2377,29 @@ The **graph of a function** \( g(x) \) is shown below. Use it to answer the foll
 
 ![Figure: Piecewise function with discontinuities and varying behavior.](images/test_4.png){fig.alt="Graph of a piecewise function drawn in red on a coordinate grid. On the left, a horizontal segment transitions into a steep downward line that meets the x-axis, followed by a slanted segment ending with an open circle. Near x equals negative 1, a filled point begins a new piece that rises to a sharp peak near y equals 3, then descends steeply and continues into a smooth curve with a local minimum below the x-axis. The curve rises again to a local maximum marked with an open circle, then decreases and levels off into a short horizontal segment on the far right. The graph includes both open and closed circles indicating discontinuities and included endpoints."}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+If both sides are heading for the same height, the limit exists, even if there's a hole.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+1. \(x = -1\). 2. \(x = -1, 2\). 3. Every corner, jump and hole. See the solution.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
+
 1. No limit at x= -1
 2. Not continuous at x= -1 and 2
-3. Not differentialble at x= -2, -1, 2 and 3
-4. Below is a sketch of the solution - remember things don't have to be perfect, relative differences in slope, key features like zeros, and point where the function have no derivative are the most important parts to capture
+3. Not differentiable at x= -2, -1, 2 and 3
+4. Below is a sketch of the solution - remember things don't have to be perfect, relative differences in slope, key features like zeros, and points where the function has no derivative are the most important parts to capture
 
 ![Figure: Solution Sketch](images/sketch_prac_3_sol.png){fig.alt="A graph of a piecewise function with multiple disconnected segments, shown on a coordinate plane with the horizontal axis labeled \(x\) and the vertical axis labeled \(y\). Each segment has open circles at both endpoints, indicating that the function is not defined at those boundary points.On the far left, from \(x=-4\) to \(x=-2\), there is a horizontal line along the x-axis at \(y=0\), with open circles at both ends. From \(x=-2\) to \(x=-1\), there is a horizontal segment at \(y=-1\), again with open endpoints. Above this, from \(x=-1\) to about \(x=-0.5\), there is a short horizontal segment at \(y=2\), also open at both ends. To the right, from approximately \(x=-0.5\) to \(x=3\), there is a smooth downward-opening curve (parabola-like), peaking near \(x=1.5\) at a value slightly above zero and decreasing toward both ends. This curved segment has open circles at both endpoints, and there is an additional open circle at \(x=2\) on the curve, indicating a hole in the function at that point.On the far right, from \(x=3\) to \(x=5\), there is another horizontal line along the x-axis at \(y=0\), with open circles at both endpoints. The graph shows clear gaps at the endpoints of each segment, as well as at \(x=2\) on the curve, emphasizing that the function is defined only on the open intervals between those points."}
 
+</details>
+
+</details>
 
 </details>
 
@@ -1718,7 +2415,18 @@ a. \( \lim_{x \to 3} \frac{x^2 - 9}{x - 3} \)
 b. \( \lim_{x \to 0} \frac{\sin(5x)}{x} \)  
 c. \( \lim_{x \to 2^-} \frac{|x - 2|}{x - 2} \)
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Factor the first one. For the second, get \(5x\) on the bottom. For the third, is \(x - 2\) positive or negative?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. \(6\)  b. \(5\)  c. \(-1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. Factor the numerator:
 
@@ -1776,6 +2484,10 @@ So,
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 2. For the piecewise function {-}
@@ -1792,7 +2504,18 @@ x^2 + 1, & x > 1
 a. Determine if \(f(x)\) is continuous at \(x = 1\).  
 b. Determine if \(f(x)\) is differentiable at \(x = 1\).
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Check the limit from each side first.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. No, it jumps from 5 to 2. b. No, because it isn't continuous.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 To test continuity at \(x=1\), we check:
 
@@ -1840,13 +2563,28 @@ A function must first be continuous in order to be differentiable. Since \(f\) i
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 3. Sketch a function that is: {-}
 - Continuous everywhere but **not differentiable** at \(x = 2\).  
 - Discontinuous but with both **left and right limits** existing.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+For the first one, use a V. For the second, move one point.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\lvert x - 2\rvert\) works for the first. A line with one point moved works for the second.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 A good example of a function that is continuous everywhere but not differentiable at \(x=2\) is:
 
@@ -1855,6 +2593,7 @@ f(x)=|x-2|
 \]
 
 Why:
+
 - It is continuous for all \(x\)
 - At \(x=2\), it has a sharp corner
 - The left-hand slope is \(-1\) and the right-hand slope is \(+1\), so the derivative does not exist there
@@ -1871,6 +2610,7 @@ x+1, & x>2
 \]
 
 Why:
+
 - As \(x\to 2^-\), \(g(x)\to 3\)
 - As \(x\to 2^+\), \(g(x)\to 3\)
 - So both one-sided limits exist and are equal
@@ -1878,6 +2618,18 @@ Why:
 
 A sketch for the first should look like a V-shape centered at \(x=2\).  
 A sketch for the second should look like a straight line with an open circle at \((2,3)\) and a filled dot at \((2,5)\).
+
+```{r t1-sketch-examples, fig.cap="One example of each.", fig.alt="Two graphs. On the left a V shape with its corner at x equals 2. On the right a straight rising line with an open circle at 2, 3 and a filled dot at 2, 5.", echo=FALSE, fig.width=9, fig.height=3.8}
+op <- par(mfrow = c(1, 2), mar = c(4, 4, 2, 1))
+curve(abs(x - 2), -1, 5, n = 301, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)", main = "Continuous, with a corner")
+curve(x + 1, -1, 5, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "g(x)", main = "Not continuous at 2"); points(2, 3, pch = 21, bg = "white", col = "#9a2820", cex = 1.6, lwd = 2); points(2, 5, pch = 19, col = "#9a2820", cex = 1.6)
+par(op)
+```
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -1893,7 +2645,18 @@ a. \( f(x) = 3x^2 - 4x + 1 \)
 b. \( f(x) = \frac{1}{x} \)  
 c. \( f(x) = \sqrt{x} \)
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+a: expand. b: common denominator. c: multiply the top and bottom by \(\sqrt{x+h} + \sqrt{x}\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. \(6x - 4\)  b. \(-\frac{1}{x^2}\)  c. \(\frac{1}{2\sqrt{x}}\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. For \(f(x)=3x^2-4x+1\),
 
@@ -2020,11 +2783,26 @@ f'(x)=\frac{1}{2\sqrt{x}}
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 5. Compute \( f'(a) \) using the definition for \( f(x) = x^2 + 2x \). {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Replace every \(x\) with \((a + h)\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(2a + 2\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Using the definition,
 
@@ -2076,11 +2854,26 @@ f'(a)=\lim_{h\to 0}(2a+h+2)=2a+2
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 6. Find the **equation of the tangent line** to \( f(x) = x^2 + 2x \) at \(x = 1\). {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You just found the derivative. What is it at 1?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(y = 4x - 1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 First find the derivative:
 
@@ -2124,6 +2917,10 @@ y=4x-1
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### **C. Average and Instantaneous Rate of Change** {-}
@@ -2133,7 +2930,18 @@ a. Find the **average velocity** from \(t = 0\) to \(t = 4\).
 b. Find the **instantaneous velocity** at \(t = 3\).  
 c. Interpret both values.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Average: two points. Instantaneous: derivative.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. \(13\)  b. \(17\)  c. See the solution
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. Average velocity from \(t=0\) to \(t=4\):
 
@@ -2184,13 +2992,28 @@ c. Interpretation:
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 8. A population grows according to \( P(t) = 200e^{0.03t} \). {-}  
 a. Find the **average growth rate** from \(t = 0\) to \(t = 10\).  
 b. Estimate the **instantaneous growth rate** at \(t = 5\).
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(e^0 = 1\)
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. About \(7.0\)  b. About \(6.97\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. Average growth rate from \(t=0\) to \(t=10\):
 
@@ -2260,6 +3083,10 @@ P'(5)\approx 6(1.1618)\approx 6.97
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 9. A falling object has position \( s(t) = 100 - 4.9t^2 \). {-}  
@@ -2267,7 +3094,18 @@ a. Find the **average velocity** from \(t = 0\) to \(t = 2\).
 b. Find the **instantaneous velocity** at \(t = 2\).  
 c. Explain what these results mean physically.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+The object is falling. What sign should you get?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. \(-9.8\)  b. \(-19.6\)  c. It's falling, and speeding up.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. Average velocity:
 
@@ -2319,6 +3157,10 @@ c. Physical meaning:
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 ### **D. Tangent Lines and Derivative Applications** {-}
@@ -2328,7 +3170,18 @@ a. Find \( f'(x) \).
 b. Determine where \( f'(x) = 0 \).  
 c. Classify each as a local max, min, or neither.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Take the derivative twice.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. \(3x^2 - 2\)  b. \(\pm\sqrt{\frac{2}{3}}\)  c. Max at the negative one, min at the positive one
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. Differentiate:
 
@@ -2382,11 +3235,26 @@ At \(x=\sqrt{\tfrac{2}{3}}\), \(f''(x)>0\), so this is a **local minimum**.
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 11. Write the equation of the tangent line to \( f(x) = \sin(x) \) at \( x = \pi/4 \). {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+\(\sin\left(\frac{\pi}{4}\right)\) and \(\cos\left(\frac{\pi}{4}\right)\) are the same number.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(y - \frac{\sqrt{2}}{2} = \frac{\sqrt{2}}{2}\left(x - \frac{\pi}{4}\right)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 First find the derivative:
 
@@ -2418,11 +3286,26 @@ y-\frac{\sqrt{2}}{2}=\frac{\sqrt{2}}{2}\left(x-\frac{\pi}{4}\right)
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 12. Find the tangent line to \( f(x) = e^x \) at \( x = 0 \), and sketch both \(f(x)\) and the tangent. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What are the height and the slope of \(e^x\) at 0?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(y = x + 1\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 First find the derivative:
 
@@ -2457,9 +3340,19 @@ y=x+1
 \]
 
 For the sketch:
+
 - Draw the curve \(y=e^x\), increasing and concave up
 - Mark the point \((0,1)\)
 - Draw the line \(y=x+1\), which touches the curve at \((0,1)\)
+
+```{r t1-exp-tangent, fig.cap="The exponential and its tangent line at x = 0.", fig.alt="The curve e to the x with the dashed straight line y equals x plus 1 touching it at 0, 1.", echo=FALSE}
+curve(exp(x), -2.5, 2, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "y", ylim = c(-1.5, 7)); abline(1, 1, lwd = 3, lty = 2, col = "#9a2820"); points(0, 1, pch = 19, cex = 1.5)
+legend("topleft", c("y = exp(x)", "y = x + 1"), col = c("#1a4b8c", "#9a2820"), lwd = 3, lty = c(1, 2), bty = "n")
+```
+
+</details>
+
+</details>
 
 </details>
 
@@ -2471,7 +3364,18 @@ For the sketch:
 a. At which points is \(f'(x)\) undefined?  
 b. Sketch a rough graph of \( f'(x) \).
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+What's the slope right at a corner?
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. \(x = -2\) and \(x = 3\)  b. A graph with a gap at each of those
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. The derivative is undefined at points where the graph has corners.
 
@@ -2488,6 +3392,20 @@ b. A rough sketch of \(f'(x)\) should reflect that:
 - The exact shape depends on the slopes of the original graph
 
 In the sketch of \(f'(x)\), you would place open circles or gaps at \(x=-2\) and \(x=3\).
+
+Here's one possible pair, for a graph made of three straight pieces.
+
+```{r t1-corners, fig.cap="A graph with two corners, and its derivative.", fig.alt="Two graphs. On the left three joined straight lines with corners at negative 2 and 3. On the right three horizontal segments at heights 1, negative 1 and 0.5 with open circles at negative 2 and 3.", echo=FALSE, fig.width=9, fig.height=3.8}
+op <- par(mfrow = c(1, 2), mar = c(4, 4, 2, 1))
+plot(c(-5, -2, 3, 6), c(1, 4, -1, 0.5), type = "l", lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)", main = "f(x)"); points(c(-2, 3), c(4, -1), pch = 19, col = "#9a2820", cex = 1.3)
+plot(NA, xlim = c(-5, 6), ylim = c(-2, 2), xlab = "x", ylab = "f'(x)", main = "f'(x)"); abline(h = 0, col = "gray70"); segments(c(-5, -2, 3), c(1, -1, 0.5), c(-2, 3, 6), c(1, -1, 0.5), lwd = 3, col = "#9a2820")
+points(c(-2, -2, 3, 3), c(1, -1, -1, 0.5), pch = 21, bg = "white", col = "#9a2820", cex = 1.5, lwd = 2); par(op)
+```
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2497,7 +3415,18 @@ a. Identify where \( f(x) \) is increasing or decreasing.
 b. Identify where \( f(x) \) has local maxima or minima.  
 c. Sketch a possible \( f(x) \).
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Above the axis or below it? That's all you need.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+Positive means \(f\) is going up. Negative means it's going down. A change of sign is a max or a min.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. \(f(x)\) is:
 
@@ -2516,6 +3445,11 @@ c. To sketch a possible \(f(x)\):
 - Put turning points where \(f'(x)=0\) and changes sign
 
 The exact sketch depends on the specific graph of \(f'(x)\), but these rules determine the overall shape.
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2523,7 +3457,18 @@ The exact sketch depends on the specific graph of \(f'(x)\), but these rules det
 #### 15. A graph of \( g(x) \) has horizontal tangents at \(x = 0\) and \(x = 4\). {-}  
 What can you infer about the shape of \( g(x) \)?
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Flat doesn't have to mean a peak.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+It's flat at both. Each one could be a max, a min, or neither.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 A horizontal tangent means:
 
@@ -2534,18 +3479,26 @@ g'(x)=0
 So \(g(x)\) has critical points at \(x=0\) and \(x=4\).
 
 Possible interpretations:
+
 - One or both could be local maxima
 - One or both could be local minima
 - One could be a flat inflection point
 
 What we can say for sure:
+
 - The graph levels off at \(x=0\) and \(x=4\)
 - The tangent line is horizontal at those points
 
 A sketch might show:
+
 - A peak at one of the points
 - A valley at the other
 - Or two flat points depending on the behavior of the graph
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2557,7 +3510,18 @@ a. Find \( f'(x) \) and \( f''(x) \).
 b. Identify where \( f(x) \) is concave up/down.  
 c. Find inflection points.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Factor out the 6 in \(f''\).
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. \(3x^2 - 6x\) and \(6x - 6\)  b. Down for \(x < 1\), up for \(x > 1\)  c. \((1, 0)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. First derivative:
 
@@ -2606,6 +3570,10 @@ So the inflection point is:
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 17. Suppose \( s(t) = t^3 - 6t^2 + 9t \). {-}  
@@ -2613,7 +3581,18 @@ a. Find velocity \(v(t)\) and acceleration \(a(t)\).
 b. Find when the particle is at rest.  
 c. Determine when it’s speeding up or slowing down.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+At rest means the velocity is zero. Speeding up means \(v\) and \(a\) have the same sign.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. \(v = 3t^2 - 12t + 9\), \(a = 6t - 12\)  b. \(t = 1\) and \(t = 3\)  c. Speeding up on \((1, 2)\) and \((3, \infty)\)
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. Velocity is the derivative of position:
 
@@ -2695,13 +3674,28 @@ If you only want physical time \(t\ge 0\), then use:
 
 </details>
 
+</details>
+
+</details>
+
 ---
 
 #### 18. For \( f(x) = e^{-x^2} \): {-}  
 a. Compute \( f'(x) \) and \( f''(x) \).  
 b. Explain what the signs of \( f'(x) \) and \( f''(x) \) tell you about the graph.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Chain Rule first, then the Product Rule.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+a. \(-2xe^{-x^2}\) and \(e^{-x^2}(4x^2 - 2)\)  b. It's a bell shape, with its peak at \(x = 0\).
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 a. First derivative:
 
@@ -2759,10 +3753,21 @@ Set equal to zero:
 - If \(|x|<\frac{1}{\sqrt{2}}\), then \(f''(x)<0\) → concave down
 
 So the graph is:
+
 - Increasing on the left of 0
 - Decreasing on the right of 0
 - Concave down near the center
 - Concave up farther out
+
+```{r t1-bell, fig.cap="The bell curve with its peak and inflection points.", fig.alt="A bell-shaped curve with a red point at the peak at 0, 1 and green points at the inflection points near plus and minus 0.71.", echo=FALSE}
+f <- function(x) exp(-x^2); curve(f, -2.5, 2.5, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)", ylim = c(0, 1.1)); points(0, 1, pch = 19, cex = 1.5, col = "#9a2820"); z <- c(-1, 1)/sqrt(2); points(z, f(z), pch = 17, cex = 1.5, col = "#1a5e3a")
+legend("topright", c("Maximum", "Inflection points"), pch = c(19, 17), col = c("#9a2820", "#1a5e3a"), bty = "n")
+```
+
+</details>
+
+</details>
+
 </details>
 
 ---
@@ -2773,7 +3778,18 @@ So the graph is:
 - Has a limit at a point but is not defined there.  
 - Is defined at a point but the limit does not exist there.
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+First: a hole. Second: a jump with a dot.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(\frac{x^2-1}{x-1}\) at \(x = 1\), and any jump that has a value filled in
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Example 1: Limit exists, but function is not defined there
 
@@ -2812,15 +3828,32 @@ Here, \(g(0)=3\), so the function is defined at \(x=0\). But:
 - \(\lim_{x\to 0^+} g(x)=-1\)
 
 Since the one-sided limits are not equal, the limit does not exist.
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 20. Sketch a function where \( f'(x) = 0 \) at two points and \( f'(x) > 0 \) on one interval, \( f'(x) < 0 \) on another. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+You need one peak and one valley.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+\(x^3 - 3x\) works
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 One example is a cubic-shaped graph with:
+
 - A local maximum at one point
 - A local minimum at another point
 
@@ -2837,21 +3870,43 @@ f'(x)=3x^2-3=3(x^2-1)
 \]
 
 So:
+
 - \(f'(x)=0\) at \(x=-1\) and \(x=1\)
 - \(f'(x)>0\) when \(x<-1\) or \(x>1\)
 - \(f'(x)<0\) when \(-1<x<1\)
 
 A sketch should show:
+
 - Increasing, then decreasing, then increasing again
 - A peak at \(x=-1\)
 - A valley at \(x=1\)
+
+```{r t1-cubic, fig.cap="One function that fits.", fig.alt="A cubic that rises to a peak at negative 1, 2, falls to a valley at 1, negative 2, then rises.", echo=FALSE}
+curve(x^3 - 3*x, -2.2, 2.2, lwd = 3, col = "#1a4b8c", xlab = "x", ylab = "f(x)"); points(c(-1, 1), c(2, -2), pch = 19, cex = 1.5, col = "#9a2820")
+```
+
+</details>
+
+</details>
+
 </details>
 
 ---
 
 #### 21. In your own words, explain how derivatives connect **graphs**, **algebra**, and **real-world change**. {-}
 
-<details><summary><strong>Solution</strong></summary>
+<details class="reveal reveal-hint">
+<summary>Hint</summary>
+
+Try it with one example, like a lake warming up.
+
+<details class="reveal reveal-answer">
+<summary>Answer</summary>
+
+The slope on the graph, the formula you work out, and the speed of the real thing are all the same number.
+
+<details class="reveal reveal-solution">
+<summary>Worked solution</summary>
 
 Derivatives connect several ideas:
 
@@ -2860,9 +3915,15 @@ Derivatives connect several ideas:
 - **In real-world contexts**, a derivative measures a rate of change, such as velocity, growth rate, temperature change, or population change.
 
 So derivatives are a bridge between:
+
 - the shape of a graph,
 - the structure of a formula,
 - and the behavior of a real process.
 
 They help us describe not just what a quantity is, but how it is changing.
+
+</details>
+
+</details>
+
 </details>
